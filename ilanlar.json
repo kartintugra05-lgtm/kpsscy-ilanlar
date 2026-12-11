@@ -85,10 +85,15 @@
   "il": "Türkiye geneli",
   "istihdam": "4/B Sözleşmeli",
   "ogrenim": [
+   "onlisans",
    "lisans"
   ],
   "nitelik": [],
   "puan": {
+   "onlisans": {
+    "tur": "P93",
+    "min": 70
+   },
    "lisans": {
     "tur": "P3",
     "min": 70
@@ -103,14 +108,15 @@
   "askerlik": true,
   "sartlar": [],
   "ikamet": null,
-  "baslangic": "2026-12-08",
+  "baslangic": "2026-12-03",
   "sonBasvuru": "2026-12-17",
   "sonSaat": "23:59",
   "basvuru": "Kariyer Kapısı",
   "basvuruNasil": "e-Devlet şifresiyle Kariyer Kapısı > Kamu İşe Alım ekranından yapılır. Yalnızca bir tercih yapılabilir.",
   "link": "https://isealimkariyerkapisi.cbiko.gov.tr",
   "sinav": "Sınav yok, KPSS sıralaması",
-  "notlar": "Kadroların bölüm şartları ilan metnindeki tabloda yer alır."
+  "notlar": "Kadroların bölüm şartları ilan metnindeki tabloda yer alır.",
+  "basSaat": "00:00"
  },
  {
   "id": "selcuk-2026-18",
@@ -190,14 +196,15 @@
   "sartlar": [],
   "ikamet": null,
   "bolum": "Lisans: hemşirelik (56) · Lise: hasta bakım (1), makine alanı (2)",
-  "baslangic": "2026-12-08",
+  "baslangic": "2026-12-05",
   "sonBasvuru": "2026-12-22",
   "sonSaat": "13:00",
   "basvuru": "Elektronik başvuru + Personel Daire Başkanlığı",
   "basvuruNasil": "Elektronik başvuru 22 Aralık 13:00'e kadar; başvuru çıktısı ve belgeler 25 Aralık 17:00'ye kadar Personel Daire Başkanlığına şahsen teslim edilir.",
   "link": "https://www.iuc.edu.tr",
   "sinav": "Sınav ve mülakat yok, KPSS sıralaması",
-  "notlar": ""
+  "notlar": "",
+  "basSaat": "09:00"
  },
  {
   "id": "alku-2026-23",
@@ -452,5 +459,123 @@
   "link": "https://www.zeytinburnu.istanbul",
   "sinav": "Sözlü ve uygulamalı sınav (1 Şubat 2027)",
   "notlar": "27 erkek, 3 kadın kadrosu. Boy: erkek en az 1,67 m, kadın en az 1,60 m. Erkek adaylarda en az B sınıfı sürücü belgesi."
+ },
+ {
+  "id": "munzur-2026-10",
+  "kurum": "Munzur Üniversitesi",
+  "kadro": "Mühendis (bilgisayar), şoför, temizlik görevlisi, kalorifer ateşçisi, aşçı, makine teknisyeni",
+  "adet": 10,
+  "il": "Tunceli",
+  "istihdam": "4/B Sözleşmeli",
+  "ogrenim": [
+   "lise",
+   "onlisans",
+   "lisans"
+  ],
+  "nitelik": [],
+  "puan": {
+   "lise": {
+    "tur": "P94",
+    "min": 60
+   },
+   "onlisans": {
+    "tur": "P93",
+    "min": 60
+   },
+   "lisans": {
+    "tur": "P3",
+    "min": 60
+   }
+  },
+  "kpssYillari": [
+   2026
+  ],
+  "yasMin": 18,
+  "yasMax": null,
+  "cinsiyet": null,
+  "askerlik": true,
+  "sartlar": [
+   "Vardiyalı (gece dahil) çalışmaya engel durum bulunmamak",
+   "Açık/uzaktan öğretim dışında aktif öğrenci olmamak"
+  ],
+  "ikamet": null,
+  "bolum": "Lisans: bilgisayar/yazılım mühendisliği (1) · Ön lisans: makine (1) · Lise: şoför (1, E ve G sınıfı ehliyet + kepçe operatör belgesi), temizlik (5), kalorifer ateşçisi (1), aşçı (1)",
+  "baslangic": "2026-12-09",
+  "basSaat": "09:00",
+  "sonBasvuru": "2026-12-23",
+  "sonSaat": "13:00",
+  "basvuru": "Kariyer Kapısı",
+  "basvuruNasil": "e-Devlet > Munzur Üniversitesi-Kariyer Kapısı Kamu İşe Alım ekranından başvurulur; ardından Kariyer Kapısı'ndan alınan Aday Başvuru Bilgileri belgesi en geç 25.12.2026 saat 17:00'ye kadar Personel Daire Başkanlığına şahsen teslim edilir (teslim edilmezse başvuru geçersiz).",
+  "link": "https://kariyerkapisi.gov.tr/isealim",
+  "sinav": "Sınav yok, 2026 KPSS (B) puan sırası; sonuç 14.01.2027",
+  "notlar": "Resmî Gazete 09.12.2026 ilanı."
+ },
+ {
+  "id": "tika-2026-20",
+  "kurum": "Türk İşbirliği ve Koordinasyon Ajansı Başkanlığı (TİKA)",
+  "kadro": "Alan Uzmanı",
+  "adet": 20,
+  "il": "Ankara",
+  "istihdam": "4/B Sözleşmeli",
+  "ogrenim": [
+   "lisans"
+  ],
+  "nitelik": [],
+  "puan": null,
+  "puanNot": "KPSS puanı aranmaz; yabancı dil (YDS/e-YDS en az 80, Rusça/Fransızca/İspanyolca/Arapça için en az 90) ve mesleki tecrübe şartı var",
+  "kpssYillari": [],
+  "yasMin": 18,
+  "yasMax": null,
+  "cinsiyet": null,
+  "askerlik": true,
+  "sartlar": [
+   "Yurt içi/dışı saha çalışmalarına ve seyahatlere katılmak"
+  ],
+  "ikamet": null,
+  "bolum": "Alan Uzmanı 1 (10): hukuk, iktisadi ve idari bilimler, siyasal bilgiler vb. (3 yıl tecrübe) · AU2 (3): dil/mütercim-tercümanlık (1 yıl) · AU3 (3): iletişim (3 yıl) · AU4 (4): mühendislik/mimarlık (5 yıl)",
+  "baslangic": "2026-12-14",
+  "basSaat": "09:00",
+  "sonBasvuru": "2026-12-23",
+  "sonSaat": "23:59",
+  "basvuru": "Kariyer Kapısı",
+  "basvuruNasil": "Kariyer Kapısı üzerinden ön başvuru yapılır; ön inceleme sonuçları 28.12.2026'da açıklanır, itiraz 29.12.2026-05.01.2027.",
+  "link": "https://kariyerkapisi.gov.tr/isealim",
+  "sinav": "Yazılı ve sözlü sınav",
+  "notlar": "Resmî Gazete 11.12.2026 ilanı. Başvuru henüz başlamadı (yakında açılacak). Bazı ikincil kaynaklarda son tarih 25 Aralık yazıyor; resmî metin 23 Aralık."
+ },
+ {
+  "id": "ytb-2026-11",
+  "kurum": "Yurtdışı Türkler ve Akraba Topluluklar Başkanlığı",
+  "kadro": "Alan Uzmanı",
+  "adet": 11,
+  "il": "Ankara",
+  "istihdam": "4/B Sözleşmeli",
+  "ogrenim": [
+   "lisans"
+  ],
+  "nitelik": [],
+  "puan": null,
+  "puanNot": "KPSS puanı aranmaz; kurum yazılı (23.01.2027) ve sözlü sınavı yapılır",
+  "kpssYillari": [],
+  "yasMin": null,
+  "yasMax": null,
+  "cinsiyet": null,
+  "askerlik": true,
+  "sartlar": [
+   "01.01.1991 ve sonrası doğumlu olmak",
+   "YDS en az B düzeyi veya eşdeğeri yabancı dil",
+   "İlandaki alan tecrübesi şartı",
+   "T.C. vatandaşı veya Mavi Kart sahibi"
+  ],
+  "ikamet": null,
+  "baslangic": "2026-12-02",
+  "basSaat": "09:00",
+  "sonBasvuru": "2026-12-25",
+  "sonSaat": "18:00",
+  "basvuru": "Kariyer Kapısı",
+  "basvuruNasil": "e-Devlet veya Kariyer Kapısı üzerinden elektronik olarak başvurulur; başka yolla başvuru kabul edilmez.",
+  "link": "https://kariyerkapisi.gov.tr/isealim",
+  "sinav": "Yazılı sınav 23.01.2027 (Ankara), ardından sözlü sınav; geçme puanı 70",
+  "notlar": "Resmî Gazete 02.12.2026 ilanı."
  }
 ]
