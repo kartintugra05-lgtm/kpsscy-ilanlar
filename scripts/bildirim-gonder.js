@@ -8,14 +8,16 @@ const fs = require("fs"), crypto = require("crypto"), { execSync } = require("ch
 const sa = process.env.FIREBASE_SERVICE_ACCOUNT;
 if (!sa) { console.log("FIREBASE_SERVICE_ACCOUNT tanımlı değil, bildirim atlandı."); process.exit(0); }
 const hesap = JSON.parse(sa);
+// Elle test: TEST_KONU verilirse ilanlara bakmadan o konuya tek bir deneme bildirimi gönderilir.
+const TEST_KONU = (process.env.TEST_KONU || "").trim();
 
 const simdi = JSON.parse(fs.readFileSync("ilanlar.json", "utf8"));
 let once = [];
 try { once = JSON.parse(execSync("git show HEAD~1:ilanlar.json", { encoding: "utf8", stdio: ["ignore", "pipe", "ignore"] })); } catch (e) { /* ilk commit */ }
 const eskiIdler = new Set(once.map(x => x.id));
 const yeni = simdi.filter(x => !eskiIdler.has(x.id));
-if (!yeni.length) { console.log("Yeni ilan yok."); process.exit(0); }
-if (!once.length) { console.log("İlk yayın; toplu bildirim gönderilmedi."); process.exit(0); }
+if (!yeni.length && !TEST_KONU) { console.log("Yeni ilan yok."); process.exit(0); }
+if (!once.length && !TEST_KONU) { console.log("İlk yayın; toplu bildirim gönderilmedi."); process.exit(0); }
 
 const b64 = o => Buffer.from(typeof o === "string" ? o : JSON.stringify(o)).toString("base64url");
 async function erisimAnahtari() {
@@ -36,6 +38,10 @@ async function erisimAnahtari() {
     });
     console.log(konu, ilanId, r.status, r.ok ? "" : await r.text());
   };
+  if (TEST_KONU) {
+    await gonder(TEST_KONU, "KPSSCY test bildirimi", "Bildirimler çalışıyor. Yeni ilanlar böyle haber verilecek.", simdi[0] ? simdi[0].id : "");
+    return;
+  }
   // Çok sayıda yeni ilan varsa her konuya tek özet bildirim gönder
   const konular = ["lise", "onlisans", "lisans"];
   for (const k of konular) {
