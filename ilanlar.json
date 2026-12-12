@@ -46,38 +46,6 @@
   "notlar": "Lise kadroları: şoför, temizlik, aşçı, koruma ve güvenlik, teknisyen. Ön lisans: orman muhafaza memuru, tekniker. Lisans: mühendis, veteriner hekim, biyolog, avukat."
  },
  {
-  "id": "rekabet-2026-55",
-  "kurum": "Rekabet Kurumu",
-  "kadro": "Rekabet Uzman Yardımcısı",
-  "adet": 55,
-  "il": "Ankara",
-  "istihdam": "Kadrolu",
-  "ogrenim": [
-   "lisans"
-  ],
-  "nitelik": [],
-  "puan": null,
-  "puanNot": "2025 veya 2026 KPSS (A grubu) ilgili puan türünden en az 80",
-  "kpssYillari": [
-   2025,
-   2026
-  ],
-  "yasMin": null,
-  "yasMax": null,
-  "cinsiyet": null,
-  "askerlik": true,
-  "sartlar": [],
-  "ikamet": null,
-  "bolum": "Genel (15): iktisat, siyasal bilgiler, işletme, İİBF, işletme ve endüstri mühendisliği · İktisat (15) · Hukuk (15): hukuk fakültesi · Bilişim (10): bilgisayar, yazılım, yapay zekâ mühendisliği ve ilandaki bölümler",
-  "baslangic": "2026-12-07",
-  "sonBasvuru": "2026-12-21",
-  "basvuru": "Kariyer Kapısı",
-  "basvuruNasil": "e-Devlet şifresiyle Kariyer Kapısı > Kamu İşe Alım ekranından yapılır.",
-  "link": "https://isealimkariyerkapisi.cbiko.gov.tr",
-  "sinav": "Yazılı ve sözlü giriş sınavı",
-  "notlar": ""
- },
- {
   "id": "kgm-2026-14",
   "kurum": "Karayolları Genel Müdürlüğü",
   "kadro": "Mühendis ve Büro Personeli",
@@ -117,6 +85,113 @@
   "sinav": "Sınav yok, KPSS sıralaması",
   "notlar": "Kadroların bölüm şartları ilan metnindeki tabloda yer alır.",
   "basSaat": "00:00"
+ },
+ {
+  "nitelik": [],
+  "yasMin": null,
+  "cinsiyet": null,
+  "ikamet": null,
+  "sartlar": [],
+  "id": "kgm-mufettis-2026-2",
+  "kurum": "Karayolları Genel Müdürlüğü",
+  "kadro": "Müfettiş Yardımcısı",
+  "adet": 2,
+  "il": "Ankara",
+  "istihdam": "Kadrolu",
+  "ogrenim": [
+   "lisans"
+  ],
+  "bolum": "İnşaat mühendisliği (1); hukuk, iktisat, siyasal bilgiler, işletme, iktisadi ve idari bilimler (1)",
+  "puan": {
+   "lisans": {
+    "tur": "P48",
+    "min": 80
+   }
+  },
+  "puanNot": "KPSS A grubu 2025/2026: inşaat mühendisliği için P2, diğerleri için P48 en az 80; YDS/e-YDS İngilizce en az 60",
+  "kpssYillari": [
+   2025,
+   2026
+  ],
+  "yasMax": 34,
+  "askerlik": true,
+  "baslangic": "2026-12-07",
+  "sonBasvuru": "2026-12-18",
+  "sonSaat": "23:59",
+  "basvuru": "Kariyer Kapısı",
+  "basvuruNasil": "e-Devlet > \"Karayolları Genel Müdürlüğü - Kariyer Kapısı Kamu İşe Alım\" veya kariyerkapisi.gov.tr/isealim. El yazısı özgeçmiş taranıp yüklenir, vesikalık fotoğraf eklenir.",
+  "link": "https://kariyerkapisi.gov.tr/isealim",
+  "sinav": "Sözlü sınav (19 Ocak 2027, Ankara)",
+  "notlar": "Resmî Gazete 07.12.2026 ilanı. Sözlü sınav başarı notu en az 65."
+ },
+ {
+  "nitelik": [],
+  "yasMin": null,
+  "cinsiyet": null,
+  "ikamet": null,
+  "sartlar": [],
+  "id": "karatay-2026-9",
+  "kurum": "Karatay Belediyesi",
+  "kadro": "Zabıta Memuru",
+  "adet": 9,
+  "il": "Konya",
+  "istihdam": "Kadrolu",
+  "ogrenim": [
+   "onlisans"
+  ],
+  "bolum": "Pazarlama önlisans (Mahalli İdareler, Yerel Yönetimler, Pazarlama ve benzeri programlar; ilan tablosuna bakınız)",
+  "puan": {
+   "onlisans": {
+    "tur": "P93",
+    "min": 60
+   }
+  },
+  "kpssYillari": [
+   2026
+  ],
+  "yasMax": 29,
+  "askerlik": true,
+  "baslangic": "2026-12-14",
+  "basSaat": "08:00",
+  "sonBasvuru": "2026-12-18",
+  "sonSaat": "17:00",
+  "basvuru": "Şahsen (belediye)",
+  "basvuruNasil": "Başvuru formu ve belgelerle Karatay Belediyesi İnsan Kaynakları ve Eğitim Müdürlüğüne (Aziziye Mah. Garaj Cad. No:5) mesai günlerinde 08:00-17:00 arası şahsen. Posta kabul edilmez.",
+  "link": "https://www.karatay.bel.tr",
+  "sinav": "Sözlü ve uygulamalı sınav (7 Ocak 2027, 09:00); sınava çağrılanlar 25.12.2026'da ilan edilir",
+  "notlar": "Başvuru henüz başlamadı (yakında açılacak). Sınav tarihinde 30 yaşını doldurmamış olmak. Boy: erkek en az 1,67 m, kadın en az 1,60 m. En az B sınıfı sürücü belgesi."
+ },
+ {
+  "id": "rekabet-2026-55",
+  "kurum": "Rekabet Kurumu",
+  "kadro": "Rekabet Uzman Yardımcısı",
+  "adet": 55,
+  "il": "Ankara",
+  "istihdam": "Kadrolu",
+  "ogrenim": [
+   "lisans"
+  ],
+  "nitelik": [],
+  "puan": null,
+  "puanNot": "2025 veya 2026 KPSS (A grubu) ilgili puan türünden en az 80",
+  "kpssYillari": [
+   2025,
+   2026
+  ],
+  "yasMin": null,
+  "yasMax": null,
+  "cinsiyet": null,
+  "askerlik": true,
+  "sartlar": [],
+  "ikamet": null,
+  "bolum": "Genel (15): iktisat, siyasal bilgiler, işletme, İİBF, işletme ve endüstri mühendisliği · İktisat (15) · Hukuk (15): hukuk fakültesi · Bilişim (10): bilgisayar, yazılım, yapay zekâ mühendisliği ve ilandaki bölümler",
+  "baslangic": "2026-12-07",
+  "sonBasvuru": "2026-12-21",
+  "basvuru": "Kariyer Kapısı",
+  "basvuruNasil": "e-Devlet şifresiyle Kariyer Kapısı > Kamu İşe Alım ekranından yapılır.",
+  "link": "https://isealimkariyerkapisi.cbiko.gov.tr",
+  "sinav": "Yazılı ve sözlü giriş sınavı",
+  "notlar": ""
  },
  {
   "id": "selcuk-2026-18",
@@ -291,176 +366,6 @@
   "notlar": "Vardiyalı çalışmaya uygun olmak gerekir. Bir kadroda CNC / freze alanında en az 2 yıl deneyim (SGK dökümüyle) istenir."
  },
  {
-  "id": "tob-2026-24",
-  "kurum": "Tarım ve Orman Bakanlığı",
-  "kadro": "Uzman Yardımcısı",
-  "adet": 24,
-  "il": "Ankara",
-  "istihdam": "Kadrolu",
-  "ogrenim": [
-   "lisans"
-  ],
-  "nitelik": [],
-  "puan": null,
-  "puanNot": "2025 veya 2026 KPSS (A grubu) bölüme göre P3, P12, P1 vb. puan türünden en az 70",
-  "kpssYillari": [
-   2025,
-   2026
-  ],
-  "yasMin": null,
-  "yasMax": null,
-  "cinsiyet": null,
-  "askerlik": true,
-  "sartlar": [],
-  "ikamet": null,
-  "bolum": "Ziraat mühendisliği (6), veterinerlik (6), istatistik (4), İİBF (3), gıda mühendisliği (2), bilgisayar mühendisliği (2), matematik (1)",
-  "baslangic": "2026-12-14",
-  "sonBasvuru": "2026-12-31",
-  "basvuru": "Kariyer Kapısı",
-  "basvuruNasil": "e-Devlet şifresiyle Kariyer Kapısı > Kamu İşe Alım ekranından yapılır.",
-  "link": "https://isealimkariyerkapisi.cbiko.gov.tr",
-  "sinav": "Yazılı sınav (21 Şubat 2027, Ankara) ve sözlü sınav",
-  "notlar": "YDS / e-YDS'den İngilizce, Rusça veya Çince en az D düzeyi istenir. 1 Ocak 1992 ve sonrası doğmuş olmak gerekir."
- },
- {
-  "id": "ktb-2026-6",
-  "kurum": "Kültür ve Turizm Bakanlığı",
-  "kadro": "Restoratör",
-  "adet": 6,
-  "il": "Muğla ve Ankara",
-  "istihdam": "Sözleşmeli",
-  "ogrenim": [
-   "onlisans",
-   "lisans"
-  ],
-  "nitelik": [],
-  "puan": null,
-  "kpssYillari": null,
-  "yasMin": null,
-  "yasMax": null,
-  "cinsiyet": null,
-  "askerlik": true,
-  "sartlar": [],
-  "ikamet": null,
-  "bolum": "Restoratör-1 (Muğla, 3): ilgili lisans + en az 1 yıl restoratörlük veya 2 kazı sezonu deneyimi · Restoratör-2 (Ankara, 3): ön lisans / lisans + kâğıt koruma-onarım alanında belgeli deneyim",
-  "baslangic": "2026-12-16",
-  "sonBasvuru": "2026-12-30",
-  "basvuru": "Kariyer Kapısı",
-  "basvuruNasil": "e-Devlet şifresiyle Kariyer Kapısı > Kamu İşe Alım ekranından yapılır. Yalnızca bir il ve bir pozisyon seçilebilir.",
-  "link": "https://isealimkariyerkapisi.cbiko.gov.tr",
-  "sinav": "Mesleki uygulamalı sınav",
-  "notlar": ""
- },
- {
-  "id": "bursabb-2027-90",
-  "kurum": "Bursa Büyükşehir Belediyesi",
-  "kadro": "Zabıta Memuru",
-  "adet": 90,
-  "il": "Bursa",
-  "istihdam": "Kadrolu",
-  "ogrenim": [
-   "onlisans",
-   "lisans"
-  ],
-  "nitelik": [],
-  "puan": {
-   "onlisans": {
-    "tur": "P93",
-    "min": 70
-   },
-   "lisans": {
-    "tur": "P3",
-    "min": 70
-   }
-  },
-  "kpssYillari": [
-   2026
-  ],
-  "yasMin": null,
-  "yasMax": null,
-  "cinsiyet": null,
-  "askerlik": true,
-  "sartlar": [
-   "EH:B"
-  ],
-  "ikamet": null,
-  "bolum": "Lisans (45): işletme, iktisat, kamu yönetimi, siyaset bilimi, maliye (35); turizm ve İngilizce mütercim-tercümanlık (10) · Ön lisans (45)",
-  "baslangic": "2026-12-28",
-  "sonBasvuru": "2027-01-08",
-  "basvuru": "Belediye sitesi (e-ön başvuru) + şahsen",
-  "basvuruNasil": "28 Aralık – 3 Ocak arası belediye sitesinden elektronik ön başvuru; 4 – 8 Ocak arası belgelerle şahsen teslim.",
-  "link": "https://www.bursa.bel.tr",
-  "sinav": "Yazılı (23 Ocak 2027) ve uygulamalı sınav",
-  "notlar": "Yaş, boy ve kilo şartları ilan metnindedir."
- },
- {
-  "id": "tcdd-2027-3",
-  "kurum": "TCDD Genel Müdürlüğü",
-  "kadro": "Müfettiş Yardımcısı",
-  "adet": 3,
-  "il": "Ankara",
-  "istihdam": "Kadrolu",
-  "ogrenim": [
-   "lisans"
-  ],
-  "nitelik": [],
-  "puan": null,
-  "puanNot": "2025 veya 2026 KPSS (A grubu) P48 puan türünden en az 70; en yüksek puanlı 60 aday arasında olmak",
-  "kpssYillari": [
-   2025,
-   2026
-  ],
-  "yasMin": null,
-  "yasMax": 35,
-  "cinsiyet": null,
-  "askerlik": true,
-  "sartlar": [],
-  "ikamet": null,
-  "bolum": "Hukuk, siyasal bilgiler, iktisat, işletme, iktisadi ve idari bilimler veya denkliği kabul edilen 4 yıllık bölümler",
-  "baslangic": "2026-12-08",
-  "sonBasvuru": "2027-01-08",
-  "basvuru": "Şahsen veya posta",
-  "basvuruNasil": "TCDD Genel Müdürlüğü Teftiş Kurulu Başkanlığına şahsen ya da posta ile başvurulur.",
-  "link": "https://www.tcdd.gov.tr/duyurular",
-  "sinav": "Yazılı sınav (24 Ocak 2027) ve sözlü sınav",
-  "notlar": "Sınava en fazla ikinci kez giriliyor olmalı."
- },
- {
-  "id": "zeytinburnu-2027-30",
-  "kurum": "Zeytinburnu Belediyesi",
-  "kadro": "Zabıta Memuru",
-  "adet": 30,
-  "il": "İstanbul",
-  "istihdam": "Kadrolu",
-  "ogrenim": [
-   "onlisans"
-  ],
-  "nitelik": [],
-  "puan": {
-   "onlisans": {
-    "tur": "P93",
-    "min": 70
-   }
-  },
-  "kpssYillari": [
-   2026
-  ],
-  "yasMin": null,
-  "yasMax": null,
-  "cinsiyet": null,
-  "askerlik": true,
-  "sartlar": [],
-  "ikamet": null,
-  "baslangic": "2027-01-11",
-  "sonBasvuru": "2027-01-13",
-  "sonSaat": "16:30",
-  "basvuru": "Şahsen (belediye)",
-  "basvuruNasil": "Zeytinburnu Belediye Başkanlığına şahsen, 09.30–12.00 ve 13.00–16.30 arasında. Posta ile başvuru kabul edilmez.",
-  "link": "https://www.zeytinburnu.istanbul",
-  "sinav": "Sözlü ve uygulamalı sınav (1 Şubat 2027)",
-  "notlar": "27 erkek, 3 kadın kadrosu. Boy: erkek en az 1,67 m, kadın en az 1,60 m. Erkek adaylarda en az B sınıfı sürücü belgesi."
- },
- {
   "id": "munzur-2026-10",
   "kurum": "Munzur Üniversitesi",
   "kadro": "Mühendis (bilgisayar), şoför, temizlik görevlisi, kalorifer ateşçisi, aşçı, makine teknisyeni",
@@ -544,6 +449,43 @@
   "notlar": "Resmî Gazete 11.12.2026 ilanı. Başvuru henüz başlamadı (yakında açılacak). Bazı ikincil kaynaklarda son tarih 25 Aralık yazıyor; resmî metin 23 Aralık."
  },
  {
+  "nitelik": [],
+  "yasMin": null,
+  "cinsiyet": null,
+  "ikamet": null,
+  "sartlar": [],
+  "id": "ula-2027-4",
+  "kurum": "Ula Belediyesi",
+  "kadro": "Zabıta Memuru",
+  "adet": 4,
+  "il": "Muğla",
+  "istihdam": "Kadrolu",
+  "ogrenim": [
+   "onlisans"
+  ],
+  "bolum": "Herhangi bir önlisans programı",
+  "puan": {
+   "onlisans": {
+    "tur": "P93",
+    "min": 70
+   }
+  },
+  "kpssYillari": [
+   2026
+  ],
+  "yasMax": 29,
+  "askerlik": true,
+  "baslangic": "2026-12-21",
+  "basSaat": "10:00",
+  "sonBasvuru": "2026-12-23",
+  "sonSaat": "16:00",
+  "basvuru": "Şahsen (belediye)",
+  "basvuruNasil": "Başvuru formu ve belgelerle Ula Belediyesi İnsan Kaynakları ve Eğitim Müdürlüğüne (Ayazkıyı Mah. Cumhuriyet Cad. No:4) mesai günlerinde 10:00-16:00 arası şahsen. Posta kabul edilmez.",
+  "link": "https://www.ula.bel.tr",
+  "sinav": "Sözlü ve uygulamalı sınav (7 Ocak 2027); sınava çağrılanlar 30.12.2026'da ilan edilir",
+  "notlar": "Başvuru henüz başlamadı (yakında açılacak). Sınav tarihinde 30 yaşını doldurmamış olmak. Boy: erkek en az 1,67 m, kadın en az 1,60 m. En az B sınıfı sürücü belgesi."
+ },
+ {
   "id": "ytb-2026-11",
   "kurum": "Yurtdışı Türkler ve Akraba Topluluklar Başkanlığı",
   "kadro": "Alan Uzmanı",
@@ -577,5 +519,252 @@
   "link": "https://kariyerkapisi.gov.tr/isealim",
   "sinav": "Yazılı sınav 23.01.2027 (Ankara), ardından sözlü sınav; geçme puanı 70",
   "notlar": "Resmî Gazete 02.12.2026 ilanı."
+ },
+ {
+  "id": "ktb-2026-6",
+  "kurum": "Kültür ve Turizm Bakanlığı",
+  "kadro": "Restoratör",
+  "adet": 6,
+  "il": "Muğla ve Ankara",
+  "istihdam": "Sözleşmeli",
+  "ogrenim": [
+   "onlisans",
+   "lisans"
+  ],
+  "nitelik": [],
+  "puan": null,
+  "kpssYillari": null,
+  "yasMin": null,
+  "yasMax": null,
+  "cinsiyet": null,
+  "askerlik": true,
+  "sartlar": [],
+  "ikamet": null,
+  "bolum": "Restoratör-1 (Muğla, 3): ilgili lisans + en az 1 yıl restoratörlük veya 2 kazı sezonu deneyimi · Restoratör-2 (Ankara, 3): ön lisans / lisans + kâğıt koruma-onarım alanında belgeli deneyim",
+  "baslangic": "2026-12-16",
+  "sonBasvuru": "2026-12-30",
+  "basvuru": "Kariyer Kapısı",
+  "basvuruNasil": "e-Devlet şifresiyle Kariyer Kapısı > Kamu İşe Alım ekranından yapılır. Yalnızca bir il ve bir pozisyon seçilebilir.",
+  "link": "https://isealimkariyerkapisi.cbiko.gov.tr",
+  "sinav": "Mesleki uygulamalı sınav",
+  "notlar": ""
+ },
+ {
+  "id": "tob-2026-24",
+  "kurum": "Tarım ve Orman Bakanlığı",
+  "kadro": "Uzman Yardımcısı",
+  "adet": 24,
+  "il": "Ankara",
+  "istihdam": "Kadrolu",
+  "ogrenim": [
+   "lisans"
+  ],
+  "nitelik": [],
+  "puan": null,
+  "puanNot": "2025 veya 2026 KPSS (A grubu) bölüme göre P3, P12, P1 vb. puan türünden en az 70",
+  "kpssYillari": [
+   2025,
+   2026
+  ],
+  "yasMin": null,
+  "yasMax": null,
+  "cinsiyet": null,
+  "askerlik": true,
+  "sartlar": [],
+  "ikamet": null,
+  "bolum": "Ziraat mühendisliği (6), veterinerlik (6), istatistik (4), İİBF (3), gıda mühendisliği (2), bilgisayar mühendisliği (2), matematik (1)",
+  "baslangic": "2026-12-14",
+  "sonBasvuru": "2026-12-31",
+  "basvuru": "Kariyer Kapısı",
+  "basvuruNasil": "e-Devlet şifresiyle Kariyer Kapısı > Kamu İşe Alım ekranından yapılır.",
+  "link": "https://isealimkariyerkapisi.cbiko.gov.tr",
+  "sinav": "Yazılı sınav (21 Şubat 2027, Ankara) ve sözlü sınav",
+  "notlar": "YDS / e-YDS'den İngilizce, Rusça veya Çince en az D düzeyi istenir. 1 Ocak 1992 ve sonrası doğmuş olmak gerekir. Resmî Gazete ilanına göre son başvuru 31 Aralık 2026 saat 17:00 (başlangıç 14 Aralık 09:00).",
+  "basSaat": "09:00",
+  "sonSaat": "17:00"
+ },
+ {
+  "nitelik": [],
+  "yasMin": null,
+  "cinsiyet": null,
+  "ikamet": null,
+  "sartlar": [],
+  "id": "ndk-2026-7",
+  "kurum": "Nükleer Düzenleme Kurumu",
+  "kadro": "Veri Hazırlama ve Kontrol İşletmeni",
+  "adet": 7,
+  "il": "Ankara",
+  "istihdam": "Kadrolu",
+  "ogrenim": [
+   "lisans"
+  ],
+  "bolum": "İktisadi ve İdari Bilimler, İktisat, İşletme, Siyasal Bilgiler, Yönetim Bilimleri, İnsan ve Toplum Bilimleri vb. 4 yıllık fakülteler (denklik kabul edilen bölümler)",
+  "puan": {
+   "lisans": {
+    "tur": "P3",
+    "min": 80
+   }
+  },
+  "kpssYillari": [
+   2026
+  ],
+  "yasMax": null,
+  "askerlik": true,
+  "baslangic": "2026-12-21",
+  "basSaat": "14:00",
+  "sonBasvuru": "2026-12-31",
+  "sonSaat": "23:59",
+  "basvuru": "Kariyer Kapısı",
+  "basvuruNasil": "e-Devlet > \"Nükleer Düzenleme Kurumu - Kariyer Kapısı Kamu İşe Alım\" hizmeti veya kariyerkapisi.gov.tr üzerinden. Ek-1 özgeçmiş formu yüklenir; listedeki dışındaki bölümlerden başvuranlar denklik belgesi yükler. Posta kabul edilmez.",
+  "link": "https://kariyerkapisi.gov.tr",
+  "sinav": "Sözlü sınav (25-29 Ocak 2027, Ankara)",
+  "notlar": "Resmî Gazete 10.12.2026 ilanı. Başvuru henüz başlamadı (yakında açılacak). KPSS ile sınav puanı ortalaması en az 70 olmalı."
+ },
+ {
+  "id": "bursabb-2027-90",
+  "kurum": "Bursa Büyükşehir Belediyesi",
+  "kadro": "Zabıta Memuru",
+  "adet": 90,
+  "il": "Bursa",
+  "istihdam": "Kadrolu",
+  "ogrenim": [
+   "onlisans",
+   "lisans"
+  ],
+  "nitelik": [],
+  "puan": {
+   "onlisans": {
+    "tur": "P93",
+    "min": 70
+   },
+   "lisans": {
+    "tur": "P3",
+    "min": 70
+   }
+  },
+  "kpssYillari": [
+   2026
+  ],
+  "yasMin": null,
+  "yasMax": null,
+  "cinsiyet": null,
+  "askerlik": true,
+  "sartlar": [
+   "EH:B"
+  ],
+  "ikamet": null,
+  "bolum": "Lisans (45): işletme, iktisat, kamu yönetimi, siyaset bilimi, maliye (35); turizm ve İngilizce mütercim-tercümanlık (10) · Ön lisans (45)",
+  "baslangic": "2026-12-28",
+  "sonBasvuru": "2027-01-08",
+  "basvuru": "Belediye sitesi (e-ön başvuru) + şahsen",
+  "basvuruNasil": "28 Aralık – 3 Ocak arası belediye sitesinden elektronik ön başvuru; 4 – 8 Ocak arası belgelerle şahsen teslim.",
+  "link": "https://www.bursa.bel.tr",
+  "sinav": "Yazılı (23 Ocak 2027) ve uygulamalı sınav",
+  "notlar": "Yaş, boy ve kilo şartları ilan metnindedir."
+ },
+ {
+  "id": "tcdd-2027-3",
+  "kurum": "TCDD Genel Müdürlüğü",
+  "kadro": "Müfettiş Yardımcısı",
+  "adet": 3,
+  "il": "Ankara",
+  "istihdam": "Kadrolu",
+  "ogrenim": [
+   "lisans"
+  ],
+  "nitelik": [],
+  "puan": null,
+  "puanNot": "2025 veya 2026 KPSS (A grubu) P48 puan türünden en az 70; en yüksek puanlı 60 aday arasında olmak",
+  "kpssYillari": [
+   2025,
+   2026
+  ],
+  "yasMin": null,
+  "yasMax": 35,
+  "cinsiyet": null,
+  "askerlik": true,
+  "sartlar": [],
+  "ikamet": null,
+  "bolum": "Hukuk, siyasal bilgiler, iktisat, işletme, iktisadi ve idari bilimler veya denkliği kabul edilen 4 yıllık bölümler",
+  "baslangic": "2026-12-08",
+  "sonBasvuru": "2027-01-08",
+  "basvuru": "Şahsen veya posta",
+  "basvuruNasil": "TCDD Genel Müdürlüğü Teftiş Kurulu Başkanlığına şahsen ya da posta ile başvurulur.",
+  "link": "https://www.tcdd.gov.tr/duyurular",
+  "sinav": "Yazılı sınav (24 Ocak 2027) ve sözlü sınav",
+  "notlar": "Sınava en fazla ikinci kez giriliyor olmalı."
+ },
+ {
+  "nitelik": [],
+  "yasMin": null,
+  "cinsiyet": null,
+  "ikamet": null,
+  "sartlar": [],
+  "id": "hmb-muhasebat-2027-10",
+  "kurum": "Hazine ve Maliye Bakanlığı (Muhasebat Genel Müdürlüğü)",
+  "kadro": "Stajyer Muhasebat Kontrolörü",
+  "adet": 10,
+  "il": "Ankara",
+  "istihdam": "Kadrolu",
+  "ogrenim": [
+   "lisans"
+  ],
+  "bolum": "İktisadi ve idari bilimler, siyasal bilgiler, iktisat, işletme, hukuk fakülteleri (4 yıllık) veya denkliği kabul edilenler",
+  "puan": {
+   "lisans": {
+    "tur": "P48",
+    "min": 80
+   }
+  },
+  "kpssYillari": [
+   2025,
+   2026
+  ],
+  "yasMax": 34,
+  "askerlik": null,
+  "baslangic": "2026-12-28",
+  "basSaat": "08:30",
+  "sonBasvuru": "2027-01-08",
+  "sonSaat": "23:59",
+  "basvuru": "Kariyer Kapısı",
+  "basvuruNasil": "kariyerkapisi.gov.tr (Kariyer Kapısı Platformu) üzerinden elektronik ortamda; vesikalık fotoğraf yüklenir. Şahsen, kargo veya posta kabul edilmez.",
+  "link": "https://kariyerkapisi.gov.tr",
+  "sinav": "Yazılı sınav 11 Nisan 2027 (Ankara) ve sözlü sınav",
+  "notlar": "Resmî Gazete 11.12.2026 ilanı. Başvuru henüz başlamadı (yakında açılacak). 1 Ocak 1992 ve sonrası doğumlular başvurabilir; sınava en fazla iki kez girilmiş olmalı."
+ },
+ {
+  "id": "zeytinburnu-2027-30",
+  "kurum": "Zeytinburnu Belediyesi",
+  "kadro": "Zabıta Memuru",
+  "adet": 30,
+  "il": "İstanbul",
+  "istihdam": "Kadrolu",
+  "ogrenim": [
+   "onlisans"
+  ],
+  "nitelik": [],
+  "puan": {
+   "onlisans": {
+    "tur": "P93",
+    "min": 70
+   }
+  },
+  "kpssYillari": [
+   2026
+  ],
+  "yasMin": null,
+  "yasMax": null,
+  "cinsiyet": null,
+  "askerlik": true,
+  "sartlar": [],
+  "ikamet": null,
+  "baslangic": "2027-01-11",
+  "sonBasvuru": "2027-01-13",
+  "sonSaat": "16:30",
+  "basvuru": "Şahsen (belediye)",
+  "basvuruNasil": "Zeytinburnu Belediye Başkanlığına şahsen, 09.30–12.00 ve 13.00–16.30 arasında. Posta ile başvuru kabul edilmez.",
+  "link": "https://www.zeytinburnu.istanbul",
+  "sinav": "Sözlü ve uygulamalı sınav (1 Şubat 2027)",
+  "notlar": "27 erkek, 3 kadın kadrosu. Boy: erkek en az 1,67 m, kadın en az 1,60 m. Erkek adaylarda en az B sınıfı sürücü belgesi."
  }
 ]
