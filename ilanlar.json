@@ -113,7 +113,7 @@
    2025,
    2026
   ],
-  "yasMax": 34,
+  "yasMax": 35,
   "askerlik": true,
   "baslangic": "2026-12-07",
   "sonBasvuru": "2026-12-18",
@@ -149,7 +149,7 @@
   "kpssYillari": [
    2026
   ],
-  "yasMax": 29,
+  "yasMax": 30,
   "askerlik": true,
   "baslangic": "2026-12-14",
   "basSaat": "08:00",
@@ -526,7 +526,7 @@
   "kpssYillari": [
    2026
   ],
-  "yasMax": 29,
+  "yasMax": 30,
   "askerlik": true,
   "baslangic": "2026-12-21",
   "basSaat": "10:00",
@@ -557,7 +557,7 @@
    2026
   ],
   "yasMin": null,
-  "yasMax": 34,
+  "yasMax": 35,
   "cinsiyet": null,
   "askerlik": true,
   "sartlar": [
@@ -631,7 +631,7 @@
    2026
   ],
   "yasMin": 18,
-  "yasMax": 34,
+  "yasMax": 35,
   "cinsiyet": "erkek",
   "askerlik": true,
   "sartlar": [
@@ -713,7 +713,7 @@
    2026
   ],
   "yasMin": 18,
-  "yasMax": 34,
+  "yasMax": 35,
   "cinsiyet": "kadin",
   "askerlik": null,
   "sartlar": [
@@ -848,7 +848,7 @@
   "puanNot": "Son başvuru tarihinde geçerli KPSS’den (A grubu) İİBF grubu için P48, hukuk için P4 puan türünden en az 80",
   "kpssYillari": [],
   "yasMin": null,
-  "yasMax": 34,
+  "yasMax": 35,
   "cinsiyet": null,
   "askerlik": true,
   "sartlar": [
@@ -969,7 +969,7 @@
    2025,
    2026
   ],
-  "yasMax": 34,
+  "yasMax": 35,
   "askerlik": null,
   "baslangic": "2026-12-28",
   "basSaat": "08:30",
