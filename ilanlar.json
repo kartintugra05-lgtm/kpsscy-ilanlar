@@ -162,6 +162,57 @@
   "notlar": "Başvuru henüz başlamadı (yakında açılacak). Sınav tarihinde 30 yaşını doldurmamış olmak. Boy: erkek en az 1,67 m, kadın en az 1,60 m. En az B sınıfı sürücü belgesi."
  },
  {
+  "id": "hsk-2026-8",
+  "kurum": "Hâkimler ve Savcılar Kurulu",
+  "kadro": "Veri Hazırlama ve Kontrol İşletmeni (7), İstatistikçi (1)",
+  "adet": 8,
+  "il": "Ankara",
+  "istihdam": "Kadrolu (4/A)",
+  "ogrenim": [
+   "lise",
+   "onlisans",
+   "lisans"
+  ],
+  "nitelik": [],
+  "bolum": "İşletmen: bilgisayar/adalet bölümleri veya en az lise + daktilo/bilgisayar sertifikası; İstatistikçi: fakültelerin ilgili bölümü",
+  "puan": {
+   "lise": {
+    "tur": "P94",
+    "min": 70
+   },
+   "onlisans": {
+    "tur": "P93",
+    "min": 70
+   },
+   "lisans": {
+    "tur": "P3",
+    "min": 70
+   }
+  },
+  "puanNot": "2026 KPSS (B grubu); işletmen için öğrenim düzeyine göre P94/P93/P3, istatistikçi için P3, en az 70",
+  "kpssYillari": [
+   2026
+  ],
+  "yasMin": 18,
+  "yasMax": 35,
+  "cinsiyet": null,
+  "askerlik": true,
+  "sartlar": [
+   "1 Ocak 1991 ve sonrası doğumlu olmak",
+   "Sosyal güvenlik kurumundan emeklilik/yaşlılık/malullük aylığı almamak"
+  ],
+  "ikamet": null,
+  "baslangic": "2026-12-14",
+  "basSaat": null,
+  "sonBasvuru": "2026-12-18",
+  "sonSaat": "23:59",
+  "basvuru": "Kariyer Kapısı",
+  "basvuruNasil": "e-Devlet şifresiyle Kariyer Kapısı > Kamu İşe Alım ekranından yalnızca bir kadroya başvurulur; şahsen/posta/kargo kabul edilmez. SGK hizmet dökümü ve (gerekirse) sertifika sisteme yüklenir.",
+  "link": "https://kariyerkapisi.gov.tr/isealim",
+  "sinav": "İşletmen: uygulamalı klavye sınavı (9 Ocak 2027) + sözlü (28 Ocak 2027); istatistikçi: sözlü (28 Ocak 2027)",
+  "notlar": "Resmî kaynak: hsk.gov.tr duyuru metni. Başvuru henüz başlamadı (yakında açılacak)."
+ },
+ {
   "id": "rekabet-2026-55",
   "kurum": "Rekabet Kurumu",
   "kadro": "Rekabet Uzman Yardımcısı",
@@ -486,6 +537,47 @@
   "notlar": "Başvuru henüz başlamadı (yakında açılacak). Sınav tarihinde 30 yaşını doldurmamış olmak. Boy: erkek en az 1,67 m, kadın en az 1,60 m. En az B sınıfı sürücü belgesi."
  },
  {
+  "id": "ktb-uzman-yrd-2026-20",
+  "kurum": "Kültür ve Turizm Bakanlığı",
+  "kadro": "Kültür ve Turizm Uzman Yardımcısı",
+  "adet": 20,
+  "il": "Ankara",
+  "istihdam": "Kadrolu",
+  "ogrenim": [
+   "lisans"
+  ],
+  "nitelik": [],
+  "bolum": "Mimarlık (3), Şehir ve Bölge Planlama (3), Makine Müh. (3), Çevre Müh. (2), Sanat Tarihi (1), İktisat/İşletme (3), Kamu Yönetimi/Siyaset Bilimi (2), Uluslararası İlişkiler (3)",
+  "puan": {
+   "lisans": {
+    "tur": "P3 / P28 / P29 / P34 (bölüme göre)",
+    "min": 80
+   }
+  },
+  "puanNot": "2025 veya 2026 KPSS’den bölüme göre P3, P28, P29 veya P34 puan türünden en az 80",
+  "kpssYillari": [
+   2025,
+   2026
+  ],
+  "yasMin": null,
+  "yasMax": 34,
+  "cinsiyet": null,
+  "askerlik": true,
+  "sartlar": [
+   "1 Ocak 1992 ve sonrası doğumlu olmak"
+  ],
+  "ikamet": null,
+  "baslangic": "2026-12-09",
+  "basSaat": null,
+  "sonBasvuru": "2026-12-23",
+  "sonSaat": "23:59",
+  "basvuru": "Kariyer Kapısı",
+  "basvuruNasil": "e-Devlet veya kariyerkapisi.gov.tr/isealim üzerinden çevrimiçi başvuru yapılır.",
+  "link": "https://kariyerkapisi.gov.tr/isealim",
+  "sinav": "Yalnızca sözlü sınav (Ankara); kadro başına 4 aday çağrılır, tarih sonradan ktb.gov.tr’de ilan edilir",
+  "notlar": "Kamu İlan Portalı (25.11.2026) metnine dayanır; ikincil kaynaklar tutarlı. Bakanlık sitesinde duyuru listelenmiştir ancak ilan PDF’i açılamadı."
+ },
+ {
   "id": "ytb-2026-11",
   "kurum": "Yurtdışı Türkler ve Akraba Topluluklar Başkanlığı",
   "kadro": "Alan Uzmanı",
@@ -519,6 +611,131 @@
   "link": "https://kariyerkapisi.gov.tr/isealim",
   "sinav": "Yazılı sınav 23.01.2027 (Ankara), ardından sözlü sınav; geçme puanı 70",
   "notlar": "Resmî Gazete 02.12.2026 ilanı."
+ },
+ {
+  "id": "marmara-2026-3",
+  "kurum": "Marmara Üniversitesi",
+  "kadro": "Destek Personeli (Şoför)",
+  "adet": 3,
+  "il": "İstanbul",
+  "istihdam": "4/B Sözleşmeli",
+  "ogrenim": [
+   "lise"
+  ],
+  "nitelik": [
+   "B veya E sınıfı sürücü belgesi",
+   "En az 2 yıl şoförlük tecrübesi (SGK dökümü ile)"
+  ],
+  "puan": {
+   "lise": {
+    "tur": "P94",
+    "min": null
+   }
+  },
+  "puanNot": "2026 KPSS (B) P94 puanı esas alınır; asgari puan şartı yok",
+  "kpssYillari": [
+   2026
+  ],
+  "yasMin": 18,
+  "yasMax": 34,
+  "cinsiyet": "Erkek",
+  "askerlik": true,
+  "sartlar": [
+   "35 yaşını doldurmamış olmak",
+   "Yükseköğretimde aktif/pasif örgün lisans öğrencisi olmamak ve lisans/önlisans mezunu olmamak",
+   "Vardiyalı çalışmaya engel sağlık sorunu olmamak"
+  ],
+  "ikamet": null,
+  "baslangic": "2026-12-11",
+  "basSaat": "09:00",
+  "sonBasvuru": "2026-12-25",
+  "sonSaat": "13:00",
+  "basvuru": "Kariyer Kapısı",
+  "basvuruNasil": "kariyerkapisi.gov.tr/isealim üzerinden başvurulur; sistemden alınan “Aday Başvuru Bilgileri” belgesi ve diğer belgeler süre içinde Göztepe Yerleşkesi Personel Daire Başkanlığı’na elden teslim edilir. Posta kabul edilmez.",
+  "link": "https://kariyerkapisi.gov.tr/isealim",
+  "sinav": "Sözlü sınav, 30 Aralık 2026, Göztepe Yerleşkesi",
+  "notlar": "Resmî Gazete 11.12.2026 ilanı (pdb.marmara.edu.tr)."
+ },
+ {
+  "id": "comu-2026-2",
+  "kurum": "Çanakkale Onsekiz Mart Üniversitesi",
+  "kadro": "Psikolog",
+  "adet": 2,
+  "il": "Çanakkale",
+  "istihdam": "4/B Sözleşmeli",
+  "ogrenim": [
+   "lisans"
+  ],
+  "nitelik": [],
+  "bolum": "Psikoloji",
+  "puan": {
+   "lisans": {
+    "tur": "P3",
+    "min": 60
+   }
+  },
+  "puanNot": "2026 KPSS (B grubu) P3 puanından en az 60",
+  "kpssYillari": [
+   2026
+  ],
+  "yasMin": 18,
+  "yasMax": null,
+  "cinsiyet": null,
+  "askerlik": true,
+  "sartlar": [
+   "Sosyal güvenlik kurumundan emeklilik/yaşlılık aylığı almamak"
+  ],
+  "ikamet": null,
+  "baslangic": "2026-12-11",
+  "basSaat": "09:00",
+  "sonBasvuru": "2026-12-25",
+  "sonSaat": "13:00",
+  "basvuru": "Kariyer Kapısı",
+  "basvuruNasil": "e-Devlet’te “Çanakkale Onsekiz Mart Üniversitesi Rektörlüğü-Kariyer Kapısı Kamu İşe Alım” hizmeti veya kariyerkapisi.gov.tr/isealim üzerinden başvurulur.",
+  "link": "https://kariyerkapisi.gov.tr/isealim",
+  "sinav": "Sınav yok; KPSS puan sırasına göre yerleştirme (yedek: kadronun 2 katı)",
+  "notlar": "İlan 11.12.2026 (personel.comu.edu.tr’de listelenir; Resmî Gazete)."
+ },
+ {
+  "id": "btu-2026-2",
+  "kurum": "Bursa Teknik Üniversitesi",
+  "kadro": "Destek Personeli",
+  "adet": 2,
+  "il": "Bursa",
+  "istihdam": "4/B Sözleşmeli",
+  "ogrenim": [
+   "lise"
+  ],
+  "nitelik": [],
+  "puan": {
+   "lise": {
+    "tur": "P94",
+    "min": 70
+   }
+  },
+  "puanNot": "2026 KPSS (B) P94 puanından en az 70",
+  "kpssYillari": [
+   2026
+  ],
+  "yasMin": 18,
+  "yasMax": 34,
+  "cinsiyet": "Kadın",
+  "askerlik": null,
+  "sartlar": [
+   "35 yaşından gün almamış olmak",
+   "Yükseköğretimde örgün eğitimde aktif/pasif kaydı olmamak veya mezun olmamak (açık/uzaktan öğretim hariç)",
+   "Temizlik, taşıma, bahçe bakımı ve yiyecek-içecek servisi görevlerinin tamamını yapmak"
+  ],
+  "ikamet": null,
+  "baslangic": "2026-12-10",
+  "basSaat": "09:00",
+  "sonBasvuru": "2026-12-28",
+  "sonSaat": "13:00",
+  "basvuru": "Kariyer Kapısı",
+  "basvuruNasil": "e-Devlet’te “Bursa Teknik Üniversitesi-Kariyer Kapısı Kamu İşe Alım” veya kariyerkapisi.gov.tr/isealim üzerinden; barkodlu SGK hizmet dökümü yüklenir. Şahsen/posta kabul edilmez.",
+  "link": "https://kariyerkapisi.gov.tr/isealim",
+  "sinav": "Sınav yok; KPSS puan sırasına göre; sonuçlar 6 Ocak 2027’de btu.edu.tr’de",
+  "notlar": "İlan 10.12.2026 (btu.edu.tr duyuru PDF’i ve Resmî Gazete)."
  },
  {
   "id": "ktb-2026-6",
@@ -619,6 +836,46 @@
   "link": "https://kariyerkapisi.gov.tr",
   "sinav": "Sözlü sınav (25-29 Ocak 2027, Ankara)",
   "notlar": "Resmî Gazete 10.12.2026 ilanı. Başvuru henüz başlamadı (yakında açılacak). KPSS ile sınav puanı ortalaması en az 70 olmalı."
+ },
+ {
+  "id": "sb-mufettis-2026-35",
+  "kurum": "Sağlık Bakanlığı (Teftiş Kurulu Başkanlığı)",
+  "kadro": "Müfettiş Yardımcısı",
+  "adet": 35,
+  "il": "Ankara",
+  "istihdam": "Kadrolu",
+  "ogrenim": [
+   "lisans"
+  ],
+  "nitelik": [],
+  "bolum": "I. Grup (20): İktisadi ve İdari Bilimler, Siyasal Bilgiler, İktisat, İşletme fakülteleri · II. Grup (15): Hukuk fakültesi",
+  "puan": {
+   "lisans": {
+    "tur": "P48 (İİBF grubu) / P4 (hukuk)",
+    "min": 80
+   }
+  },
+  "puanNot": "Başvuru son gününde geçerli KPSS’den en az 80",
+  "kpssYillari": [],
+  "yasMin": null,
+  "yasMax": 34,
+  "cinsiyet": null,
+  "askerlik": true,
+  "sartlar": [
+   "1 Ocak 1992 ve sonrası doğumlu olmak",
+   "Adli sicil yönünden müfettişliğe engel hali olmamak",
+   "Yurdun her yerinde görev ve yolculuğa elverişli olmak"
+  ],
+  "ikamet": null,
+  "baslangic": "2026-12-21",
+  "basSaat": null,
+  "sonBasvuru": "2026-12-31",
+  "sonSaat": "23:59",
+  "basvuru": "Kariyer Kapısı",
+  "basvuruNasil": "e-Devlet (Sağlık Bakanlığı Kariyer Kapısı Kamu İşe Alım) veya kariyerkapisi.gov.tr/isealim üzerinden; vesikalık fotoğraf ve el yazılı özgeçmiş yüklenir. Şahsen/posta kabul edilmez.",
+  "link": "https://kariyerkapisi.gov.tr/isealim",
+  "sinav": "Sözlü sınav (Ankara); kadronun 4 katı (140) aday çağrılır, 18 Ocak–12 Şubat 2027 arası",
+  "notlar": "Resmî Gazete 28.11.2026 ilanı; resmî metin: dosyamerkez.saglik.gov.tr. Bazı ikincil kaynaklarda başlığındaki 12 Aralık tarihi hatalıdır. Başvuru henüz başlamadı (yakında açılacak)."
  },
  {
   "id": "bursabb-2027-90",
