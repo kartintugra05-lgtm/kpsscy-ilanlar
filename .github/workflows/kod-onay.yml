@@ -1,0 +1,25 @@
+name: Nitelik kodları onay bildirimi
+# Günlük görev yeni bir kod listesi adayı (KOD-ONAY.md) yüklediğinde depo sahibine issue açar.
+# Uygulama aday dosyayı indirmez; liste ancak `node scripts/kod-uret.js onayla` ile canlıya geçer.
+on:
+  push:
+    branches: [main]
+    paths: [KOD-ONAY.md]
+permissions:
+  contents: read
+  issues: write
+jobs:
+  bildir:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Issue aç
+        if: hashFiles('KOD-ONAY.md') != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          baslik="Nitelik kodları onay bekliyor: $(grep -m1 -o 'KPSS-[0-9/]*' KOD-ONAY.md || echo yeni dönem)"
+          if gh issue list --state open --search "$baslik in:title" --json number --jq '.[0].number' | grep -q .; then
+            echo "Açık issue zaten var"; exit 0
+          fi
+          gh issue create --title "$baslik" --body-file KOD-ONAY.md
