@@ -1413,5 +1413,79 @@
   "basvuru": "ÖSYM (ais.osym.gov.tr)",
   "basvuruNasil": "ÖSYM AİS (ais.osym.gov.tr) ya da ÖSYM mobil uygulamasından ön başvuru yapılır; ücret kart ile ödenir. Ön başvuru sonrası nihai başvuru 29 Ocak-3 Şubat 2027 (geç başvuru 8 Şubat).",
   "link": "https://ais.osym.gov.tr"
+ },
+ {
+  "id": "dika-2026-4",
+  "kurum": "Dicle Kalkınma Ajansı",
+  "kadro": "Uzman Personel",
+  "adet": 4,
+  "il": "Mardin",
+  "istihdam": "4/B Sözleşmeli",
+  "ogrenim": [
+   "lisans"
+  ],
+  "nitelik": [],
+  "puan": null,
+  "puanNot": "Bölüme göre P1-P3, P4, P14-P16, P19-P21, P24-P26, P29-P31, P34-P36 veya P39-P41 puan türlerinden en az 80",
+  "kpssYillari": [
+   2025,
+   2026
+  ],
+  "yasMin": null,
+  "yasMax": null,
+  "cinsiyet": null,
+  "askerlik": true,
+  "sartlar": [
+   "YDS:C"
+  ],
+  "ikamet": null,
+  "bolum": "Grup 1 (1): iktisat, işletme, maliye · Grup 2 (1): siyaset bilimi ve kamu yönetimi, çalışma ekonomisi ve endüstri ilişkileri, uluslararası ilişkiler, hukuk · Grup 3 (2): istatistik, matematik, şehir ve bölge planlama, bilgisayar/çevre/endüstri/elektrik/elektrik-elektronik/inşaat/işletme/makine/matematik/yazılım mühendisliği",
+  "baslangic": "2026-12-04",
+  "sonBasvuru": "2026-12-18",
+  "sonSaat": "23:59",
+  "basvuru": "Kariyer Kapısı",
+  "basvuruNasil": "e-Devlet şifresiyle kariyerkapisi.gov.tr üzerinden Dicle Kalkınma Ajansı sınav başvuru bağlantısından elektronik ortamda yapılır; elden, e-posta ya da posta ile başvuru kabul edilmez. Her aday yalnızca bir pozisyona başvurabilir.",
+  "link": "https://www.dika.org.tr/duyuru/ajansimiza-dort-uzman-personel-alimi/322",
+  "sinav": "Başvuru değerlendirmesi ve sözlü sınav",
+  "notlar": "YDS/e-YDS İngilizce son 5 yılda en az 70 (YÖKDİL geçersiz). Mülakata çağrılacaklar 30 Aralık 2026'da açıklanır. Resmî Gazete ilanı 14 Kasım 2026."
+ },
+ {
+  "id": "mersinbb-2027-40",
+  "kurum": "Mersin Büyükşehir Belediyesi",
+  "kadro": "İtfaiye Eri",
+  "adet": 40,
+  "il": "Mersin",
+  "istihdam": "Kadrolu",
+  "ogrenim": [
+   "onlisans"
+  ],
+  "nitelik": [],
+  "puan": {
+   "onlisans": {
+    "tur": "P93",
+    "min": 60
+   }
+  },
+  "kpssYillari": [
+   2026
+  ],
+  "yasMin": null,
+  "yasMax": 30,
+  "cinsiyet": null,
+  "askerlik": true,
+  "sartlar": [
+   "EH:C"
+  ],
+  "ikamet": null,
+  "bolum": "İtfaiyecilik ve sivil savunma, itfaiyecilik ve yangın güvenliği, sivil savunma ve itfaiyecilik ön lisans programları",
+  "baslangic": "2027-02-15",
+  "basSaat": "08:00",
+  "sonBasvuru": "2027-02-19",
+  "sonSaat": "17:00",
+  "basvuru": "Şahsen (belediye)",
+  "basvuruNasil": "www.mersin.bel.tr adresinden başvuru formunu doldurup çıktısını imzalayın; belgelerle birlikte 15–19 Şubat 2027 arasında mesai saatlerinde (08:00–12:00, 13:00–17:00) İtfaiye Dairesi Başkanlığı Ata Eğitim Merkezi, Toroslar/Mersin adresine şahsen teslim edin. Posta ve e-posta kabul edilmez.",
+  "link": "https://www.mersin.bel.tr/duyuru/mersin-buyuksehir-belediye-baskanligina-ilk-defa-atanmak-uzere-itfaiye-eri-alim-ilani-1797342020",
+  "sinav": "Yazılı (16 Mart 2027) ve uygulamalı sınav (17–23 Mart 2027)",
+  "notlar": "Boy: erkek en az 1,67 m, kadın en az 1,60 m; boy-kilo farkı 10 kg'ı geçmemeli. Kapalı alan/dar alan/yükseklik fobisi olmamalı. Sınava çağrılanlar 3 Mart 2027'de açıklanır. Başvuru henüz başlamadı (yakında açılacak)."
  }
 ]
