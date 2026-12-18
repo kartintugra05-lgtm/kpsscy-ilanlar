@@ -1,46 +1,5 @@
 [
  {
-  "id": "kgm-2026-14",
-  "kurum": "Karayolları Genel Müdürlüğü",
-  "kadro": "Mühendis ve Büro Personeli",
-  "adet": 14,
-  "il": "Türkiye geneli",
-  "istihdam": "4/B Sözleşmeli",
-  "ogrenim": [
-   "onlisans",
-   "lisans"
-  ],
-  "nitelik": [],
-  "puan": {
-   "onlisans": {
-    "tur": "P93",
-    "min": 70
-   },
-   "lisans": {
-    "tur": "P3",
-    "min": 70
-   }
-  },
-  "kpssYillari": [
-   2026
-  ],
-  "yasMin": null,
-  "yasMax": null,
-  "cinsiyet": null,
-  "askerlik": true,
-  "sartlar": [],
-  "ikamet": null,
-  "baslangic": "2026-12-03",
-  "sonBasvuru": "2026-12-17",
-  "sonSaat": "23:59",
-  "basvuru": "Kariyer Kapısı",
-  "basvuruNasil": "e-Devlet şifresiyle Kariyer Kapısı > Kamu İşe Alım ekranından yapılır. Yalnızca bir tercih yapılabilir.",
-  "link": "https://kariyerkapisi.gov.tr/isealim",
-  "sinav": "Sınav yok, KPSS sıralaması",
-  "notlar": "Kadroların bölüm şartları ilan metnindeki tabloda yer alır.",
-  "basSaat": "00:00"
- },
- {
   "nitelik": [],
   "yasMin": null,
   "cinsiyet": null,
@@ -113,7 +72,7 @@
   "basvuruNasil": "Başvuru formu ve belgelerle Karatay Belediyesi İnsan Kaynakları ve Eğitim Müdürlüğüne (Aziziye Mah. Garaj Cad. No:5) mesai günlerinde 08:00-17:00 arası şahsen. Posta kabul edilmez.",
   "link": "https://www.karatay.bel.tr",
   "sinav": "Sözlü ve uygulamalı sınav (7 Ocak 2027, 09:00); sınava çağrılanlar 25.12.2026'da ilan edilir",
-  "notlar": "Başvuru henüz başlamadı (yakında açılacak). Sınav tarihinde 30 yaşını doldurmamış olmak. Boy: erkek en az 1,67 m, kadın en az 1,60 m. En az B sınıfı sürücü belgesi."
+  "notlar": "Sınav tarihinde 30 yaşını doldurmamış olmak. Boy: erkek en az 1,67 m, kadın en az 1,60 m. En az B sınıfı sürücü belgesi."
  },
  {
   "id": "hsk-2026-8",
@@ -1728,5 +1687,169 @@
   "bolum": "En az dört yıllık dini yüksek öğrenim (ilahiyat vb.)",
   "sinav": "Yazılı sınav 3 Nisan 2027 (Ankara), ardından sözlü; her birinden en az 70",
   "notlar": "Resmî Gazete 17.12.2026 (ilan 13137/1-1 sayfasını izleyen ilan). Yazılı sınav ücreti 750 TL. 1 Ocak 1992 ve sonrası doğumlular. Başvuru henüz başlamadı (yakında açılacak). İkincil kaynak: memurlar.net."
+ },
+ {
+  "id": "konya-bb-itfaiye-2027-100",
+  "kurum": "Konya Büyükşehir Belediyesi",
+  "kadro": "İtfaiye Eri",
+  "adet": 100,
+  "il": "Konya",
+  "istihdam": "Kadrolu",
+  "ogrenim": [
+   "onlisans"
+  ],
+  "nitelik": [],
+  "bolum": "İtfaiyecilik ve yangın güvenliği, itfaiyecilik ve sivil savunma, sivil savunma ve itfaiyecilik (91 kadro, C sınıfı ehliyet); mekatronik, otomotiv teknolojisi, oto elektrik-elektronik, motor/makine motor (6 kadro); elektronik haberleşme, haberleşme teknolojisi (3 kadro) önlisans programları",
+  "puan": {
+   "onlisans": {
+    "tur": "P93",
+    "min": 65
+   }
+  },
+  "kpssYillari": [
+   2026
+  ],
+  "yasMin": null,
+  "yasMax": 30,
+  "cinsiyet": "erkek",
+  "askerlik": true,
+  "sartlar": [
+   "EH:B"
+  ],
+  "ikamet": null,
+  "baslangic": "2027-01-25",
+  "basSaat": null,
+  "sonBasvuru": "2027-01-29",
+  "sonSaat": "17:00",
+  "basvuru": "Şahsen (belediye)",
+  "basvuruNasil": "konya.bel.tr adresinden başvuru formunu alıp doldurun; belgelerle birlikte 25–29 Ocak 2027 mesai bitimine kadar Sancak İtfaiye Merkezi'ne (Kosova Mah. Veysel Karani Cad. No:156 Selçuklu/Konya) şahsen başvurun. Boy-kilo ölçümü başvuruda yapılır. Posta kabul edilmez.",
+  "link": "https://www.konya.bel.tr/duyuru/konya-buyuksehir-belediye-baskanligina-ilk-defa-atanmak-uzere-itfaiye-eri-alim-ilani",
+  "sinav": "Sözlü ve uygulamalı sınav 22 Şubat 2027 09:00; sınava çağrılanlar 18.02.2027'de ilan edilir",
+  "notlar": "Sadece erkek. 91 kadro için en az C, 9 kadro için en az B sürücü belgesi. Boy en az 1,67 m, boy-kilo farkı 10 kg'ı geçmemeli; kapalı alan/dar alan/yükseklik fobisi olmamalı. Sınav tarihinde 30 yaşını doldurmamış olmak. Başvuru henüz başlamadı (yakında açılacak)."
+ },
+ {
+  "id": "konya-bb-memur-2027-146",
+  "kurum": "Konya Büyükşehir Belediyesi",
+  "kadro": "Mühendis (52), mimar/şehir plancısı/iç mimar/peyzaj mimarı, tercüman (2), tekniker (28), memur (52)",
+  "adet": 146,
+  "il": "Konya",
+  "istihdam": "Kadrolu",
+  "ogrenim": [
+   "onlisans",
+   "lisans"
+  ],
+  "nitelik": [],
+  "bolum": "Lisans: bilgisayar/yazılım/yapay zeka, çevre, elektrik-elektronik, elektronik-haberleşme, elektrik, endüstri, harita, inşaat, kimya, makine mühendisliği; mimarlık, iç mimarlık, peyzaj mimarlığı, şehir ve bölge planlama; İngilizce mütercim-tercümanlık; kamu yönetimi, siyaset bilimi, işletme, iktisat. Önlisans: bilgisayar programcılığı, çevre, elektrik, harita-kadastro, inşaat, makine, mahalli idareler/adalet/hukuk büro yönetimi",
+  "puan": null,
+  "puanNot": "Lisans kadroları P3 (mühendis, mimar, plancı, tercüman en az 70; memur en az 60); önlisans kadroları P93 (bilgisayar, çevre, elektrik teknikeri en az 70; harita, inşaat, makine teknikeri en az 65; memur en az 60)",
+  "kpssYillari": [
+   2026
+  ],
+  "yasMin": null,
+  "yasMax": null,
+  "cinsiyet": null,
+  "askerlik": true,
+  "sartlar": [
+   "EH:B",
+   "Tercüman kadrosu (2): YDS İngilizce en az A düzeyi"
+  ],
+  "ikamet": null,
+  "baslangic": "2027-02-09",
+  "basSaat": null,
+  "sonBasvuru": "2027-02-11",
+  "sonSaat": "23:59",
+  "basvuru": "Kurum sitesi",
+  "basvuruNasil": "memuralim.konya.bel.tr adresinden 09–11 Şubat 2027 arasında elektronik ortamda, istenen belgeleri ekleyerek başvurun; belge asılları sınav tarihine kadar ibraz edilir. Her aday yalnızca bir kadroya başvurabilir.",
+  "link": "https://www.konya.bel.tr/duyuru/konya-buyuksehir-belediye-baskanligina-ilk-defa-atanmak-uzere-memur-alim-ilani-2",
+  "sinav": "Sözlü sınav 23 Mart 2027 08:30 (Meram, Konevi Ek Hizmet Binası); sınava çağrılanlar 18.02.2027'de ilan edilir",
+  "notlar": "Yaş sınırı yok, kadın/erkek. Dağılım: 52 mühendis/mimar/plancı kadrosu, 2 tercüman, 28 tekniker, 52 memur (36 lisans, 16 önlisans). Başvuru saati ilanda belirtilmemiş (23:59 varsayıldı). Başvuru henüz başlamadı (yakında açılacak)."
+ },
+ {
+  "id": "kadikoy-2027-31",
+  "kurum": "Kadıköy Belediyesi",
+  "kadro": "Zabıta Memuru",
+  "adet": 31,
+  "il": "İstanbul",
+  "istihdam": "Kadrolu",
+  "ogrenim": [
+   "lise",
+   "onlisans",
+   "lisans"
+  ],
+  "nitelik": [],
+  "bolum": "Lise: meslekî ve teknik Anadolu / teknik ve endüstri meslek liseleri (herhangi alan) 11; önlisans: herhangi bir program 10; lisans: iktisat, işletme, maliye, çalışma ekonomisi ve endüstri ilişkileri, uluslararası ilişkiler, kamu yönetimi, yerel yönetimler, siyaset bilimi 10",
+  "puan": {
+   "lise": {
+    "tur": "P94",
+    "min": 65
+   },
+   "onlisans": {
+    "tur": "P93",
+    "min": 65
+   },
+   "lisans": {
+    "tur": "P3",
+    "min": 65
+   }
+  },
+  "kpssYillari": [
+   2026
+  ],
+  "yasMin": null,
+  "yasMax": 30,
+  "cinsiyet": null,
+  "askerlik": true,
+  "sartlar": [
+   "EH:B"
+  ],
+  "ikamet": null,
+  "baslangic": "2027-03-15",
+  "basSaat": "08:30",
+  "sonBasvuru": "2027-03-19",
+  "sonSaat": "16:00",
+  "basvuru": "Şahsen (belediye)",
+  "basvuruNasil": "kadikoy.bel.tr adresinden başvuru formunu alıp doldurun; belgelerle birlikte 15–19 Mart 2027 mesai günlerinde 08:30–16:00 arası İnsan Kaynakları ve Eğitim Müdürlüğüne (Hasanpaşa Mah. Fahrettin Kerim Gökay Cad. No:2, Kadıköy) şahsen başvurun. Posta kabul edilmez.",
+  "link": "https://www.kadikoy.bel.tr/duyuru-detay/2027-yili-zabita-memuru-alim-ilani-1506",
+  "sinav": "Sözlü sınav 5–6 Nisan 2027, uygulamalı sınav 7–8 Nisan 2027 (09:30); sınava çağrılanlar 26.03.2027'de ilan edilir",
+  "notlar": "Dağılım: lise 9 erkek + 2 kadın; önlisans 8 erkek (en az A2 ehliyet) + 2 kadın; lisans 8 erkek + 2 kadın. Diğer kadrolar en az B ehliyet. Boy: erkek en az 1,67 m, kadın en az 1,60 m; boy-kilo farkı 10 kg'ı geçmemeli. Sınav tarihinde 30 yaşını doldurmamış olmak. Başvuru henüz başlamadı (yakında açılacak)."
+ },
+ {
+  "id": "adiyaman-bel-2027-3",
+  "kurum": "Adıyaman Belediyesi",
+  "kadro": "Mimar",
+  "adet": 3,
+  "il": "Adıyaman",
+  "istihdam": "Kadrolu",
+  "ogrenim": [
+   "lisans"
+  ],
+  "nitelik": [],
+  "bolum": "Mimarlık lisans programı",
+  "puan": {
+   "lisans": {
+    "tur": "P3",
+    "min": 65
+   }
+  },
+  "kpssYillari": [
+   2026
+  ],
+  "yasMin": null,
+  "yasMax": null,
+  "cinsiyet": null,
+  "askerlik": true,
+  "sartlar": [
+   "EH:B"
+  ],
+  "ikamet": null,
+  "baslangic": "2027-01-25",
+  "basSaat": "09:00",
+  "sonBasvuru": "2027-01-27",
+  "sonSaat": "17:00",
+  "basvuru": "Şahsen (belediye)",
+  "basvuruNasil": "25–27 Ocak 2027 mesai günlerinde 09:00–17:00 arası İnsan Kaynakları ve Eğitim Müdürlüğüne (Alitaşı Mah. Atatürk Bulvarı No:144, Merkez/Adıyaman) şahsen, iadeli taahhütlü posta ile ya da ilandaki e-posta adresine belgeleri ekleyerek elektronik olarak başvurun; asıllar sınav tarihine kadar ibraz edilir.",
+  "link": "https://ilan.memurlar.net/ilan/87278/adiyaman-belediyesi-3-mimar-alacak.html",
+  "sinav": "Sözlü sınav 22 Şubat 2027 10:00; sınava çağrılanlar 08.02.2027'de ilan edilir",
+  "notlar": "Kadro derecesi 6, Teknik Hizmetler. Resmî ilan 16–17 Aralık 2026. Başvuru henüz başlamadı (yakında açılacak)."
  }
 ]
