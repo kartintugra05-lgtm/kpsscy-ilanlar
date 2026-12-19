@@ -1,131 +1,5 @@
 [
  {
-  "nitelik": [],
-  "yasMin": null,
-  "cinsiyet": null,
-  "ikamet": null,
-  "sartlar": [],
-  "id": "kgm-mufettis-2026-2",
-  "kurum": "Karayolları Genel Müdürlüğü",
-  "kadro": "Müfettiş Yardımcısı",
-  "adet": 2,
-  "il": "Ankara",
-  "istihdam": "Kadrolu",
-  "ogrenim": [
-   "lisans"
-  ],
-  "bolum": "İnşaat mühendisliği (1); hukuk, iktisat, siyasal bilgiler, işletme, iktisadi ve idari bilimler (1)",
-  "puan": {
-   "lisans": {
-    "tur": "P48",
-    "min": 80
-   }
-  },
-  "puanNot": "KPSS A grubu 2025/2026: inşaat mühendisliği için P2, diğerleri için P48 en az 80; YDS/e-YDS İngilizce en az 60",
-  "kpssYillari": [
-   2025,
-   2026
-  ],
-  "yasMax": 35,
-  "askerlik": true,
-  "baslangic": "2026-12-07",
-  "sonBasvuru": "2026-12-18",
-  "sonSaat": "23:59",
-  "basvuru": "Kariyer Kapısı",
-  "basvuruNasil": "e-Devlet > \"Karayolları Genel Müdürlüğü - Kariyer Kapısı Kamu İşe Alım\" veya kariyerkapisi.gov.tr/isealim. El yazısı özgeçmiş taranıp yüklenir, vesikalık fotoğraf eklenir.",
-  "link": "https://kariyerkapisi.gov.tr/isealim",
-  "sinav": "Sözlü sınav (19 Ocak 2027, Ankara)",
-  "notlar": "Resmî Gazete 07.12.2026 ilanı. Sözlü sınav başarı notu en az 65."
- },
- {
-  "nitelik": [],
-  "yasMin": null,
-  "cinsiyet": null,
-  "ikamet": null,
-  "sartlar": [],
-  "id": "karatay-2026-9",
-  "kurum": "Karatay Belediyesi",
-  "kadro": "Zabıta Memuru",
-  "adet": 9,
-  "il": "Konya",
-  "istihdam": "Kadrolu",
-  "ogrenim": [
-   "onlisans"
-  ],
-  "bolum": "Pazarlama önlisans (Mahalli İdareler, Yerel Yönetimler, Pazarlama ve benzeri programlar; ilan tablosuna bakınız)",
-  "puan": {
-   "onlisans": {
-    "tur": "P93",
-    "min": 60
-   }
-  },
-  "kpssYillari": [
-   2026
-  ],
-  "yasMax": 30,
-  "askerlik": true,
-  "baslangic": "2026-12-14",
-  "basSaat": "08:00",
-  "sonBasvuru": "2026-12-18",
-  "sonSaat": "17:00",
-  "basvuru": "Şahsen (belediye)",
-  "basvuruNasil": "Başvuru formu ve belgelerle Karatay Belediyesi İnsan Kaynakları ve Eğitim Müdürlüğüne (Aziziye Mah. Garaj Cad. No:5) mesai günlerinde 08:00-17:00 arası şahsen. Posta kabul edilmez.",
-  "link": "https://www.karatay.bel.tr",
-  "sinav": "Sözlü ve uygulamalı sınav (7 Ocak 2027, 09:00); sınava çağrılanlar 25.12.2026'da ilan edilir",
-  "notlar": "Sınav tarihinde 30 yaşını doldurmamış olmak. Boy: erkek en az 1,67 m, kadın en az 1,60 m. En az B sınıfı sürücü belgesi."
- },
- {
-  "id": "hsk-2026-8",
-  "kurum": "Hâkimler ve Savcılar Kurulu",
-  "kadro": "Veri Hazırlama ve Kontrol İşletmeni (7), İstatistikçi (1)",
-  "adet": 8,
-  "il": "Ankara",
-  "istihdam": "Kadrolu (4/A)",
-  "ogrenim": [
-   "lise",
-   "onlisans",
-   "lisans"
-  ],
-  "nitelik": [],
-  "bolum": "İşletmen: bilgisayar/adalet bölümleri veya en az lise + daktilo/bilgisayar sertifikası; İstatistikçi: fakültelerin ilgili bölümü",
-  "puan": {
-   "lise": {
-    "tur": "P94",
-    "min": 70
-   },
-   "onlisans": {
-    "tur": "P93",
-    "min": 70
-   },
-   "lisans": {
-    "tur": "P3",
-    "min": 70
-   }
-  },
-  "puanNot": "2026 KPSS (B grubu); işletmen için öğrenim düzeyine göre P94/P93/P3, istatistikçi için P3, en az 70",
-  "kpssYillari": [
-   2026
-  ],
-  "yasMin": 18,
-  "yasMax": 35,
-  "cinsiyet": null,
-  "askerlik": true,
-  "sartlar": [
-   "1 Ocak 1991 ve sonrası doğumlu olmak",
-   "Sosyal güvenlik kurumundan emeklilik/yaşlılık/malullük aylığı almamak"
-  ],
-  "ikamet": null,
-  "baslangic": "2026-12-14",
-  "basSaat": null,
-  "sonBasvuru": "2026-12-18",
-  "sonSaat": "23:59",
-  "basvuru": "Kariyer Kapısı",
-  "basvuruNasil": "e-Devlet şifresiyle Kariyer Kapısı > Kamu İşe Alım ekranından yalnızca bir kadroya başvurulur; şahsen/posta/kargo kabul edilmez. SGK hizmet dökümü ve (gerekirse) sertifika sisteme yüklenir.",
-  "link": "https://kariyerkapisi.gov.tr/isealim",
-  "sinav": "İşletmen: uygulamalı klavye sınavı (9 Ocak 2027) + sözlü (28 Ocak 2027); istatistikçi: sözlü (28 Ocak 2027)",
-  "notlar": "Resmî kaynak: hsk.gov.tr duyuru metni. Başvuru henüz başlamadı (yakında açılacak)."
- },
- {
   "id": "rekabet-2026-55",
   "kurum": "Rekabet Kurumu",
   "kadro": "Rekabet Uzman Yardımcısı",
@@ -412,7 +286,7 @@
   "basvuruNasil": "Kariyer Kapısı üzerinden ön başvuru yapılır; ön inceleme sonuçları 28.12.2026'da açıklanır, itiraz 29.12.2026-05.01.2027.",
   "link": "https://tika.gov.tr/announcement/turk-isbirligi-ve-koordinasyon-ajansi-baskanligi-tika-sozlesmeli-alan-uzmani-alim-ilani/",
   "sinav": "Yazılı ve sözlü sınav",
-  "notlar": "Resmî Gazete 11.12.2026 ilanı. Başvuru henüz başlamadı (yakında açılacak). Bazı ikincil kaynaklarda son tarih 25 Aralık yazıyor; resmî metin 23 Aralık."
+  "notlar": "Resmî Gazete 11.12.2026 ilanı. Başvuru 14 Aralık 2026'da başladı. Bazı ikincil kaynaklarda son tarih 25 Aralık yazıyor; resmî metin 23 Aralık."
  },
  {
   "nitelik": [],
@@ -1292,56 +1166,6 @@
  {
   "nitelik": [],
   "yasMin": 18,
-  "yasMax": null,
-  "cinsiyet": null,
-  "askerlik": true,
-  "sartlar": [
-   "Unvana göre: avukatlık ruhsatı (avukat), yabancı dil belgesi (programcı), sürücü belgesi (şoför), özel güvenlik kimlik kartı (koruma-güvenlik)"
-  ],
-  "ikamet": null,
-  "bolum": "Unvana göre; ayrıntı ilan eklerinde",
-  "sinav": "Yazılı sınav yok; KPSS sıralamasıyla kadro sayısının 4 katı aday sözlü sınava çağrılır; geçme notu 70",
-  "notlar": "İlan 23.11.2026 RG (sayı 33439); başvuru süresi 12.12.2026 RG ilanıyla 11 Aralık 16:00'dan 18 Aralık 16:00'a uzatıldı (link bu süre uzatım ilanıdır). Başvuru başlangıç saati ve yaş şartı doğrulanamadı. İkincil kaynak: milligazete.com.tr.",
-  "id": "icisleri-2026-1170",
-  "kurum": "İçişleri Bakanlığı (merkez ve taşra teşkilatı)",
-  "kadro": "Büro personeli 621, çağrı karşılama 280, destek personeli 138, mühendis 61, teknisyen 17, programcı 10, arşiv uzmanı 9, mimar 9, avukat 7, koruma ve güvenlik 7, tekniker 5, diğer teknik 5, psikolog 1",
-  "adet": 1170,
-  "il": "Türkiye geneli (merkez 119, taşra 1.051)",
-  "istihdam": "4/B Sözleşmeli",
-  "ogrenim": [
-   "lise",
-   "onlisans",
-   "lisans"
-  ],
-  "puan": {
-   "lise": {
-    "tur": "P94",
-    "min": 60
-   },
-   "onlisans": {
-    "tur": "P93",
-    "min": 60
-   },
-   "lisans": {
-    "tur": "P3",
-    "min": 60
-   }
-  },
-  "puanNot": "2026 KPSS (B) grubu: lisans P3, önlisans P93, ortaöğretim P94; hepsi en az 60",
-  "kpssYillari": [
-   2026
-  ],
-  "baslangic": "2026-12-07",
-  "basSaat": "00:00",
-  "sonBasvuru": "2026-12-18",
-  "sonSaat": "16:00",
-  "basvuru": "e-Devlet",
-  "basvuruNasil": "e-Devlet > \"İçişleri Bakanlığı Aday Profil Bilgileri Düzenleme ve Sınav Başvuru\" hizmetiyle en fazla 30 yer/unvan tercih edilir. Şahsen/posta kabul edilmez.",
-  "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261212-4-1.pdf"
- },
- {
-  "nitelik": [],
-  "yasMin": 18,
   "yasMax": 35,
   "cinsiyet": null,
   "askerlik": null,
@@ -1372,41 +1196,6 @@
   "basvuru": "ÖSYM (ais.osym.gov.tr)",
   "basvuruNasil": "ÖSYM AİS (ais.osym.gov.tr) ya da ÖSYM mobil uygulamasından ön başvuru yapılır; ücret kart ile ödenir. Ön başvuru sonrası nihai başvuru 29 Ocak-3 Şubat 2027 (geç başvuru 8 Şubat).",
   "link": "https://ais.osym.gov.tr"
- },
- {
-  "id": "dika-2026-4",
-  "kurum": "Dicle Kalkınma Ajansı",
-  "kadro": "Uzman Personel",
-  "adet": 4,
-  "il": "Mardin",
-  "istihdam": "4/B Sözleşmeli",
-  "ogrenim": [
-   "lisans"
-  ],
-  "nitelik": [],
-  "puan": null,
-  "puanNot": "Bölüme göre P1-P3, P4, P14-P16, P19-P21, P24-P26, P29-P31, P34-P36 veya P39-P41 puan türlerinden en az 80",
-  "kpssYillari": [
-   2025,
-   2026
-  ],
-  "yasMin": null,
-  "yasMax": null,
-  "cinsiyet": null,
-  "askerlik": true,
-  "sartlar": [
-   "YDS:C"
-  ],
-  "ikamet": null,
-  "bolum": "Grup 1 (1): iktisat, işletme, maliye · Grup 2 (1): siyaset bilimi ve kamu yönetimi, çalışma ekonomisi ve endüstri ilişkileri, uluslararası ilişkiler, hukuk · Grup 3 (2): istatistik, matematik, şehir ve bölge planlama, bilgisayar/çevre/endüstri/elektrik/elektrik-elektronik/inşaat/işletme/makine/matematik/yazılım mühendisliği",
-  "baslangic": "2026-12-04",
-  "sonBasvuru": "2026-12-18",
-  "sonSaat": "23:59",
-  "basvuru": "Kariyer Kapısı",
-  "basvuruNasil": "e-Devlet şifresiyle kariyerkapisi.gov.tr üzerinden Dicle Kalkınma Ajansı sınav başvuru bağlantısından elektronik ortamda yapılır; elden, e-posta ya da posta ile başvuru kabul edilmez. Her aday yalnızca bir pozisyona başvurabilir.",
-  "link": "https://www.dika.org.tr/duyuru/ajansimiza-dort-uzman-personel-alimi/322",
-  "sinav": "Başvuru değerlendirmesi ve sözlü sınav",
-  "notlar": "YDS/e-YDS İngilizce son 5 yılda en az 70 (YÖKDİL geçersiz). Mülakata çağrılacaklar 30 Aralık 2026'da açıklanır. Resmî Gazete ilanı 14 Kasım 2026."
  },
  {
   "id": "mersinbb-2027-40",
@@ -1851,5 +1640,41 @@
   "link": "https://ilan.memurlar.net/ilan/87278/adiyaman-belediyesi-3-mimar-alacak.html",
   "sinav": "Sözlü sınav 22 Şubat 2027 10:00; sınava çağrılanlar 08.02.2027'de ilan edilir",
   "notlar": "Kadro derecesi 6, Teknik Hizmetler. Resmî ilan 16–17 Aralık 2026. Başvuru henüz başlamadı (yakında açılacak)."
+ },
+ {
+  "id": "ipekyolu-ka-2027-2",
+  "kurum": "İpekyolu Kalkınma Ajansı",
+  "kadro": "Uzman Personel (1, Adıyaman Yatırım Destek Ofisi) ve Destek Personeli - Büro Görevlisi (1, Gaziantep)",
+  "adet": 2,
+  "il": "Gaziantep, Adıyaman",
+  "istihdam": "Belirsiz süreli iş sözleşmeli (4857)",
+  "ogrenim": [
+   "lisans"
+  ],
+  "nitelik": [],
+  "bolum": "Uzman: mühendislik ile iktisat, istatistik, hukuk, kamu yönetimi, uluslararası ilişkiler vb. · Büro görevlisi: işletme, iktisat, ekonometri, maliye, kamu yönetimi, siyaset bilimi ve kamu yönetimi",
+  "puan": null,
+  "puanNot": "Uzman: bölüme göre P1, P2, P3 (diğer bölümlerde P12-P14, P19, P24-P26, P29, P34, P39 da) en az 80; büro görevlisi: P1, P2, P3, P14-P16, P19-P21, P24-P26, P29-P31 en az 70",
+  "kpssYillari": [
+   2025,
+   2026
+  ],
+  "yasMin": null,
+  "yasMax": null,
+  "cinsiyet": null,
+  "askerlik": true,
+  "sartlar": [
+   "YDS:C"
+  ],
+  "ikamet": null,
+  "baslangic": "2027-01-06",
+  "basSaat": null,
+  "sonBasvuru": "2027-01-20",
+  "sonSaat": "23:59",
+  "basvuru": "Kariyer Kapısı",
+  "basvuruNasil": "e-Devlet \"İpekyolu Kalkınma Ajansı – Kamu İşe Alım\" hizmeti ya da kariyerkapisi.gov.tr üzerinden elektronik ortamda başvurulur.",
+  "link": "https://ika.org.tr/duyuru/t-c-ipekyolu-kalkinma-ajansi-personel-alim-ilani/935",
+  "sinav": "Başvuru değerlendirmesi ve sözlü yarışma sınavı (Gaziantep)",
+  "notlar": "YDS şartı yalnızca uzman kadrosu için (en az C, son 5 yıl). Sözlü sınava hak kazananlar 25.01.2027'de açıklanır. Ajans ilanı 14.12.2026. Puan ayrıntıları ikincil kaynaktan (isinolsa); başvuru öncesi ajans PDF'ini kontrol edin."
  }
 ]
