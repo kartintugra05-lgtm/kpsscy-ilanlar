@@ -1676,5 +1676,168 @@
   "link": "https://ika.org.tr/duyuru/t-c-ipekyolu-kalkinma-ajansi-personel-alim-ilani/935",
   "sinav": "Başvuru değerlendirmesi ve sözlü yarışma sınavı (Gaziantep)",
   "notlar": "YDS şartı yalnızca uzman kadrosu için (en az C, son 5 yıl). Sözlü sınava hak kazananlar 25.01.2027'de açıklanır. Ajans ilanı 14.12.2026. Puan ayrıntıları ikincil kaynaktan (isinolsa); başvuru öncesi ajans PDF'ini kontrol edin."
+ },
+ {
+  "id": "iski-2026-5",
+  "kurum": "İstanbul Su ve Kanalizasyon İdaresi Genel Müdürlüğü (İSKİ)",
+  "kadro": "Müfettiş Yardımcısı",
+  "adet": 5,
+  "il": "İstanbul",
+  "istihdam": "Kadrolu",
+  "ogrenim": [
+   "lisans"
+  ],
+  "nitelik": [],
+  "bolum": "Hukuk, Siyasal Bilgiler, İktisat, İşletme, İktisadi ve İdari Bilimler fakülteleri (en az 4 yıllık lisans)",
+  "puan": {
+   "lisans": {
+    "tur": "P48",
+    "min": 70
+   }
+  },
+  "puanNot": "2025 veya 2026 KPSS A grubu P48 puan türünden en az 70",
+  "kpssYillari": [
+   2025,
+   2026
+  ],
+  "yasMin": null,
+  "yasMax": 35,
+  "cinsiyet": null,
+  "askerlik": true,
+  "sartlar": [
+   "1 Ocak 1992 ve sonrası doğumlu olmak",
+   "Müfettişlik karakter ve vasıflarına haiz olmak",
+   "Bu sınava en fazla iki defa katılmış olmak"
+  ],
+  "ikamet": null,
+  "baslangic": "2026-12-21",
+  "basSaat": null,
+  "sonBasvuru": "2026-12-28",
+  "basvuru": "e-Devlet",
+  "basvuruNasil": "21–28 Aralık 2026 arasında e-Devlet'te İSKİ iş başvurusu hizmetinden başvurulur; \"Başvurularım\" ekranında \"Başvuru Tamamlandı\" ibaresi görülmelidir. Şahsen/posta kabul edilmez.",
+  "link": "https://www.isinolsa.com/wp-content/uploads/2026/11/Istanbul-Buyuksehir-belediyesi-memur-alimi.pdf",
+  "sinav": "Yazılı sınav 11 Ocak 2027 09:00 (İSKİ Genel Müdürlük C Blok, Eyüpsultan); ardından sözlü sınav",
+  "notlar": "Resmî Gazete 29.11.2026 ilanı (kadro derecesi 6, Genel İdare Hizmetleri). İlk 100 aday (KPSS sırasıyla) yazılıya çağrılır; liste 4 Ocak 2027'de iski.gov.tr'de. Başvuru henüz başlamadı (yakında açılacak).",
+  "sonSaat": "23:59"
+ },
+ {
+  "id": "gundogmus-2027-4",
+  "kurum": "Gündoğmuş Belediyesi",
+  "kadro": "Mühendis (inşaat) 1, Mimar 1, Muhasebeci 1, Memur 1",
+  "adet": 4,
+  "il": "Antalya",
+  "istihdam": "Kadrolu",
+  "ogrenim": [
+   "lisans"
+  ],
+  "nitelik": [],
+  "bolum": "Mühendis: inşaat mühendisliği · Mimar: mimarlık · Muhasebeci: maliye, işletme, muhasebe ve finansal yönetim, ekonomi ve finans, muhasebe ve finans yönetimi · Memur: kamu yönetimi, siyaset bilimi ve kamu yönetimi, yerel yönetimler, uluslararası ilişkiler, çalışma ekonomisi ve endüstri ilişkileri",
+  "puan": {
+   "lisans": {
+    "tur": "P3",
+    "min": 60
+   }
+  },
+  "puanNot": "2026 KPSS (B grubu) P3 puan türünden en az 60",
+  "kpssYillari": [
+   2026
+  ],
+  "yasMin": null,
+  "yasMax": null,
+  "cinsiyet": null,
+  "askerlik": true,
+  "sartlar": [
+   "EH:B"
+  ],
+  "ikamet": null,
+  "baslangic": "2026-12-21",
+  "basSaat": null,
+  "sonBasvuru": "2027-01-05",
+  "basvuru": "Şahsen (belediye)",
+  "basvuruNasil": "21 Aralık 2026–5 Ocak 2027 arası mesai günlerinde 08:30–17:30 Gündoğmuş Belediyesi Yazı İşleri Müdürlüğüne (Fatih Mah. Alparslan Türkeş Cad. No:1) şahsen/iadeli taahhütlü posta ile ya da belediye@gundogmus.bel.tr adresine belgelerle e-posta ile başvurulur; başvuru formu www.gundogmus.bel.tr'den alınır, asıllar sınavda ibraz edilir.",
+  "link": "https://www.isinolsa.com/wp-content/uploads/2026/11/04-11-2026-G-ndo-mu-Belediyesi-lk-Defa-Atanmak-zere-Memur-Al-m-lan-20261104115157.pdf",
+  "sinav": "Sözlü sınav 21 Ocak 2027 10:00 (Gündoğmuş Belediyesi toplantı odası); sınava çağrılanlar 11 Ocak 2027'de ilan edilir",
+  "notlar": "Kadro dereceleri: mühendis ve mimar 8 (TH), muhasebeci ve memur 7 (GİH). Adaylar yalnızca bir kadroya başvurabilir. Başvuru henüz başlamadı (yakında açılacak).",
+  "sonSaat": "17:30"
+ },
+ {
+  "id": "akseki-2027-1",
+  "kurum": "Akseki Belediyesi",
+  "kadro": "Mühendis (harita)",
+  "adet": 1,
+  "il": "Antalya",
+  "istihdam": "Kadrolu",
+  "ogrenim": [
+   "lisans"
+  ],
+  "nitelik": [],
+  "bolum": "Harita mühendisliği, jeodezi ve fotogrametri mühendisliği, geomatik mühendisliği",
+  "puan": {
+   "lisans": {
+    "tur": "P3",
+    "min": 75
+   }
+  },
+  "puanNot": "2026 KPSS (B grubu) P3 puan türünden en az 75",
+  "kpssYillari": [
+   2026
+  ],
+  "yasMin": null,
+  "yasMax": null,
+  "cinsiyet": null,
+  "askerlik": true,
+  "sartlar": [
+   "EH:B"
+  ],
+  "ikamet": null,
+  "baslangic": "2026-12-21",
+  "basSaat": null,
+  "sonBasvuru": "2026-12-25",
+  "basvuru": "Şahsen (belediye)",
+  "basvuruNasil": "21–25 Aralık 2026 arası mesai günlerinde 08:30–16:30 Akseki Belediyesi İnsan Kaynakları ve Eğitim Müdürlüğüne şahsen/iadeli taahhütlü posta ile ya da insankaynaklari@akseki.bel.tr adresine belgelerle e-posta ile başvurulur; başvuru formu www.akseki.bel.tr'den alınır.",
+  "link": "https://www.isinolsa.com/wp-content/uploads/2026/11/05-11-2026-Akseki-Belediyesi-lk-Defa-Atanmak-zere-Memur-Al-m-lan-20261105101538.pdf",
+  "sinav": "Sözlü sınav 25 Ocak 2027 10:00 (Akseki Belediyesi)",
+  "notlar": "Kadro derecesi 8 (Teknik Hizmetler). Başvuru henüz başlamadı (yakında açılacak).",
+  "sonSaat": "16:30"
+ },
+ {
+  "id": "mudurnu-2026-1",
+  "kurum": "Mudurnu Belediyesi",
+  "kadro": "Sözleşmeli Mühendis (harita)",
+  "adet": 1,
+  "il": "Bolu",
+  "istihdam": "Sözleşmeli",
+  "ogrenim": [
+   "lisans"
+  ],
+  "nitelik": [],
+  "bolum": "Harita mühendisliği, jeodezi ve fotogrametri mühendisliği, geomatik mühendisliği",
+  "puan": {
+   "lisans": {
+    "tur": "P3",
+    "min": 75
+   }
+  },
+  "puanNot": "2026 KPSS (B grubu) P3 puan türünden en az 75",
+  "kpssYillari": [
+   2026
+  ],
+  "yasMin": null,
+  "yasMax": null,
+  "cinsiyet": null,
+  "askerlik": true,
+  "sartlar": [
+   "EH:B"
+  ],
+  "ikamet": null,
+  "baslangic": "2026-12-14",
+  "basSaat": null,
+  "sonBasvuru": "2026-12-25",
+  "basvuru": "Şahsen (belediye)",
+  "basvuruNasil": "14–25 Aralık 2026 arası mesai günlerinde 08:30–17:30 Mudurnu Belediyesi Yazı İşleri Müdürlüğüne (Seyrancık Mah. Belediye Cad. No:1) şahsen/posta ile ya da mudurnu@mudurnu.bel.tr adresine belgelerle e-posta ile başvurulur; başvuru formu mudurnu.bel.tr'den alınır.",
+  "link": "https://www.isinolsa.com/wp-content/uploads/2026/11/Mudurnu-Bel-Ilan-SON-2-20261117105923.pdf",
+  "sinav": "Yazılı sınav 15 Ocak 2027 15:00 (Mudurnu Belediyesi toplantı salonu); sınava çağrılanlar 8 Ocak 2027'de ilan edilir",
+  "notlar": "Pozisyon derecesi 5 (Teknik Hizmetler), tam zamanlı sözleşmeli.",
+  "sonSaat": "17:30"
  }
 ]
