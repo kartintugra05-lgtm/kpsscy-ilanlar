@@ -1839,5 +1839,140 @@
   "sinav": "Yazılı sınav 15 Ocak 2027 15:00 (Mudurnu Belediyesi toplantı salonu); sınava çağrılanlar 8 Ocak 2027'de ilan edilir",
   "notlar": "Pozisyon derecesi 5 (Teknik Hizmetler), tam zamanlı sözleşmeli.",
   "sonSaat": "17:30"
+ },
+ {
+  "id": "emirdag-2027-2",
+  "kurum": "Emirdağ Belediyesi",
+  "kadro": "Sözleşmeli Mühendis (inşaat 1, harita/jeodezi 1)",
+  "adet": 2,
+  "il": "Afyonkarahisar",
+  "istihdam": "Sözleşmeli",
+  "ogrenim": [
+   "lisans"
+  ],
+  "nitelik": [],
+  "bolum": "İnşaat mühendisliği; jeodezi ve fotogrametri / harita / geomatik mühendisliği",
+  "puan": {
+   "lisans": {
+    "tur": "P3",
+    "min": 70
+   }
+  },
+  "puanNot": null,
+  "kpssYillari": [
+   2026
+  ],
+  "yasMin": null,
+  "yasMax": null,
+  "cinsiyet": null,
+  "askerlik": true,
+  "sartlar": [
+   "EH:B"
+  ],
+  "ikamet": null,
+  "baslangic": "2027-01-20",
+  "basSaat": null,
+  "sonBasvuru": "2027-01-22",
+  "sonSaat": "17:00",
+  "basvuru": "Şahsen / Posta / E-posta",
+  "basvuruNasil": "20–22 Ocak 2027 arasında belediye sitesinden (emirdag.bel.tr) alınan başvuru formu ve belgelerle Emirdağ Belediyesi Yazı İşleri Müdürlüğüne (mesai 09:00–17:00) şahsen ya da iadeli taahhütlü posta ile veya info@emirdag.bel.tr adresine e-posta ile başvurulur; tek pozisyona başvurulabilir.",
+  "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261219-4-11.pdf",
+  "sinav": "Sözlü sınav 28 Ocak 2027 saat 10:00 (Emirdağ Belediyesi meclis salonu); sınava girecekler 25 Ocak 2027'de ilan edilir; pozisyon sayısının 5 katı aday çağrılır",
+  "notlar": "Resmî Gazete 19.12.2026 (Emirdağ Belediyesi sözleşmeli personel ilanı). 2 pozisyon, derece 5 (TH). Başvuru henüz başlamadı (yakında açılacak). İkincil kaynak: memurlar.net (ilan 87268)."
+ },
+ {
+  "id": "dt-2026-3",
+  "kurum": "Kültür ve Turizm Bakanlığı (Devlet Tiyatroları Genel Müdürlüğü)",
+  "kadro": "4/B Sözleşmeli: Koruma ve Güvenlik Görevlisi (kadın, Merkez) 1, Destek Personeli – Temizlik (erkek, Kayseri) 1, Destek Personeli – Şoför (erkek, İstanbul) 1",
+  "adet": 3,
+  "il": "Ankara, Kayseri, İstanbul",
+  "istihdam": "Sözleşmeli (4/B)",
+  "ogrenim": [
+   "lise",
+   "onlisans"
+  ],
+  "nitelik": [],
+  "bolum": "Koruma ve güvenlik: Özel Güvenlik ve Koruma ön lisans programı; diğerleri lise",
+  "puan": {
+   "onlisans": {
+    "tur": "P93",
+    "min": 60
+   },
+   "lise": {
+    "tur": "P94",
+    "min": 60
+   }
+  },
+  "puanNot": null,
+  "kpssYillari": [
+   2026
+  ],
+  "yasMin": 18,
+  "yasMax": 35,
+  "cinsiyet": null,
+  "askerlik": null,
+  "sartlar": [
+   "Özel güvenlik kimlik kartı (güvenlik görevlisi)",
+   "Şoför: D sınıfı ehliyet, SRC 2 ve SRC 4, psikoteknik; en az 2 yıl SGK deneyimi",
+   "Temizlik: hijyen belgesi; 1 yıl deneyim",
+   "Örgün yükseköğretim öğrencisi olmamak",
+   "Vardiyalı çalışmaya engel olmamak"
+  ],
+  "ikamet": null,
+  "baslangic": "2026-12-21",
+  "basSaat": null,
+  "sonBasvuru": "2027-01-04",
+  "sonSaat": "17:00",
+  "basvuru": "Kariyer Kapısı",
+  "basvuruNasil": "Resmî Gazete'de yayım tarihinden (21.12.2026) itibaren 15 gün içinde e-Devlet > Devlet Tiyatroları Genel Müdürlüğü Kariyer Kapısı-Kamu İşe Alım ya da kariyerkapisi.gov.tr/isealim üzerinden tek il ve tek pozisyona başvurulur; SGK hizmet dökümü vb. PDF yüklenir; 'Başvuru Alındı' ibaresi kontrol edilir.",
+  "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261221-4-10.pdf",
+  "sinav": "Yazılı/sözlü sınav yok; KPSS puanına göre sıralama, asil + 3 katı yedek",
+  "notlar": "Resmî Gazete 21.12.2026 (ilan 13082). İlan '15 gün içinde, son gün mesai bitimine kadar' diyor; son gün 4 Ocak (ikincil kaynakta) ya da 5 Ocak olabilir — kesin tarih için Kariyer Kapısı'na bakın; kayıt temkinli olarak 4 Ocak 17:00 alındı. İkincil kaynak: isinolsa.com."
+ },
+ {
+  "id": "kapadokya-2026-15",
+  "kurum": "Kültür ve Turizm Bakanlığı (Kapadokya Alan Başkanlığı)",
+  "kadro": "Sürekli işçi: avukat, mimar (2), şehir plancısı (2), inşaat mühendisi, makine mühendisi, büro görevlisi (3), şoför, destek personeli (aşçı, temizlik), koruma ve güvenlik görevlisi (2)",
+  "adet": 15,
+  "il": "Nevşehir",
+  "istihdam": "Sürekli işçi",
+  "ogrenim": [
+   "lise",
+   "onlisans",
+   "lisans"
+  ],
+  "nitelik": [],
+  "bolum": "Lisans: hukuk, mimarlık, şehir ve bölge planlama, inşaat/makine mühendisliği; ön lisans: büro yönetimi ve yönetici asistanlığı, özel güvenlik ve koruma",
+  "puan": {
+   "lisans": {
+    "tur": "P3",
+    "min": 70
+   },
+   "lise": {
+    "tur": "P94",
+    "min": 60
+   }
+  },
+  "puanNot": "Ön lisans için P93: büro görevlisi en az 70, koruma ve güvenlik görevlisi en az 60. Mimar, şehir plancısı ve makine mühendisi için birer kadro KPSS'siz (5 yıl deneyimle).",
+  "kpssYillari": [
+   2026
+  ],
+  "yasMin": null,
+  "yasMax": 35,
+  "cinsiyet": null,
+  "askerlik": null,
+  "sartlar": [
+   "Mesleki deneyim (pozisyona göre 3–5 yıl, SGK dökümü)"
+  ],
+  "ikamet": null,
+  "baslangic": "2026-12-28",
+  "basSaat": null,
+  "sonBasvuru": "2027-01-11",
+  "sonSaat": "23:59",
+  "basvuru": "Kariyer Kapısı",
+  "basvuruNasil": "28.12.2026–11.01.2027 arasında kariyerkapisi.gov.tr/isealim üzerinden e-Devlet ile başvurulur.",
+  "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261221-4-4.pdf",
+  "sinav": "Sözlü sınav (pozisyon sayısının 4 katı aday); geçme notu 70; tarih ktb.gov.tr ve kapadokyaalan.ktb.gov.tr'de ilan edilecek",
+  "notlar": "Resmî Gazete 21.12.2026. Koruma ve güvenlik görevlisi: biri erkek (en az 170 cm), biri kadın (en az 160 cm), özel güvenlik kimlik kartı ve 3 yıl deneyim. Başvuru henüz başlamadı (yakında açılacak). İkincil kaynak: isinolsa.com."
  }
 ]
