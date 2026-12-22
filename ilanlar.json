@@ -1,85 +1,5 @@
 [
  {
-  "id": "rekabet-2026-55",
-  "kurum": "Rekabet Kurumu",
-  "kadro": "Rekabet Uzman Yardımcısı",
-  "adet": 55,
-  "il": "Ankara",
-  "istihdam": "Kadrolu",
-  "ogrenim": [
-   "lisans"
-  ],
-  "nitelik": [],
-  "puan": null,
-  "puanNot": "2025 veya 2026 KPSS (A grubu) ilgili puan türünden en az 80",
-  "kpssYillari": [
-   2025,
-   2026
-  ],
-  "yasMin": null,
-  "yasMax": null,
-  "cinsiyet": null,
-  "askerlik": true,
-  "sartlar": [],
-  "ikamet": null,
-  "bolum": "Genel (15): iktisat, siyasal bilgiler, işletme, İİBF, işletme ve endüstri mühendisliği · İktisat (15) · Hukuk (15): hukuk fakültesi · Bilişim (10): bilgisayar, yazılım, yapay zekâ mühendisliği ve ilandaki bölümler",
-  "baslangic": "2026-12-07",
-  "sonBasvuru": "2026-12-21",
-  "basvuru": "Kariyer Kapısı",
-  "basvuruNasil": "e-Devlet şifresiyle Kariyer Kapısı > Kamu İşe Alım ekranından yapılır.",
-  "link": "https://kariyerkapisi.gov.tr/isealim",
-  "sinav": "Yazılı ve sözlü giriş sınavı",
-  "notlar": "",
-  "sonSaat": "23:59"
- },
- {
-  "id": "selcuk-2026-18",
-  "kurum": "Selçuk Üniversitesi",
-  "kadro": "Hemşire, diyetisyen, diş protez teknikeri, hizmetli, temizlik görevlisi",
-  "adet": 18,
-  "il": "Konya",
-  "istihdam": "4/B Sözleşmeli",
-  "ogrenim": [
-   "lise",
-   "onlisans",
-   "lisans"
-  ],
-  "nitelik": [],
-  "puan": {
-   "lise": {
-    "tur": "P94",
-    "min": 60
-   },
-   "onlisans": {
-    "tur": "P93",
-    "min": 60
-   },
-   "lisans": {
-    "tur": "P3",
-    "min": 60
-   }
-  },
-  "kpssYillari": [
-   2026
-  ],
-  "yasMin": 18,
-  "yasMax": 35,
-  "cinsiyet": null,
-  "askerlik": true,
-  "sartlar": [],
-  "ikamet": null,
-  "bolum": "Lisans: hemşirelik (12), beslenme ve diyetetik (1) · Ön lisans: diş protez (1) · Lise: herhangi bir alan (hizmetli 3, temizlik 1)",
-  "baslangic": "2026-12-04",
-  "sonBasvuru": "2026-12-21",
-  "sonSaat": "13:00",
-  "basvuru": "Kariyer Kapısı",
-  "basvuruNasil": "e-Devlet’te “Selçuk Üniversitesi-Kariyer Kapısı İşe Alım” hizmeti veya kariyerkapisi.gov.tr/isealim üzerinden. Şahsen ve posta ile başvuru kabul edilmez.",
-  "link": "https://www.selcuk.edu.tr",
-  "sinav": "Sınav ve mülakat yok, KPSS sıralaması",
-  "notlar": "",
-  "basSaat": "09:00"
- },
- {
   "id": "iuc-2026-59",
   "kurum": "İstanbul Üniversitesi-Cerrahpaşa",
   "kadro": "Hemşire, hasta bakım personeli, makine teknisyeni",
@@ -1974,5 +1894,98 @@
   "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261221-4-4.pdf",
   "sinav": "Sözlü sınav (pozisyon sayısının 4 katı aday); geçme notu 70; tarih ktb.gov.tr ve kapadokyaalan.ktb.gov.tr'de ilan edilecek",
   "notlar": "Resmî Gazete 21.12.2026. Koruma ve güvenlik görevlisi: biri erkek (en az 170 cm), biri kadın (en az 160 cm), özel güvenlik kimlik kartı ve 3 yıl deneyim. Başvuru henüz başlamadı (yakında açılacak). İkincil kaynak: isinolsa.com."
+ },
+ {
+  "id": "devlet-arsivleri-2026-30",
+  "kurum": "Cumhurbaşkanlığı Devlet Arşivleri Başkanlığı",
+  "kadro": "4/B Sözleşmeli: Arşiv Uzmanı 2, Büro Personeli 2, Koruma ve Güvenlik Görevlisi (erkek 4, kadın 1), Tekniker (inşaat) 1, Teknisyen (ahşap 1, metal 2, elektrik 2, inşaat 3, tesisat 4), Destek Personeli (aşçı 3, temizlik 4, bahçıvan 1)",
+  "adet": 30,
+  "il": "İstanbul (28), Ankara (2)",
+  "istihdam": "Sözleşmeli (4/B)",
+  "ogrenim": [
+   "lisans",
+   "onlisans",
+   "lise"
+  ],
+  "nitelik": [],
+  "bolum": "Arşiv uzmanı: Tarih Öğretmenliği veya Fars Dili ve Edebiyatı lisans; büro personeli: iktisat, siyasal bilgiler, işletme, işletme ve yönetim bilimleri, iktisadi ve idari bilimler lisans; koruma-güvenlik, tekniker (inşaat inşaat teknikeri/teknolojisi), aşçı: ilgili ön lisans; teknisyen, temizlik, bahçıvan: ortaöğretim (teknisyen/bahçıvan için ilgili alan/dal)",
+  "puan": {
+   "lisans": {
+    "tur": "P3",
+    "min": 70
+   },
+   "onlisans": {
+    "tur": "P93",
+    "min": 60
+   },
+   "lise": {
+    "tur": "P94",
+    "min": 60
+   }
+  },
+  "puanNot": null,
+  "kpssYillari": [
+   2026
+  ],
+  "yasMin": 18,
+  "yasMax": null,
+  "cinsiyet": null,
+  "askerlik": true,
+  "sartlar": [
+   "Koruma ve güvenlik görevlisi: silahlı özel güvenlik görevlisi kimlik kartı",
+   "Kamu kurumunda 4/B sözleşmeli çalışmıyor olmak (DMK 4/B 1 yıl bekleme kuralı)",
+   "Tek pozisyon ve tek il için başvuru"
+  ],
+  "ikamet": null,
+  "baslangic": "2026-12-21",
+  "basSaat": "09:00",
+  "sonBasvuru": "2026-12-31",
+  "sonSaat": "23:59",
+  "basvuru": "Kariyer Kapısı",
+  "basvuruNasil": "e-Devlet > 'Devlet Arşivleri Başkanlığı-Kariyer Kapısı Kamu İşe Alım' ya da kariyerkapisi.gov.tr/isealim üzerinden tek pozisyon ve tek il seçerek başvurun; 'Başvurularım' ekranında 'Başvuru Alındı' ibaresini kontrol edin. Şahsen, faksla veya postayla başvuru alınmaz.",
+  "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261221-4-1.pdf",
+  "sinav": "Sözlü sınav: KPSS puanına göre kadro sayısının 3 katı aday çağrılır; başarı için en az 60 puan",
+  "notlar": "Resmî Gazete 21.12.2026 (ilan 12986). Resmî ilan metni görselden okundu; ikincil kaynak: rayhaber.com (Aralık 2026). Yaş şartı ilanda belirtilmemiş."
+ },
+ {
+  "id": "gerede-zabita-2027-1",
+  "kurum": "Gerede Belediyesi",
+  "kadro": "Zabıta Memuru",
+  "adet": 1,
+  "il": "Bolu",
+  "istihdam": "Kadrolu",
+  "ogrenim": [
+   "lise"
+  ],
+  "nitelik": [],
+  "bolum": "Ortaöğretim: Halkla İlişkiler, Halkla İlişkiler ve Organizasyon Hizmetleri veya Kimya Teknolojisi alanı",
+  "puan": {
+   "lise": {
+    "tur": "P94",
+    "min": 70
+   }
+  },
+  "puanNot": null,
+  "kpssYillari": [
+   2026
+  ],
+  "yasMin": null,
+  "yasMax": 30,
+  "cinsiyet": null,
+  "askerlik": true,
+  "sartlar": [
+   "EH:B",
+   "Boy: erkek en az 1,67 m, kadın en az 1,60 m; boy-kilo farkı ±10 kg"
+  ],
+  "ikamet": null,
+  "baslangic": "2027-01-06",
+  "basSaat": "08:30",
+  "sonBasvuru": "2027-01-08",
+  "sonSaat": "17:30",
+  "basvuru": "Şahsen (belediye)",
+  "basvuruNasil": "Belediye sitesinden alınan başvuru formu ve belgelerle birlikte, mesai günlerinde 08:30–17:30 arasında Gerede Belediyesi İnsan Kaynakları ve Eğitim Müdürlüğüne (Kitirler Mah. Eski Hükümet Sok. No:2) şahsen başvurulur; boy-kilo başvuruda ölçülür. Posta ile başvuru kabul edilmez.",
+  "link": "https://webdosya.csb.gov.tr/v2/yerelyonetimler/2026/12/03-12-2026-GEREDE-BELEDIYE-BASKANLIGI-ZABITA-MEMURU-ALIM-SON-HALI-3-20261203115424.docx",
+  "sinav": "Sözlü ve uygulamalı sınav 15 Ocak 2027 saat 09:30; sınava çağrılacaklar 11 Ocak 2027'de ilan edilir",
+  "notlar": "Yaş: sınav tarihinde 30 yaşını doldurmamış olmak. Resmî ilan: ÇŞİDB yerel yönetimler ilan dosyası (3.12.2026). İkincil kaynaklar: memurlar.net, kamu3.com."
  }
 ]
