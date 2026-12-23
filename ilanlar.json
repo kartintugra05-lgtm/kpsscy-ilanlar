@@ -1,131 +1,5 @@
 [
  {
-  "id": "iuc-2026-59",
-  "kurum": "İstanbul Üniversitesi-Cerrahpaşa",
-  "kadro": "Hemşire, hasta bakım personeli, makine teknisyeni",
-  "adet": 59,
-  "il": "İstanbul",
-  "istihdam": "4/B Sözleşmeli",
-  "ogrenim": [
-   "lise",
-   "lisans"
-  ],
-  "nitelik": [],
-  "puan": {
-   "lise": {
-    "tur": "P94",
-    "min": 50
-   },
-   "lisans": {
-    "tur": "P3",
-    "min": 70
-   }
-  },
-  "kpssYillari": [
-   2026
-  ],
-  "yasMin": null,
-  "yasMax": 35,
-  "cinsiyet": null,
-  "askerlik": true,
-  "sartlar": [],
-  "ikamet": null,
-  "bolum": "Lisans: hemşirelik (56) · Lise: hasta bakım (1), makine alanı (2)",
-  "baslangic": "2026-12-05",
-  "sonBasvuru": "2026-12-22",
-  "sonSaat": "13:00",
-  "basvuru": "Elektronik başvuru + Personel Daire Başkanlığı",
-  "basvuruNasil": "Elektronik başvuru 22 Aralık 13:00'e kadar; başvuru çıktısı ve belgeler 25 Aralık 17:00'ye kadar Personel Daire Başkanlığına şahsen teslim edilir.",
-  "link": "https://www.iuc.edu.tr",
-  "sinav": "Sınav ve mülakat yok, KPSS sıralaması",
-  "notlar": "",
-  "basSaat": "09:00"
- },
- {
-  "id": "alku-2026-23",
-  "kurum": "Alanya Alaaddin Keykubat Üniversitesi",
-  "kadro": "Sağlık teknikeri, büro personeli, temizlik görevlisi, psikolog, mühendis, tekniker",
-  "adet": 23,
-  "il": "Antalya",
-  "istihdam": "4/B Sözleşmeli",
-  "ogrenim": [
-   "lise",
-   "onlisans",
-   "lisans"
-  ],
-  "nitelik": [],
-  "puan": {
-   "lise": {
-    "tur": "P94",
-    "min": 60
-   },
-   "onlisans": {
-    "tur": "P93",
-    "min": 60
-   },
-   "lisans": {
-    "tur": "P3",
-    "min": 60
-   }
-  },
-  "kpssYillari": [
-   2026
-  ],
-  "yasMin": null,
-  "yasMax": null,
-  "cinsiyet": null,
-  "askerlik": true,
-  "sartlar": [],
-  "ikamet": null,
-  "bolum": "Lisans: büro (6) kamu yönetimi, iktisat, işletme, maliye vb.; psikolog (1, klinik psikolog tescili, P3 70); makine mühendisi (1, P3 70) · Ön lisans: ağız-diş sağlığı (6), tıbbi laboratuvar (2), ilk ve acil yardım (1), biyomedikal (1) · Lise: temizlik görevlisi (5, yalnızca kadın)",
-  "baslangic": "2026-12-08",
-  "basSaat": "09:00",
-  "sonBasvuru": "2026-12-22",
-  "sonSaat": "13:00",
-  "basvuru": "Kariyer Kapısı / e-Devlet",
-  "basvuruNasil": "Kariyer Kapısı > Kamu İşe Alım ekranından yapılır. Şahsen ve posta ile başvuru kabul edilmez; yalnızca bir pozisyona başvurulabilir.",
-  "link": "https://kariyerkapisi.gov.tr/isealim",
-  "sinav": "Sınav yok, 2026 KPSS sıralaması",
-  "notlar": "Mühendis ve teknikerlerde 35 yaş sınırı vardır. Kazananlar 15 gün içinde belgeleriyle şahsen başvurur."
- },
- {
-  "id": "sbtu-2026-2",
-  "kurum": "Sivas Bilim ve Teknoloji Üniversitesi",
-  "kadro": "Teknisyen (makine)",
-  "adet": 2,
-  "il": "Sivas",
-  "istihdam": "4/B Sözleşmeli",
-  "ogrenim": [
-   "lise"
-  ],
-  "nitelik": [],
-  "puan": {
-   "lise": {
-    "tur": "P94",
-    "min": 60
-   }
-  },
-  "kpssYillari": [
-   2026
-  ],
-  "yasMin": null,
-  "yasMax": 35,
-  "cinsiyet": "erkek",
-  "askerlik": true,
-  "sartlar": [],
-  "ikamet": null,
-  "bolum": "Lise: Makine Teknolojisi veya Makine ve Tasarım Teknolojisi alanı",
-  "baslangic": "2026-12-08",
-  "basSaat": "09:00",
-  "sonBasvuru": "2026-12-22",
-  "sonSaat": "13:00",
-  "basvuru": "Kariyer Kapısı",
-  "basvuruNasil": "Kariyer Kapısı > Kamu İşe Alım ekranından yapılır. Şahsen ve posta ile başvuru kabul edilmez.",
-  "link": "https://kariyerkapisi.gov.tr/isealim",
-  "sinav": "Sınav yok, KPSS sıralaması",
-  "notlar": "Vardiyalı çalışmaya uygun olmak gerekir. Bir kadroda CNC / freze alanında en az 2 yıl deneyim (SGK dökümüyle) istenir."
- },
- {
   "id": "munzur-2026-10",
   "kurum": "Munzur Üniversitesi",
   "kadro": "Mühendis (bilgisayar), şoför, temizlik görevlisi, kalorifer ateşçisi, aşçı, makine teknisyeni",
@@ -1987,5 +1861,82 @@
   "link": "https://webdosya.csb.gov.tr/v2/yerelyonetimler/2026/12/03-12-2026-GEREDE-BELEDIYE-BASKANLIGI-ZABITA-MEMURU-ALIM-SON-HALI-3-20261203115424.docx",
   "sinav": "Sözlü ve uygulamalı sınav 15 Ocak 2027 saat 09:30; sınava çağrılacaklar 11 Ocak 2027'de ilan edilir",
   "notlar": "Yaş: sınav tarihinde 30 yaşını doldurmamış olmak. Resmî ilan: ÇŞİDB yerel yönetimler ilan dosyası (3.12.2026). İkincil kaynaklar: memurlar.net, kamu3.com."
+ },
+ {
+  "id": "vgm-mufettis-2027-8",
+  "kurum": "Kültür ve Turizm Bakanlığı (Vakıflar Genel Müdürlüğü)",
+  "kadro": "Müfettiş Yardımcısı",
+  "adet": 8,
+  "il": "Ankara",
+  "istihdam": "Kadrolu",
+  "ogrenim": [
+   "lisans"
+  ],
+  "nitelik": [],
+  "bolum": "Hukuk, siyasal bilgiler, iktisat, işletme, iktisadi ve idari bilimler fakülteleri (4 yıllık) veya denkliği kabul edilen yükseköğretim programları",
+  "puan": {
+   "lisans": {
+    "tur": "P48",
+    "min": 80
+   }
+  },
+  "puanNot": "2025 veya 2026 KPSS (A grubu) P48 puan türünden en az 80; en yüksek puanlı 160 aday yazılı sınava çağrılır",
+  "kpssYillari": [
+   2025,
+   2026
+  ],
+  "yasMin": null,
+  "yasMax": 35,
+  "cinsiyet": null,
+  "askerlik": true,
+  "sartlar": [
+   "YDS:E",
+   "Müfettişlik görevini yapmasına engel hali bulunmamak (yazılı beyan)"
+  ],
+  "ikamet": null,
+  "baslangic": "2026-12-28",
+  "basSaat": "08:30",
+  "sonBasvuru": "2027-01-15",
+  "sonSaat": "23:59",
+  "basvuru": "Kariyer Kapısı",
+  "basvuruNasil": "28.12.2026 08:30 – 15.01.2027 23:59 arasında e-Devlet > Kariyer Kapısı Kamu İşe Alım ya da kariyerkapisi.gov.tr/isealim üzerinden başvurulur; şahsen/posta kabul edilmez.",
+  "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261222-4-5.pdf",
+  "sinav": "Yazılı (klasik) sınav 20-21 Mart 2027 Ankara; ardından sözlü sınav",
+  "notlar": "Resmî Gazete 22.12.2026. 01.01.1992 ve sonrası doğumlu olmak. YDS/e-YDS (Almanca, Arapça, Fransızca, İngilizce) en az 50 puan (son 5 yıl). Başvuru henüz başlamadı (yakında açılacak). İkincil kaynak: isinolsa.com."
+ },
+ {
+  "id": "sb-surekli-isci-2026-8939",
+  "kurum": "Sağlık Bakanlığı (taşra teşkilatı)",
+  "kadro": "Sürekli işçi: Klinik Destek Elemanı (Hastane) 856, Güvenlik Görevlisi (silahsız) 874, Temizlik Görevlisi 7.209",
+  "adet": 8939,
+  "il": "Türkiye geneli (il bazlı)",
+  "istihdam": "Sürekli işçi",
+  "ogrenim": [
+   "lise",
+   "onlisans",
+   "lisans"
+  ],
+  "nitelik": [],
+  "puan": null,
+  "puanNot": "KPSS aranmıyor; İŞKUR üzerinden ilan edilen kadrolara başvuru, noter kurasıyla belirlenir",
+  "kpssYillari": [],
+  "yasMin": 18,
+  "yasMax": null,
+  "cinsiyet": null,
+  "askerlik": null,
+  "sartlar": [
+   "Başvuru yapılan ilde (ADNKS adresi) ikamet etmek",
+   "Silahsız güvenlik görevlisi: geçerli özel güvenlik kimlik kartı"
+  ],
+  "ikamet": "Başvuru yapılan il (ADNKS kayıtlı adres)",
+  "baslangic": "2026-12-22",
+  "basSaat": null,
+  "sonBasvuru": "2026-12-28",
+  "sonSaat": null,
+  "basvuru": "Kurum sitesi",
+  "basvuruNasil": "22–28 Aralık 2026 arasında İŞKUR e-Şube (esube.iskur.gov.tr), İŞKUR birimleri veya ALO 170 üzerinden, ikamet edilen ilin ilan numarasıyla; yalnızca bir işyeri ve bir mesleğe başvurulur.",
+  "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261222-4-3.pdf",
+  "sinav": "Sınav yok; noter kurası (haberlere göre güvenlik görevlisi kurası 2 Şubat 2027, Ankara)",
+  "notlar": "Resmî Gazete 22.12.2026 (ilan 13184). Öğrenim en az ilköğretim; ilan metninde öğrenim/yaş ayrıntısı yok, ikincil kaynağa (isinolsa.com) göre güvenlik görevlisi için 22.12.1986–28.12.2008 doğumlular. Başvuru saati belirtilmemiş."
  }
 ]
