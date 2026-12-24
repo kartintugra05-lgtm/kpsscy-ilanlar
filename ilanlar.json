@@ -1,161 +1,5 @@
 [
  {
-  "id": "munzur-2026-10",
-  "kurum": "Munzur Üniversitesi",
-  "kadro": "Mühendis (bilgisayar), şoför, temizlik görevlisi, kalorifer ateşçisi, aşçı, makine teknisyeni",
-  "adet": 10,
-  "il": "Tunceli",
-  "istihdam": "4/B Sözleşmeli",
-  "ogrenim": [
-   "lise",
-   "onlisans",
-   "lisans"
-  ],
-  "nitelik": [],
-  "puan": {
-   "lise": {
-    "tur": "P94",
-    "min": 60
-   },
-   "onlisans": {
-    "tur": "P93",
-    "min": 60
-   },
-   "lisans": {
-    "tur": "P3",
-    "min": 60
-   }
-  },
-  "kpssYillari": [
-   2026
-  ],
-  "yasMin": 18,
-  "yasMax": null,
-  "cinsiyet": null,
-  "askerlik": true,
-  "sartlar": [
-   "Vardiyalı (gece dahil) çalışmaya engel durum bulunmamak",
-   "Açık/uzaktan öğretim dışında aktif öğrenci olmamak"
-  ],
-  "ikamet": null,
-  "bolum": "Lisans: bilgisayar/yazılım mühendisliği (1) · Ön lisans: makine (1) · Lise: şoför (1, E ve G sınıfı ehliyet + kepçe operatör belgesi), temizlik (5), kalorifer ateşçisi (1), aşçı (1)",
-  "baslangic": "2026-12-09",
-  "basSaat": "09:00",
-  "sonBasvuru": "2026-12-23",
-  "sonSaat": "13:00",
-  "basvuru": "Kariyer Kapısı",
-  "basvuruNasil": "e-Devlet > Munzur Üniversitesi-Kariyer Kapısı Kamu İşe Alım ekranından başvurulur; ardından Kariyer Kapısı'ndan alınan Aday Başvuru Bilgileri belgesi en geç 25.12.2026 saat 17:00'ye kadar Personel Daire Başkanlığına şahsen teslim edilir (teslim edilmezse başvuru geçersiz).",
-  "link": "https://kariyerkapisi.gov.tr/isealim",
-  "sinav": "Sınav yok, 2026 KPSS (B) puan sırası; sonuç 14.01.2027",
-  "notlar": "Resmî Gazete 09.12.2026 ilanı."
- },
- {
-  "id": "tika-2026-20",
-  "kurum": "Türk İşbirliği ve Koordinasyon Ajansı Başkanlığı (TİKA)",
-  "kadro": "Alan Uzmanı",
-  "adet": 20,
-  "il": "Ankara",
-  "istihdam": "4/B Sözleşmeli",
-  "ogrenim": [
-   "lisans"
-  ],
-  "nitelik": [],
-  "puan": null,
-  "puanNot": "KPSS puanı aranmaz; yabancı dil (YDS/e-YDS en az 80, Rusça/Fransızca/İspanyolca/Arapça için en az 90) ve mesleki tecrübe şartı var",
-  "kpssYillari": [],
-  "yasMin": 18,
-  "yasMax": null,
-  "cinsiyet": null,
-  "askerlik": true,
-  "sartlar": [
-   "Yurt içi/dışı saha çalışmalarına ve seyahatlere katılmak"
-  ],
-  "ikamet": null,
-  "bolum": "Alan Uzmanı 1 (10): hukuk, iktisadi ve idari bilimler, siyasal bilgiler vb. (3 yıl tecrübe) · AU2 (3): dil/mütercim-tercümanlık (1 yıl) · AU3 (3): iletişim (3 yıl) · AU4 (4): mühendislik/mimarlık (5 yıl)",
-  "baslangic": "2026-12-14",
-  "basSaat": "09:00",
-  "sonBasvuru": "2026-12-23",
-  "sonSaat": "23:59",
-  "basvuru": "Kariyer Kapısı",
-  "basvuruNasil": "Kariyer Kapısı üzerinden ön başvuru yapılır; ön inceleme sonuçları 28.12.2026'da açıklanır, itiraz 29.12.2026-05.01.2027.",
-  "link": "https://tika.gov.tr/announcement/turk-isbirligi-ve-koordinasyon-ajansi-baskanligi-tika-sozlesmeli-alan-uzmani-alim-ilani/",
-  "sinav": "Yazılı ve sözlü sınav",
-  "notlar": "Resmî Gazete 11.12.2026 ilanı. Başvuru 14 Aralık 2026'da başladı. Bazı ikincil kaynaklarda son tarih 25 Aralık yazıyor; resmî metin 23 Aralık."
- },
- {
-  "nitelik": [],
-  "yasMin": null,
-  "cinsiyet": null,
-  "ikamet": null,
-  "sartlar": [],
-  "id": "ula-2027-4",
-  "kurum": "Ula Belediyesi",
-  "kadro": "Zabıta Memuru",
-  "adet": 4,
-  "il": "Muğla",
-  "istihdam": "Kadrolu",
-  "ogrenim": [
-   "onlisans"
-  ],
-  "bolum": "Herhangi bir önlisans programı",
-  "puan": {
-   "onlisans": {
-    "tur": "P93",
-    "min": 70
-   }
-  },
-  "kpssYillari": [
-   2026
-  ],
-  "yasMax": 30,
-  "askerlik": true,
-  "baslangic": "2026-12-21",
-  "basSaat": "10:00",
-  "sonBasvuru": "2026-12-23",
-  "sonSaat": "16:00",
-  "basvuru": "Şahsen (belediye)",
-  "basvuruNasil": "Başvuru formu ve belgelerle Ula Belediyesi İnsan Kaynakları ve Eğitim Müdürlüğüne (Ayazkıyı Mah. Cumhuriyet Cad. No:4) mesai günlerinde 10:00-16:00 arası şahsen. Posta kabul edilmez.",
-  "link": "https://www.ula.bel.tr",
-  "sinav": "Sözlü ve uygulamalı sınav (7 Ocak 2027); sınava çağrılanlar 30.12.2026'da ilan edilir",
-  "notlar": "Başvuru henüz başlamadı (yakında açılacak). Sınav tarihinde 30 yaşını doldurmamış olmak. Boy: erkek en az 1,67 m, kadın en az 1,60 m. En az B sınıfı sürücü belgesi."
- },
- {
-  "id": "ktb-uzman-yrd-2026-20",
-  "kurum": "Kültür ve Turizm Bakanlığı",
-  "kadro": "Kültür ve Turizm Uzman Yardımcısı",
-  "adet": 20,
-  "il": "Ankara",
-  "istihdam": "Kadrolu",
-  "ogrenim": [
-   "lisans"
-  ],
-  "nitelik": [],
-  "bolum": "Mimarlık (3), Şehir ve Bölge Planlama (3), Makine Müh. (3), Çevre Müh. (2), Sanat Tarihi (1), İktisat/İşletme (3), Kamu Yönetimi/Siyaset Bilimi (2), Uluslararası İlişkiler (3)",
-  "puan": null,
-  "puanNot": "2025 veya 2026 KPSS’den bölüme göre P3, P28, P29 veya P34 puan türünden en az 80",
-  "kpssYillari": [
-   2025,
-   2026
-  ],
-  "yasMin": null,
-  "yasMax": 35,
-  "cinsiyet": null,
-  "askerlik": true,
-  "sartlar": [
-   "1 Ocak 1992 ve sonrası doğumlu olmak"
-  ],
-  "ikamet": null,
-  "baslangic": "2026-12-09",
-  "basSaat": null,
-  "sonBasvuru": "2026-12-23",
-  "sonSaat": "23:59",
-  "basvuru": "Kariyer Kapısı",
-  "basvuruNasil": "e-Devlet veya kariyerkapisi.gov.tr/isealim üzerinden çevrimiçi başvuru yapılır.",
-  "link": "https://kariyerkapisi.gov.tr/isealim",
-  "sinav": "Yalnızca sözlü sınav (Ankara); kadro başına 4 aday çağrılır, tarih sonradan ktb.gov.tr’de ilan edilir",
-  "notlar": "Kamu İlan Portalı (25.11.2026) metnine dayanır; ikincil kaynaklar tutarlı. Bakanlık sitesinde duyuru listelenmiştir ancak ilan PDF’i açılamadı."
- },
- {
   "id": "ytb-2026-11",
   "kurum": "Yurtdışı Türkler ve Akraba Topluluklar Başkanlığı",
   "kadro": "Alan Uzmanı",
@@ -1938,5 +1782,46 @@
   "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261222-4-3.pdf",
   "sinav": "Sınav yok; noter kurası (haberlere göre güvenlik görevlisi kurası 2 Şubat 2027, Ankara)",
   "notlar": "Resmî Gazete 22.12.2026 (ilan 13184). Öğrenim en az ilköğretim; ilan metninde öğrenim/yaş ayrıntısı yok, ikincil kaynağa (isinolsa.com) göre güvenlik görevlisi için 22.12.1986–28.12.2008 doğumlular. Başvuru saati belirtilmemiş."
+ },
+ {
+  "id": "hmb-teftis-2027-6",
+  "kurum": "Hazine ve Maliye Bakanlığı (Teftiş Başkanlığı)",
+  "kadro": "Hazine ve Maliye Müfettiş Yardımcısı",
+  "adet": 6,
+  "il": "Ankara",
+  "istihdam": "Kadrolu",
+  "ogrenim": [
+   "lisans"
+  ],
+  "nitelik": [],
+  "bolum": "İktisat, siyasal bilgiler, işletme, iktisadi ve idarî bilimler fakülteleri (en az 4 yıllık) veya denkliği kabul edilenler",
+  "puan": {
+   "lisans": {
+    "tur": "P48",
+    "min": 80
+   }
+  },
+  "kpssYillari": [
+   2025,
+   2026
+  ],
+  "yasMin": null,
+  "yasMax": 35,
+  "cinsiyet": null,
+  "askerlik": true,
+  "sartlar": [
+   "Giriş sınavına en fazla iki kez katılmış olmak",
+   "Başvuru puanına göre ilk 120 aday (eşit puanlılar dahil) yazılıya çağrılır"
+  ],
+  "ikamet": null,
+  "baslangic": "2027-01-04",
+  "basSaat": "08:30",
+  "sonBasvuru": "2027-01-15",
+  "sonSaat": "23:59",
+  "basvuru": "Kariyer Kapısı",
+  "basvuruNasil": "e-Devlet üzerinden Hazine ve Maliye Bakanlığı Kariyer Kapısı ilan sayfasından ya da kariyerkapisi.gov.tr/isealim adresinden elektronik ortamda; vesikalık fotoğraf ve el yazısı özgeçmiş yüklenir. Şahsen, kargo veya posta kabul edilmez.",
+  "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261218-4-1.pdf",
+  "sinav": "Yazılı sınav 10 Nisan 2027 (Ankara) ve sözlü sınav",
+  "notlar": "Resmî Gazete 18.12.2026 ilanı. 1 Ocak 1992 ve sonrası doğumlular başvurabilir. Başvuru henüz başlamadı (yakında açılacak)."
  }
 ]
