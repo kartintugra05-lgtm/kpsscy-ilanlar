@@ -1823,5 +1823,83 @@
   "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261218-4-1.pdf",
   "sinav": "Yazılı sınav 10 Nisan 2027 (Ankara) ve sözlü sınav",
   "notlar": "Resmî Gazete 18.12.2026 ilanı. 1 Ocak 1992 ve sonrası doğumlular başvurabilir. Başvuru henüz başlamadı (yakında açılacak)."
+ },
+ {
+  "id": "balikesir-2026-2",
+  "kurum": "Balıkesir Üniversitesi (Hastane)",
+  "kadro": "Koruma ve Güvenlik Görevlisi (erkek)",
+  "adet": 2,
+  "il": "Balıkesir",
+  "istihdam": "Sözleşmeli (4/B)",
+  "ogrenim": [
+   "onlisans"
+  ],
+  "nitelik": [],
+  "bolum": "Herhangi bir ön lisans programı",
+  "puan": {
+   "onlisans": {
+    "tur": "P93",
+    "min": 60
+   }
+  },
+  "puanNot": null,
+  "kpssYillari": [
+   2026
+  ],
+  "yasMin": 18,
+  "yasMax": 35,
+  "cinsiyet": "erkek",
+  "askerlik": null,
+  "sartlar": [
+   "Geçerli özel güvenlik görevlisi kimlik kartı (5188 sayılı Kanun md.10)",
+   "Örgün yükseköğretim öğrencisi olmamak",
+   "24 saat vardiyalı, iç/dış mekânda çalışmaya engel olmamak"
+  ],
+  "ikamet": null,
+  "baslangic": "2026-12-23",
+  "basSaat": "09:00",
+  "sonBasvuru": "2027-01-06",
+  "sonSaat": "13:00",
+  "basvuru": "Kariyer Kapısı",
+  "basvuruNasil": "e-Devlet > Balıkesir Üniversitesi – Kariyer Kapısı Kamu İşe Alım hizmeti ya da kariyerkapisi.gov.tr/isealim üzerinden başvurulur; özel güvenlik kimlik kartı sisteme yüklenir. Posta ile başvuru kabul edilmez.",
+  "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261223-4-11.pdf",
+  "sinav": "Yazılı/sözlü sınav yok; 2026 KPSS P93 puan sırası, asil + 4 katı yedek",
+  "notlar": "Resmî Gazete 23.12.2026 (ilan 13217). İlanda 01.01.1992–01.01.2002 arası doğumlu olma şartı var. İkincil kaynak: kpss.digital."
+ },
+ {
+  "id": "kuzka-2027-4",
+  "kurum": "Kuzey Anadolu Kalkınma Ajansı",
+  "kadro": "Uzman Personel (2 işletme/iktisat grubu, 1 mühendislik, 1 şehir ve bölge planlama)",
+  "adet": 4,
+  "il": "Kastamonu, Çankırı, Sinop",
+  "istihdam": "Belirsiz süreli iş sözleşmeli (4857)",
+  "ogrenim": [
+   "lisans"
+  ],
+  "nitelik": [],
+  "bolum": "İşletme, iktisat, maliye, kamu yönetimi, istatistik, ekonometri vb.; mühendislik (endüstri, bilgisayar, yazılım, makine, çevre, inşaat vb.); şehir ve bölge planlama",
+  "puan": null,
+  "puanNot": "İşletme/iktisat vb. bölümler için P12, P14, P19, P24, P29, P34 veya P39; mühendislikler için P1, P2 veya P3 puan türünden en az 80 (2025-2026 KPSS)",
+  "kpssYillari": [
+   2025,
+   2026
+  ],
+  "yasMin": null,
+  "yasMax": null,
+  "cinsiyet": null,
+  "askerlik": true,
+  "sartlar": [
+   "YDS:C"
+  ],
+  "ikamet": null,
+  "baslangic": "2026-12-24",
+  "basSaat": null,
+  "sonBasvuru": "2027-01-14",
+  "sonSaat": "23:59",
+  "basvuru": "Kariyer Kapısı",
+  "basvuruNasil": "e-Devlet > Kuzey Anadolu Kalkınma Ajansı – Kariyer Kapısı Kamu İşe Alım hizmeti ya da kariyerkapisi.gov.tr/isealim üzerinden elektronik ortamda başvurulur; özgeçmiş, fotoğraf, diploma ve (varsa) YDS dışı dil belgesi yüklenir.",
+  "link": "https://www.iskur.gov.tr/medya/wxucj2fs/kuzey-anadolu-kalk%C4%B1nma-ajans%C4%B1-personel-al%C4%B1m-ilan%C4%B1-14012027-kastamonu.pdf",
+  "sinav": "Sözlü sınav (KPSS %55, YDS %35 vb. puanlama); sözlü sınava çağrılacaklar 20.01.2027'de kuzka.gov.tr'de ilan edilir",
+  "notlar": "Resmî ilan PDF'i (taranmış görüntü) okundu: başvuru 24.12.2026–14.01.2027; saat belirtilmemiş, 23:59 alındı. YDS/e-YDS en az C (son 5 yıl), YDS taban 70. İkincil kaynak: kpss.digital."
  }
 ]
