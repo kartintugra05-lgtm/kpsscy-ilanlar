@@ -1,122 +1,5 @@
 [
  {
-  "id": "ytb-2026-11",
-  "kurum": "Yurtdışı Türkler ve Akraba Topluluklar Başkanlığı",
-  "kadro": "Alan Uzmanı",
-  "adet": 11,
-  "il": "Ankara",
-  "istihdam": "4/B Sözleşmeli",
-  "ogrenim": [
-   "lisans"
-  ],
-  "nitelik": [],
-  "puan": null,
-  "puanNot": "KPSS puanı aranmaz; kurum yazılı (23.01.2027) ve sözlü sınavı yapılır",
-  "kpssYillari": [],
-  "yasMin": null,
-  "yasMax": null,
-  "cinsiyet": null,
-  "askerlik": true,
-  "sartlar": [
-   "01.01.1991 ve sonrası doğumlu olmak",
-   "YDS en az B düzeyi veya eşdeğeri yabancı dil",
-   "İlandaki alan tecrübesi şartı",
-   "T.C. vatandaşı veya Mavi Kart sahibi"
-  ],
-  "ikamet": null,
-  "baslangic": "2026-12-02",
-  "basSaat": "09:00",
-  "sonBasvuru": "2026-12-25",
-  "sonSaat": "18:00",
-  "basvuru": "Kariyer Kapısı",
-  "basvuruNasil": "e-Devlet veya Kariyer Kapısı üzerinden elektronik olarak başvurulur; başka yolla başvuru kabul edilmez.",
-  "link": "https://kariyerkapisi.gov.tr/isealim",
-  "sinav": "Yazılı sınav 23.01.2027 (Ankara), ardından sözlü sınav; geçme puanı 70",
-  "notlar": "Resmî Gazete 02.12.2026 ilanı."
- },
- {
-  "id": "marmara-2026-3",
-  "kurum": "Marmara Üniversitesi",
-  "kadro": "Destek Personeli (Şoför)",
-  "adet": 3,
-  "il": "İstanbul",
-  "istihdam": "4/B Sözleşmeli",
-  "ogrenim": [
-   "lise"
-  ],
-  "nitelik": [],
-  "puan": {
-   "lise": {
-    "tur": "P94",
-    "min": null
-   }
-  },
-  "puanNot": "2026 KPSS (B) P94 puanı esas alınır; asgari puan şartı yok",
-  "kpssYillari": [
-   2026
-  ],
-  "yasMin": 18,
-  "yasMax": 35,
-  "cinsiyet": "erkek",
-  "askerlik": true,
-  "sartlar": [
-   "EH:B",
-   "En az 2 yıl şoförlük tecrübesi (SGK hizmet dökümü ile)",
-   "Yükseköğretimde aktif/pasif örgün lisans öğrencisi olmamak ve lisans/önlisans mezunu olmamak",
-   "Vardiyalı çalışmaya engel sağlık sorunu olmamak"
-  ],
-  "ikamet": null,
-  "baslangic": "2026-12-11",
-  "basSaat": "09:00",
-  "sonBasvuru": "2026-12-25",
-  "sonSaat": "13:00",
-  "basvuru": "Kariyer Kapısı",
-  "basvuruNasil": "kariyerkapisi.gov.tr/isealim üzerinden başvurulur; sistemden alınan “Aday Başvuru Bilgileri” belgesi ve diğer belgeler süre içinde Göztepe Yerleşkesi Personel Daire Başkanlığı’na elden teslim edilir. Posta kabul edilmez.",
-  "link": "https://kariyerkapisi.gov.tr/isealim",
-  "sinav": "Sözlü sınav, 30 Aralık 2026, Göztepe Yerleşkesi",
-  "notlar": "Resmî Gazete 11.12.2026 ilanı (pdb.marmara.edu.tr)."
- },
- {
-  "id": "comu-2026-2",
-  "kurum": "Çanakkale Onsekiz Mart Üniversitesi",
-  "kadro": "Psikolog",
-  "adet": 2,
-  "il": "Çanakkale",
-  "istihdam": "4/B Sözleşmeli",
-  "ogrenim": [
-   "lisans"
-  ],
-  "nitelik": [],
-  "bolum": "Psikoloji",
-  "puan": {
-   "lisans": {
-    "tur": "P3",
-    "min": 60
-   }
-  },
-  "puanNot": "2026 KPSS (B grubu) P3 puanından en az 60",
-  "kpssYillari": [
-   2026
-  ],
-  "yasMin": 18,
-  "yasMax": null,
-  "cinsiyet": null,
-  "askerlik": true,
-  "sartlar": [
-   "Sosyal güvenlik kurumundan emeklilik/yaşlılık aylığı almamak"
-  ],
-  "ikamet": null,
-  "baslangic": "2026-12-11",
-  "basSaat": "09:00",
-  "sonBasvuru": "2026-12-25",
-  "sonSaat": "13:00",
-  "basvuru": "Kariyer Kapısı",
-  "basvuruNasil": "e-Devlet’te “Çanakkale Onsekiz Mart Üniversitesi Rektörlüğü-Kariyer Kapısı Kamu İşe Alım” hizmeti veya kariyerkapisi.gov.tr/isealim üzerinden başvurulur.",
-  "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261211-4-13.pdf",
-  "sinav": "Sınav yok; KPSS puan sırasına göre yerleştirme (yedek: kadronun 2 katı)",
-  "notlar": "İlan 11.12.2026 (personel.comu.edu.tr’de listelenir; Resmî Gazete)."
- },
- {
   "id": "btu-2026-2",
   "kurum": "Bursa Teknik Üniversitesi",
   "kadro": "Destek Personeli",
@@ -440,60 +323,6 @@
   "link": "https://www.zeytinburnu.istanbul",
   "sinav": "Sözlü ve uygulamalı sınav (1 Şubat 2027)",
   "notlar": "27 erkek, 3 kadın kadrosu. Boy: erkek en az 1,67 m, kadın en az 1,60 m. Erkek adaylarda en az B sınıfı sürücü belgesi."
- },
- {
-  "id": "sgb-2026-255",
-  "kurum": "Cumhurbaşkanlığı Siber Güvenlik Başkanlığı",
-  "kadro": "Avukat, mühendis, diyetisyen, büro personeli, teknisyen, koruma ve güvenlik görevlisi, destek personeli (şoför, temizlik, aşçı)",
-  "adet": 255,
-  "il": "Ankara, İstanbul",
-  "istihdam": "4/B Sözleşmeli",
-  "ogrenim": [
-   "lise",
-   "onlisans",
-   "lisans"
-  ],
-  "nitelik": [],
-  "puan": {
-   "lise": {
-    "tur": "P94",
-    "min": 60
-   },
-   "onlisans": {
-    "tur": "P93",
-    "min": 60
-   },
-   "lisans": {
-    "tur": "P3",
-    "min": 70
-   }
-  },
-  "puanNot": "Lisans P3 en az 70; ön lisans P93 (büro personeli en az 70, koruma ve güvenlik en az 60); lise P94 en az 60.",
-  "kpssYillari": [
-   2026
-  ],
-  "yasMin": 18,
-  "yasMax": 35,
-  "cinsiyet": null,
-  "askerlik": null,
-  "sartlar": [
-   "Vardiyalı (gece dahil 24 saat) çalışmaya engel durum bulunmamak",
-   "Koruma ve güvenlik: silahlı özel güvenlik kimlik kartı, boy/kilo şartı",
-   "Şoför: en az B sınıfı sürücü belgesi",
-   "Avukat: avukatlık ruhsatnamesi",
-   "Aşçı: 2 yıl aşçı olarak çalışmış olmak"
-  ],
-  "ikamet": null,
-  "bolum": "Pozisyona göre; ayrıntı Resmî Gazete ilanında",
-  "baslangic": "2026-12-14",
-  "basSaat": "00:00",
-  "sonBasvuru": "2026-12-25",
-  "sonSaat": "23:59",
-  "basvuru": "Kariyer Kapısı",
-  "basvuruNasil": "e-Devlet > \"Siber Güvenlik Başkanlığı - Kariyer Kapısı Kamu İşe Alım\" hizmeti ya da kariyerkapisi.gov.tr/isealim üzerinden tek bir pozisyona başvurulur; belgeler sisteme yüklenir.",
-  "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261214-4-1.pdf",
-  "sinav": "KPSS sıralamasıyla pozisyon sayısının 3 katı aday sözlü ve/veya uygulamalı sınava çağrılır (Ankara); geçme notu 70",
-  "notlar": "Resmî Gazete 14.12.2026, ilan no 12831. Başvuru başlangıç saati ilanda belirtilmemiş."
  },
  {
   "id": "ogm-2026-76",
@@ -1399,86 +1228,6 @@
   "sonSaat": "17:30"
  },
  {
-  "id": "akseki-2027-1",
-  "kurum": "Akseki Belediyesi",
-  "kadro": "Mühendis (harita)",
-  "adet": 1,
-  "il": "Antalya",
-  "istihdam": "Kadrolu",
-  "ogrenim": [
-   "lisans"
-  ],
-  "nitelik": [],
-  "bolum": "Harita mühendisliği, jeodezi ve fotogrametri mühendisliği, geomatik mühendisliği",
-  "puan": {
-   "lisans": {
-    "tur": "P3",
-    "min": 75
-   }
-  },
-  "puanNot": "2026 KPSS (B grubu) P3 puan türünden en az 75",
-  "kpssYillari": [
-   2026
-  ],
-  "yasMin": null,
-  "yasMax": null,
-  "cinsiyet": null,
-  "askerlik": true,
-  "sartlar": [
-   "EH:B"
-  ],
-  "ikamet": null,
-  "baslangic": "2026-12-21",
-  "basSaat": null,
-  "sonBasvuru": "2026-12-25",
-  "basvuru": "Şahsen (belediye)",
-  "basvuruNasil": "21–25 Aralık 2026 arası mesai günlerinde 08:30–16:30 Akseki Belediyesi İnsan Kaynakları ve Eğitim Müdürlüğüne şahsen/iadeli taahhütlü posta ile ya da insankaynaklari@akseki.bel.tr adresine belgelerle e-posta ile başvurulur; başvuru formu www.akseki.bel.tr'den alınır.",
-  "link": "https://www.isinolsa.com/wp-content/uploads/2026/11/05-11-2026-Akseki-Belediyesi-lk-Defa-Atanmak-zere-Memur-Al-m-lan-20261105101538.pdf",
-  "sinav": "Sözlü sınav 25 Ocak 2027 10:00 (Akseki Belediyesi)",
-  "notlar": "Kadro derecesi 8 (Teknik Hizmetler). Başvuru henüz başlamadı (yakında açılacak).",
-  "sonSaat": "16:30"
- },
- {
-  "id": "mudurnu-2026-1",
-  "kurum": "Mudurnu Belediyesi",
-  "kadro": "Sözleşmeli Mühendis (harita)",
-  "adet": 1,
-  "il": "Bolu",
-  "istihdam": "Sözleşmeli",
-  "ogrenim": [
-   "lisans"
-  ],
-  "nitelik": [],
-  "bolum": "Harita mühendisliği, jeodezi ve fotogrametri mühendisliği, geomatik mühendisliği",
-  "puan": {
-   "lisans": {
-    "tur": "P3",
-    "min": 75
-   }
-  },
-  "puanNot": "2026 KPSS (B grubu) P3 puan türünden en az 75",
-  "kpssYillari": [
-   2026
-  ],
-  "yasMin": null,
-  "yasMax": null,
-  "cinsiyet": null,
-  "askerlik": true,
-  "sartlar": [
-   "EH:B"
-  ],
-  "ikamet": null,
-  "baslangic": "2026-12-14",
-  "basSaat": null,
-  "sonBasvuru": "2026-12-25",
-  "basvuru": "Şahsen (belediye)",
-  "basvuruNasil": "14–25 Aralık 2026 arası mesai günlerinde 08:30–17:30 Mudurnu Belediyesi Yazı İşleri Müdürlüğüne (Seyrancık Mah. Belediye Cad. No:1) şahsen/posta ile ya da mudurnu@mudurnu.bel.tr adresine belgelerle e-posta ile başvurulur; başvuru formu mudurnu.bel.tr'den alınır.",
-  "link": "https://www.isinolsa.com/wp-content/uploads/2026/11/Mudurnu-Bel-Ilan-SON-2-20261117105923.pdf",
-  "sinav": "Yazılı sınav 15 Ocak 2027 15:00 (Mudurnu Belediyesi toplantı salonu); sınava çağrılanlar 8 Ocak 2027'de ilan edilir",
-  "notlar": "Pozisyon derecesi 5 (Teknik Hizmetler), tam zamanlı sözleşmeli.",
-  "sonSaat": "17:30"
- },
- {
   "id": "emirdag-2027-2",
   "kurum": "Emirdağ Belediyesi",
   "kadro": "Sözleşmeli Mühendis (inşaat 1, harita/jeodezi 1)",
@@ -1901,5 +1650,202 @@
   "link": "https://www.iskur.gov.tr/medya/wxucj2fs/kuzey-anadolu-kalk%C4%B1nma-ajans%C4%B1-personel-al%C4%B1m-ilan%C4%B1-14012027-kastamonu.pdf",
   "sinav": "Sözlü sınav (KPSS %55, YDS %35 vb. puanlama); sözlü sınava çağrılacaklar 20.01.2027'de kuzka.gov.tr'de ilan edilir",
   "notlar": "Resmî ilan PDF'i (taranmış görüntü) okundu: başvuru 24.12.2026–14.01.2027; saat belirtilmemiş, 23:59 alındı. YDS/e-YDS en az C (son 5 yıl), YDS taban 70. İkincil kaynak: kpss.digital."
+ },
+ {
+  "id": "dhmi-arff-2027-52",
+  "kurum": "Devlet Hava Meydanları İşletmesi Genel Müdürlüğü (DHMİ)",
+  "kadro": "ARFF Memuru (havalimanı itfaiye, 399 KHK sözleşmeli)",
+  "adet": 52,
+  "il": "Adıyaman, Ağrı, Bingöl, Elazığ, Erzurum, Çanakkale, Gümüşhane, Bayburt, Hakkâri, Iğdır, Kars, Kastamonu, Mardin, Muş, Rize, Siirt, Sinop, Sivas, Şırnak, Tokat, Trabzon, Van, Yozgat",
+  "istihdam": "Sözleşmeli (399 sayılı KHK)",
+  "ogrenim": [
+   "onlisans"
+  ],
+  "nitelik": [],
+  "bolum": "İtfaiyecilik ve Yangın Güvenliği; İtfaiyecilik ve Sivil Savunma; Sivil Savunma ve İtfaiyecilik ön lisans programları",
+  "puan": {
+   "onlisans": {
+    "tur": "P93",
+    "min": 70
+   }
+  },
+  "puanNot": null,
+  "kpssYillari": [
+   2026
+  ],
+  "yasMin": 18,
+  "yasMax": 30,
+  "cinsiyet": null,
+  "askerlik": true,
+  "sartlar": [
+   "EH:C",
+   "Boy: erkek en az 1,65 m, kadın en az 1,60 m; boy-kilo (BKİ) ölçütü (1 m üzeri her cm için kilo farkı en fazla ±10 kg)",
+   "Kapalı alan/yükseklik korkusu, renk körlüğü vb. bedensel-ruhsal engel bulunmamak",
+   "Atandığı işyerinde en az 4 yıl yer değişikliği istememek"
+  ],
+  "ikamet": null,
+  "baslangic": "2026-12-30",
+  "basSaat": null,
+  "sonBasvuru": "2027-01-06",
+  "sonSaat": "17:00",
+  "basvuru": "Kariyer Kapısı",
+  "basvuruNasil": "30.12.2026–06.01.2027 arasında e-Devlet > DHMİ Genel Müdürlüğü-Kariyer Kapısı Kamu İşe Alım (kariyerkapisi.gov.tr/isealim) üzerinden başvurulur; şahsen ve posta ile başvuru kabul edilmez.",
+  "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261225-4-10.pdf",
+  "sinav": "KPSS P93 puanına göre kadro sayısının 5 katı aday yazılı sınava çağrılır; yazılı + uygulamalı sınav (tarih dhmi.gov.tr)",
+  "notlar": "Resmî Gazete 25.12.2026 (ilan 13304/1). Doğum şartı: 07.01.1997 ve sonrası. Geçerli KPSS: 4 Ekim 2026 ön lisans. İkincil kaynak: kpss.digital."
+ },
+ {
+  "id": "ktb-dosim-2026-7",
+  "kurum": "Kültür ve Turizm Bakanlığı Döner Sermaye İşletmesi Merkez Müdürlüğü",
+  "kadro": "4/B Sözleşmeli: Büro Personeli (İstanbul) 2, Destek Personeli–Temizlik (erkek; Ankara 2, İstanbul 1), Destek Personeli–Şoför (erkek, İstanbul) 1, Mühendis (Kimya, Ankara) 1",
+  "adet": 7,
+  "il": "İstanbul, Ankara",
+  "istihdam": "Sözleşmeli (4/B)",
+  "ogrenim": [
+   "lise",
+   "lisans"
+  ],
+  "nitelik": [],
+  "bolum": "Büro: İktisat, İşletme, Maliye, Muhasebe, Çalışma Ekonomisi ve Endüstri İlişkileri, Kamu Yönetimi veya Siyaset Bilimi · Mühendis: Kimya Mühendisliği · Destek ve şoför: lise",
+  "puan": {
+   "lise": {
+    "tur": "P94",
+    "min": 60
+   },
+   "lisans": {
+    "tur": "P3",
+    "min": 70
+   }
+  },
+  "puanNot": null,
+  "kpssYillari": [
+   2026
+  ],
+  "yasMin": 18,
+  "yasMax": null,
+  "cinsiyet": null,
+  "askerlik": true,
+  "sartlar": [
+   "Temizlik ve şoför kadroları erkek adaylara; en az 90 gün ilgili meslek kodunda SGK hizmeti",
+   "Şoför: 01.01.2023 öncesi alınmış en az D1 sınıfı sürücü belgesi",
+   "Mühendis: en az 1 yıl atıksu/endüstriyel tesis deneyimi ve atıksu arıtma teknik sorumlusu niteliği; sözlü sınav",
+   "Vardiyalı çalışmaya engel durum bulunmamak"
+  ],
+  "ikamet": null,
+  "baslangic": "2026-12-25",
+  "basSaat": "08:00",
+  "sonBasvuru": "2027-01-08",
+  "sonSaat": "18:00",
+  "basvuru": "Kariyer Kapısı",
+  "basvuruNasil": "25.12.2026 08:00 – 08.01.2027 18:00 arasında e-Devlet > Kültür ve Turizm Bakanlığı-Kariyer Kapısı Kamu İşe Alım (kariyerkapisi.gov.tr/isealim) üzerinden tek pozisyona başvurulur; şahsen, posta, e-posta kabul edilmez.",
+  "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261225-4-11.pdf",
+  "sinav": "Büro, destek, şoför: KPSS sırası (sınav yok); Mühendis: KPSS + sözlü sınav",
+  "notlar": "Resmî Gazete 25.12.2026 (ilan 13348). İkincil kaynak: kpss.digital."
+ },
+ {
+  "id": "sirnak-2027-16",
+  "kurum": "Şırnak Üniversitesi",
+  "kadro": "4/B Sözleşmeli: Mühendis (makine 1, elektrik 1), Koruma ve Güvenlik Görevlisi (erkek) 3, Destek Personeli (5 erkek, 5 kadın) 10, Teknisyen (erkek, elektrik-elektronik/endüstriyel otomasyon) 1",
+  "adet": 16,
+  "il": "Şırnak",
+  "istihdam": "Sözleşmeli (4/B)",
+  "ogrenim": [
+   "lise",
+   "onlisans",
+   "lisans"
+  ],
+  "nitelik": [],
+  "bolum": "Lisans: Makine / Elektrik-Elektronik Mühendisliği · Ön lisans: herhangi bir program (güvenlik) · Lise: destek; teknisyen için Elektrik-Elektronik Teknolojisi veya Endüstriyel Otomasyon Teknolojileri alanı",
+  "puan": {
+   "lise": {
+    "tur": "P94",
+    "min": 60
+   },
+   "onlisans": {
+    "tur": "P93",
+    "min": 70
+   },
+   "lisans": {
+    "tur": "P3",
+    "min": 70
+   }
+  },
+  "puanNot": null,
+  "kpssYillari": [
+   2026
+  ],
+  "yasMin": null,
+  "yasMax": null,
+  "cinsiyet": null,
+  "askerlik": true,
+  "sartlar": [
+   "Destek personeli: 01.01.2000 öncesi doğumlu olmak",
+   "Güvenlik görevlisi: geçerli özel güvenlik kimlik kartı, boy en az 170 cm",
+   "Örgün yükseköğretim öğrencisi olmamak",
+   "Vardiyalı çalışmaya engel durum bulunmamak"
+  ],
+  "ikamet": null,
+  "baslangic": "2026-12-25",
+  "basSaat": "09:00",
+  "sonBasvuru": "2027-01-11",
+  "sonSaat": "13:00",
+  "basvuru": "Kariyer Kapısı",
+  "basvuruNasil": "e-Devlet > Şırnak Üniversitesi–Kariyer Kapısı Kamu İşe Alım ya da kariyerkapisi.gov.tr/isealim üzerinden tek ilan koduna başvurulur; şahsen ve posta ile başvuru kabul edilmez.",
+  "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261225-4-13.pdf",
+  "sinav": "Sınav yok; 2026 KPSS (B) puan sırası, asil + 4 katı yedek",
+  "notlar": "Resmî Gazete 25.12.2026. İkincil kaynak: kpss.digital ve isinolsa.com."
+ },
+ {
+  "id": "hbv-2027-13",
+  "kurum": "Ankara Hacı Bayram Veli Üniversitesi",
+  "kadro": "4/B Sözleşmeli: Büro Personeli (ön lisans 3, lisans 2), Destek Personeli (lise, 6 erkek + 2 kadın) 8",
+  "adet": 13,
+  "il": "Ankara",
+  "istihdam": "Sözleşmeli (4/B)",
+  "ogrenim": [
+   "lise",
+   "onlisans",
+   "lisans"
+  ],
+  "nitelik": [],
+  "bolum": "Ön lisans: Büro Yönetimi, Sekreterlik, Yönetici Asistanlığı, Ofis Teknolojileri · Lisans: Çalışma Ekonomisi, Ekonometri, İktisat, İşletme, Maliye, Siyaset Bilimi ve Kamu Yönetimi, Uluslararası İlişkiler · Lise: destek",
+  "puan": {
+   "lise": {
+    "tur": "P94",
+    "min": 60
+   },
+   "onlisans": {
+    "tur": "P93",
+    "min": 60
+   },
+   "lisans": {
+    "tur": "P3",
+    "min": 60
+   }
+  },
+  "puanNot": null,
+  "kpssYillari": [
+   2026
+  ],
+  "yasMin": null,
+  "yasMax": null,
+  "cinsiyet": null,
+  "askerlik": true,
+  "sartlar": [
+   "Destek personeli: en az 1 yıl temizlik deneyimi (SGK hizmet dökümü)",
+   "Örgün yükseköğretim öğrencisi olmamak",
+   "Tek pozisyona başvurulur",
+   "Destek personeli vardiyalı çalışabilmeli"
+  ],
+  "ikamet": null,
+  "baslangic": "2026-12-24",
+  "basSaat": "09:00",
+  "sonBasvuru": "2027-01-07",
+  "sonSaat": "13:00",
+  "basvuru": "Kariyer Kapısı",
+  "basvuruNasil": "24.12.2026–07.01.2027 (son gün 13:00) e-Devlet > Ankara Hacı Bayram Veli Üniversitesi-Kariyer Kapısı Kamu İşe Alım ya da kariyerkapisi.gov.tr/isealim üzerinden başvurulur; şahsen ve posta kabul edilmez.",
+  "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261224-4-15.pdf",
+  "sinav": "Sınav yok; KPSS (B) puan sırası",
+  "notlar": "Resmî Gazete 24.12.2026 (ilan 13332); başvuru tarih/saati resmî metinden doğrulandı, kadro ayrıntıları kpss.digital ve isinolsa.com özetinden. Resmî ilan görseli tam okunamadı: kadro tablosu için ilana bakın."
  }
 ]
