@@ -1847,5 +1847,45 @@
   "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261224-4-15.pdf",
   "sinav": "Sınav yok; KPSS (B) puan sırası",
   "notlar": "Resmî Gazete 24.12.2026 (ilan 13332); başvuru tarih/saati resmî metinden doğrulandı, kadro ayrıntıları kpss.digital ve isinolsa.com özetinden. Resmî ilan görseli tam okunamadı: kadro tablosu için ilana bakın."
+ },
+ {
+  "id": "basyayla-2027-1",
+  "kurum": "Başyayla Belediyesi",
+  "kadro": "Sözleşmeli Mühendis (inşaat)",
+  "adet": 1,
+  "il": "Karaman",
+  "istihdam": "Sözleşmeli",
+  "ogrenim": [
+   "lisans"
+  ],
+  "nitelik": [],
+  "bolum": "İnşaat mühendisliği (lisans)",
+  "puan": {
+   "lisans": {
+    "tur": "P3",
+    "min": 75
+   }
+  },
+  "puanNot": null,
+  "kpssYillari": [
+   2026
+  ],
+  "yasMin": null,
+  "yasMax": null,
+  "cinsiyet": null,
+  "askerlik": true,
+  "sartlar": [
+   "EH:B"
+  ],
+  "ikamet": null,
+  "baslangic": "2027-01-06",
+  "basSaat": "09:00",
+  "sonBasvuru": "2027-01-08",
+  "sonSaat": "17:00",
+  "basvuru": "Şahsen / E-posta",
+  "basvuruNasil": "6–8 Ocak 2027 arasında belediye sitesinden (basyayla.bel.tr) alınan başvuru formu ve belgelerle Yazı İşleri Müdürlüğüne mesai saatlerinde (09:00–17:00) şahsen ya da basyayla@basyayla.bel.tr adresine e-posta ile başvurulur.",
+  "link": "https://www.isinolsa.com/wp-content/uploads/2026/12/30-11-2026-Ba-yayla-Belediyesi-S-zle-meli-Personel-Al-m-lan-20261130102758.pdf",
+  "sinav": "Sözlü sınav 19 Ocak 2027 saat 10:00 (Başyayla Belediyesi meclis salonu); sınava çağrılacaklar 12 Ocak 2027'de ilan edilir; pozisyon sayısının 5 katı aday çağrılır",
+  "notlar": "Belediyenin resmî ilan metni (ÇŞİDB yerel yönetimler ilanı, 30.11.2026), pozisyon derecesi 8 (TH). İkincil kaynaklar: memurlar.net (ilan 87123), kpss.digital."
  }
 ]
