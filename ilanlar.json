@@ -710,49 +710,6 @@
   "cinsiyet": null,
   "askerlik": true,
   "sartlar": [
-   "En az 3 yıl yazılım ya da büyük ölçekli ağ sistemleri tecrübesi (bazı mezuniyetlerde)",
-   "İki güncel programlama dilini belgelemek",
-   "Pozisyona göre özel nitelikler"
-  ],
-  "ikamet": null,
-  "il": "Ankara",
-  "istihdam": "4/B Sözleşmeli (bilişim)",
-  "ogrenim": [
-   "lisans"
-  ],
-  "kpssYillari": [
-   2025,
-   2026
-  ],
-  "id": "dkmp-bilisim-2026-8",
-  "kurum": "Doğa Koruma ve Milli Parklar Genel Müdürlüğü",
-  "kadro": "Sözleşmeli Bilişim Personeli (DevOps, test, yazılım, yapay zekâ, jeo-uzamsal YZ, IoT, siber güvenlik)",
-  "adet": 8,
-  "puan": {
-   "lisans": {
-    "tur": "P3",
-    "min": null
-   }
-  },
-  "puanNot": "Sıralama: KPSS (2025 veya 2026) P3 puanının %70'i + YDS (İngilizce) puanının %30'u; KPSS yoksa 70, YDS yoksa 0 sayılır; asgari puan yok",
-  "bolum": "Bilgisayar, yazılım, elektrik, elektronik, elektrik-elektronik, endüstri mühendisliği; ya da diğer 4 yıllık mühendislik / bilgisayar-teknoloji, matematik, istatistik, fizik bölümleri (bu durumda en az 3 yıl mesleki tecrübe)",
-  "baslangic": "2026-12-17",
-  "basSaat": "10:00",
-  "sonBasvuru": "2026-12-27",
-  "sonSaat": "23:59",
-  "basvuru": "Kariyer Kapısı",
-  "basvuruNasil": "e-Devlet'te \"Tarım ve Orman Bakanlığı-Kariyer Kapısı Kamu İşe Alım\" hizmeti ya da kariyerkapisi.gov.tr üzerinden çevrimiçi başvurulur; yalnız bir pozisyona başvurulabilir. Posta kabul edilmez.",
-  "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261217-4-5.pdf",
-  "sinav": "Sözlü/uygulamalı sınav (Ankara, DKMP binası); tarih milliparklar.gov.tr'de duyurulacak; geçme notu 70",
-  "notlar": "Resmî Gazete 17.12.2026 (13100/1-1). Pozisyonlar: Kıdemli DevOps (1), Kalite Güvence/Test (1), Yazılım (1), Yapay Zekâ Mühendisi (1), YZ Çözüm Mühendisi (1), Jeo-Uzamsal YZ (1), Saha Teknolojileri/IoT (1), Siber Güvenlik (1). İkincil kaynak: memurlar.net."
- },
- {
-  "nitelik": [],
-  "yasMin": null,
-  "yasMax": null,
-  "cinsiyet": null,
-  "askerlik": true,
-  "sartlar": [
    "En az 5 yıl yazılım ya da büyük ölçekli ağ sistemleri tecrübesi",
    "İki güncel programlama dilini belgelemek",
    "Pozisyona göre özel tecrübe/sertifika",
@@ -1887,5 +1844,39 @@
   "link": "https://www.isinolsa.com/wp-content/uploads/2026/12/30-11-2026-Ba-yayla-Belediyesi-S-zle-meli-Personel-Al-m-lan-20261130102758.pdf",
   "sinav": "Sözlü sınav 19 Ocak 2027 saat 10:00 (Başyayla Belediyesi meclis salonu); sınava çağrılacaklar 12 Ocak 2027'de ilan edilir; pozisyon sayısının 5 katı aday çağrılır",
   "notlar": "Belediyenin resmî ilan metni (ÇŞİDB yerel yönetimler ilanı, 30.11.2026), pozisyon derecesi 8 (TH). İkincil kaynaklar: memurlar.net (ilan 87123), kpss.digital."
+ },
+ {
+  "id": "csb-uzman-yrd-2026-30",
+  "kurum": "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı",
+  "kadro": "Çevre ve Şehircilik Uzman Yardımcısı",
+  "adet": 30,
+  "il": "Ankara",
+  "istihdam": "Kadrolu",
+  "ogrenim": [
+   "lisans"
+  ],
+  "nitelik": [],
+  "puan": null,
+  "puanNot": "2025 veya 2026 KPSS (A grubu): mühendislik, mimarlık, şehir ve bölge planlama için P3; maliye P19, iktisat P14, işletme P24, kamu yönetimi P29, ÇEKO P39, uluslararası ilişkiler P34 puan türünden en az 70",
+  "kpssYillari": [
+   2025,
+   2026
+  ],
+  "yasMin": null,
+  "yasMax": 35,
+  "cinsiyet": null,
+  "askerlik": true,
+  "sartlar": [],
+  "ikamet": null,
+  "bolum": "Çevre müh. (7), inşaat müh. (5), mimarlık (3), şehir ve bölge planlama (3), harita/geomatik müh. (2), orman müh. (2), maliye/iktisat/işletme/kamu yönetimi/ÇEKO/uluslararası ilişkiler (8)",
+  "baslangic": "2026-12-24",
+  "basSaat": null,
+  "sonBasvuru": "2026-12-31",
+  "sonSaat": "23:59",
+  "basvuru": "Kariyer Kapısı",
+  "basvuruNasil": "e-Devlet şifresiyle Kariyer Kapısı > Kamu İşe Alım ekranından yapılır; yalnızca bir mezuniyet alanı seçilir. Şahsen/posta kabul edilmez. \"Başvuru Tamamlandı/Alındı\" ibaresi kontrol edilmelidir.",
+  "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261224-4-1.pdf",
+  "sinav": "Yazılı sınav 27 Mart 2027 (Ankara, Gazi Üniversitesi) ve sözlü sınav",
+  "notlar": "1 Ocak 1992 ve sonrası doğmuş olmak gerekir. Sınav ücreti 1.500 TL (3–18 Mart 2027). Kaynaklar: Resmî Gazete ilanı (24.12.2026), Takvim."
  }
 ]
