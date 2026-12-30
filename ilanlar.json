@@ -284,140 +284,6 @@
   "notlar": "27 erkek, 3 kadın kadrosu. Boy: erkek en az 1,67 m, kadın en az 1,60 m. Erkek adaylarda en az B sınıfı sürücü belgesi."
  },
  {
-  "id": "gazi-2026-20",
-  "kurum": "Gazi Üniversitesi",
-  "kadro": "Destek personeli (hastane temizlik, temizlik), perfüzyonist, mühendis (bilgisayar), koruma ve güvenlik görevlisi, tekniker (inşaat), sağlık teknikeri (ilk ve acil yardım)",
-  "adet": 20,
-  "il": "Ankara",
-  "istihdam": "4/B Sözleşmeli",
-  "ogrenim": [
-   "lise",
-   "onlisans",
-   "lisans"
-  ],
-  "nitelik": [],
-  "puan": {
-   "lise": {
-    "tur": "P94",
-    "min": 60
-   },
-   "onlisans": {
-    "tur": "P93",
-    "min": 60
-   },
-   "lisans": {
-    "tur": "P3",
-    "min": 60
-   }
-  },
-  "kpssYillari": [
-   2026
-  ],
-  "yasMin": null,
-  "yasMax": null,
-  "cinsiyet": null,
-  "askerlik": true,
-  "sartlar": [
-   "Lise ve ön lisans pozisyonlarında 01.01.1991 ve sonrası doğumlu olmak",
-   "Temizlik ve koruma-güvenlik pozisyonları erkek adaylara; koruma ve güvenlik için boy en az 175 cm ve özel güvenlik kimlik kartı",
-   "Vardiyalı çalışmaya engel durum bulunmamak"
-  ],
-  "ikamet": null,
-  "bolum": "Lise: temizlik (6+3) · Lisans: perfüzyon (2), bilgisayar mühendisliği (1) · Ön lisans: güvenlik (4), inşaat (1), ilk ve acil yardım (3)",
-  "baslangic": "2026-12-14",
-  "basSaat": "09:00",
-  "sonBasvuru": "2026-12-29",
-  "sonSaat": "13:00",
-  "basvuru": "Kariyer Kapısı",
-  "basvuruNasil": "kariyerkapisi.gov.tr/isealim üzerinden e-Devlet ile tek bir pozisyona başvurulur; nüfus kayıt örneği (barkodlu) sisteme yüklenir.",
-  "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261214-4-8.pdf",
-  "sinav": "Sınav yok, 2026 KPSS (B) puan sırası; kadro sayısının 3 katı yedek",
-  "notlar": "Resmî Gazete 14.12.2026, ilan no 12941."
- },
- {
-  "nitelik": [],
-  "yasMin": 18,
-  "yasMax": null,
-  "cinsiyet": null,
-  "askerlik": true,
-  "sartlar": [
-   "Pozisyona göre 1-3 yıl mesleki tecrübe ve sertifika",
-   "Yalnızca tek grup için başvurulabilir"
-  ],
-  "ikamet": null,
-  "bolum": "Pozisyon grubuna göre ilgili 4 yıllık mühendislik bölümleri; çoğu grupta 1-3 yıl mesleki tecrübe",
-  "sinav": "KPSS sıralamasıyla pozisyon sayısının 3 katı aday sözlü sınava çağrılır; geçme notu 70",
-  "notlar": "Resmî Gazete 15.12.2026. Pozisyon yeri ilandaki ekli listede; yaş için 657 sayılı Kanun md. 40 aranır. Başvuru başlangıç saati belirtilmemiş. İkincil kaynak: memurlar.net.",
-  "id": "adalet-muh-2026-18",
-  "kurum": "Adalet Bakanlığı (Bilgi İşlem Genel Müdürlüğü)",
-  "kadro": "Sözleşmeli Mühendis (yazılım test, Java, mobil, ağ/sistem, bilgi güvenliği, SEGBİS, enerji, iş analisti)",
-  "adet": 18,
-  "il": null,
-  "istihdam": "4/B Sözleşmeli",
-  "ogrenim": [
-   "lisans"
-  ],
-  "puan": {
-   "lisans": {
-    "tur": "P3",
-    "min": 60
-   }
-  },
-  "puanNot": "KPSS-2026 P3 en az 60",
-  "kpssYillari": [
-   2026
-  ],
-  "baslangic": "2026-12-15",
-  "basSaat": "00:00",
-  "sonBasvuru": "2026-12-29",
-  "sonSaat": "23:59",
-  "basvuru": "Kariyer Kapısı",
-  "basvuruNasil": "kariyerkapisi.gov.tr/isealim üzerinden tek bir grup seçilerek başvurulur; özgeçmiş, diploma, tecrübe belgesi ve sertifikalar sisteme yüklenir. Şahsen/posta kabul edilmez.",
-  "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261215-4-2.pdf"
- },
- {
-  "nitelik": [],
-  "yasMin": 18,
-  "yasMax": null,
-  "cinsiyet": null,
-  "askerlik": true,
-  "sartlar": [
-   "Pozisyona göre mesleki tecrübe (bilişim) ve sertifika",
-   "En fazla iki gruba başvurulabilir"
-  ],
-  "ikamet": null,
-  "bolum": "Bilgisayar, yazılım, elektrik, elektronik, endüstri mühendisliği vb.; pozisyona göre tecrübe ve sertifika",
-  "sinav": "Pozisyon başına 10 katı aday sözlü sınava çağrılır; geçme notu 70",
-  "notlar": "Resmî Gazete 15.12.2026 (mühendis ilanıyla aynı sayfa). Pozisyon yeri ekli listede. İkincil kaynak: memurlar.net.",
-  "id": "adalet-bilisim-2026-22",
-  "kurum": "Adalet Bakanlığı (Bilgi İşlem Genel Müdürlüğü)",
-  "kadro": "Sözleşmeli Bilişim Personeli (DevOps, Java, veri tabanı, sistem, ağ, veri merkezi, bilgi güvenliği, yapay zeka vb.)",
-  "adet": 22,
-  "il": null,
-  "istihdam": "4/B Sözleşmeli (bilişim)",
-  "ogrenim": [
-   "lisans"
-  ],
-  "puan": {
-   "lisans": {
-    "tur": "P3",
-    "min": null
-   }
-  },
-  "puanNot": "Sıralama: KPSS (2025 veya 2026) P3 puanının %70'i + YDS puanının %30'u; KPSS puanı yoksa ya da 70'in altındaysa 70 sayılır; asgari KPSS puanı yok",
-  "kpssYillari": [
-   2025,
-   2026
-  ],
-  "baslangic": "2026-12-15",
-  "basSaat": "00:00",
-  "sonBasvuru": "2026-12-29",
-  "sonSaat": "23:59",
-  "basvuru": "Kariyer Kapısı",
-  "basvuruNasil": "kariyerkapisi.gov.tr/isealim üzerinden en fazla iki gruba başvurulur; belgeler sisteme yüklenir. Şahsen/posta kabul edilmez.",
-  "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261215-4-2.pdf"
- },
- {
   "nitelik": [],
   "yasMin": 18,
   "yasMax": null,
@@ -458,49 +324,6 @@
   "basvuru": "Kariyer Kapısı",
   "basvuruNasil": "e-Devlet > Kariyer Kapısı (kariyerkapisi.gov.tr/isealim) üzerinden özgeçmiş, e-Devlet barkodlu diploma/transkript, SGK hizmet dökümü, KPSS ve dil belgesi yüklenerek başvurulur. Şahsen/posta kabul edilmez.",
   "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261215-4-11.pdf"
- },
- {
-  "nitelik": [],
-  "yasMin": null,
-  "yasMax": null,
-  "cinsiyet": null,
-  "askerlik": true,
-  "sartlar": [
-   "Tespihçi: 3 yıl, Telkari Ustası: 5 yıl SGK ile belgelenmiş mesleki tecrübe",
-   "Yükseköğretimde eğitmenlik yaptığını belgelemek",
-   "Aylık/emekli aylığı almıyor olmak"
-  ],
-  "ikamet": null,
-  "bolum": "Tespihçi: ortaöğretim + Tespihçilik Ustalık Yeterlilik Belgesi; Telkari Ustası: altın-gümüş işlemeciliği",
-  "sinav": "Tespihçi: sınavsız KPSS sıralaması; Telkari Ustası: mesleki uygulama sınavı",
-  "notlar": "Resmî Gazete 15.12.2026. Unvan başına adet ilan metninde yazmıyor; toplam 2 unvan (memurlar.net: 2 sözleşmeli personel). KPSS yılı ilanda belirtilmemiş.",
-  "id": "artuklu-2026-2",
-  "kurum": "Mardin Artuklu Üniversitesi",
-  "kadro": "Destek Personeli (Tespihçi), Telkari Ustası",
-  "adet": 2,
-  "il": "Mardin",
-  "istihdam": "4/B Sözleşmeli",
-  "ogrenim": [
-   "lise"
-  ],
-  "puan": {
-   "lise": {
-    "tur": "P94",
-    "min": null
-   }
-  },
-  "puanNot": "Tespihçi KPSS P94 sıralamasıyla (asgari puan ilanda belirtilmemiş); Telkari Ustası yalnızca mesleki uygulama sınavıyla alınır",
-  "kpssYillari": [
-   2025,
-   2026
-  ],
-  "baslangic": "2026-12-15",
-  "basSaat": "09:00",
-  "sonBasvuru": "2026-12-29",
-  "sonSaat": "13:00",
-  "basvuru": "Kariyer Kapısı",
-  "basvuruNasil": "e-Devlet > \"Mardin Artuklu Üniversitesi - Kariyer Kapısı Kamu İşe Alım\" ya da kariyerkapisi.gov.tr/isealim üzerinden tek unvana başvurulur; ayrıca \"Aday Başvuru Bilgileri\" çıktısı en geç 05.01.2027 17:00'a kadar Rektörlük Genel Evrak Birimine elden teslim edilir (posta kabul edilmez).",
-  "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261215-4-14.pdf"
  },
  {
   "nitelik": [],
@@ -1808,5 +1631,197 @@
   "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261225-4-8.pdf",
   "sinav": "Giriş (sözlü) sınavı 5 Mayıs 2027, Ankara",
   "notlar": "Resmî Gazete 25.12.2026 (ilan 13275/1-1). İkincil kaynak: sabah.com.tr, isinolsa.com. Başvuru henüz başlamadı (yakında açılacak). Doğum şartı: 01.01.1992 ve sonrası."
+ },
+ {
+  "id": "tekirdagbb-2027-12",
+  "kurum": "Tekirdağ Büyükşehir Belediyesi",
+  "kadro": "Mühendis (elektrik 4, makine 4, inşaat 4)",
+  "adet": 12,
+  "il": "Tekirdağ",
+  "istihdam": "Kadrolu",
+  "ogrenim": [
+   "lisans"
+  ],
+  "nitelik": [],
+  "bolum": "Elektrik, makine veya inşaat mühendisliği lisans programı",
+  "puan": {
+   "lisans": {
+    "tur": "P3",
+    "min": 70
+   }
+  },
+  "puanNot": null,
+  "kpssYillari": [
+   2026
+  ],
+  "yasMin": null,
+  "yasMax": null,
+  "cinsiyet": null,
+  "askerlik": true,
+  "sartlar": [
+   "EH:B"
+  ],
+  "ikamet": null,
+  "baslangic": "2027-02-01",
+  "basSaat": null,
+  "sonBasvuru": "2027-02-05",
+  "sonSaat": "23:59",
+  "basvuru": "Kariyer Kapısı",
+  "basvuruNasil": "01–05 Şubat 2027 arasında e-Devlet > Tekirdağ Büyükşehir Belediyesi – Kariyer Kapısı Kamu İşe Alım hizmeti ya da kariyerkapisi.gov.tr üzerinden elektronik ortamda başvurun; şahsen, kargo ve posta kabul edilmez. Her aday yalnızca bir kadroya başvurabilir.",
+  "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261226-4-13.pdf",
+  "sinav": "Sözlü sınav 01–03 Mart 2027 saat 09.00'da başlar; kadro sayısının 5 katı aday çağrılır",
+  "notlar": "Resmî Gazete 26.12.2026 ilanı. Kadınlar ve erkekler başvurabilir; yaş sınırı yok. Başvuru saati ilanda belirtilmemiş (23:59 varsayıldı). Başvuru henüz başlamadı (yakında açılacak). İkincil kaynaklar: isinolsa.com, kpss.digital."
+ },
+ {
+  "id": "tpmk-2027-18",
+  "kurum": "Türk Patent ve Marka Kurumu",
+  "kadro": "Sınai Mülkiyet Uzman Yardımcısı (bilgisayar/yazılım grubu 11, elektrik-elektronik grubu 3, makine/mekatronik/endüstriyel tasarım grubu 1, işletme 3)",
+  "adet": 18,
+  "il": "Ankara",
+  "istihdam": "Kadrolu",
+  "ogrenim": [
+   "lisans"
+  ],
+  "nitelik": [],
+  "bolum": "Bilgisayar/yazılım/yapay zekâ mühendisliği grubu (11); elektronik-haberleşme, elektrik-elektronik, elektrik mühendisliği (3); endüstriyel tasarım, makine, mekatronik mühendisliği (1); işletme (3)",
+  "puan": null,
+  "puanNot": "Mühendislik grupları KPSS P1, işletme grubu KPSS P24 puan türünden en az 70; YDS İngilizce en az C düzeyi (70 puan)",
+  "kpssYillari": [
+   2025,
+   2026
+  ],
+  "yasMin": null,
+  "yasMax": 35,
+  "cinsiyet": null,
+  "askerlik": true,
+  "sartlar": [
+   "YDS:C"
+  ],
+  "ikamet": null,
+  "baslangic": "2026-12-31",
+  "basSaat": null,
+  "sonBasvuru": "2027-01-30",
+  "sonSaat": "23:59",
+  "basvuru": "Kariyer Kapısı",
+  "basvuruNasil": "31 Aralık 2026 – 30 Ocak 2027 arasında e-Devlet > Türk Patent ve Marka Kurumu / Kariyer Kapısı-Kamu İşe Alım veya kariyerkapisi.gov.tr/isealim üzerinden başvurun; şahsen ve posta kabul edilmez. \"Başvuru Alındı\" ibaresini kontrol edin.",
+  "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261230-4-4.pdf",
+  "sinav": "Sözlü giriş sınavı; atanacak kadro sayısının en fazla 4 katı aday çağrılır",
+  "notlar": "Resmî Gazete 30.12.2026. 01.01.1992 ve sonrası doğumlu olmak gerekir. Başvuru saati ilanda belirtilmemiş (23:59 varsayıldı). Başvuru henüz başlamadı (yakında açılacak). İkincil kaynak: isinolsa.com güncel kamu ilanları."
+ },
+ {
+  "id": "msb-uzman-yrd-2027-68",
+  "kurum": "Milli Savunma Bakanlığı (MSB, Genelkurmay Başkanlığı ve kuvvet komutanlıkları)",
+  "kadro": "Milli Savunma Uzman Yardımcısı / Silahlı Kuvvetler Uzman Yardımcısı",
+  "adet": 68,
+  "il": "Ankara",
+  "istihdam": "Kadrolu",
+  "ogrenim": [
+   "lisans"
+  ],
+  "nitelik": [],
+  "bolum": "Kadroya göre: uluslararası ilişkiler, siyaset bilimi, kamu yönetimi, işletme, iktisat, maliye, çalışma ekonomisi, ekonometri; hukuk; makine, elektrik-elektronik, endüstri, bilgisayar/yazılım mühendislikleri (kadro tablosuna bakın)",
+  "puan": null,
+  "puanNot": "Kadroya göre P12, P13, P18, P23, P28, P29, P31, P34, P36, P43, P48 (sosyal bilimler), P4 (hukuk) veya P1 (mühendislik) puan türünden en az 70",
+  "kpssYillari": [
+   2025,
+   2026
+  ],
+  "yasMin": null,
+  "yasMax": 35,
+  "cinsiyet": null,
+  "askerlik": true,
+  "sartlar": [
+   "YDS/e-YDS (2022 ve sonrası) en az 60 puan veya eşdeğeri"
+  ],
+  "ikamet": null,
+  "baslangic": "2026-12-30",
+  "basSaat": null,
+  "sonBasvuru": "2027-02-01",
+  "sonSaat": "23:59",
+  "basvuru": "e-Devlet",
+  "basvuruNasil": "30 Aralık 2026 – 1 Şubat 2027 arasında personeltemin.msb.gov.tr adresine e-Devlet şifresiyle girip \"Tercih Yap\" ekranından tek kadro tercihi yapın; belgeleri sisteme yükleyin. Elden ve posta başvurusu kabul edilmez.",
+  "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261230-4-1.pdf",
+  "sinav": "KPSS sırasına göre kadro sayısının 4 katı aday sınav ücretini (600 TL) yatırır, sözlü sınava çağrılır; sonuçlar personeltemin.msb.gov.tr'de duyurulur",
+  "notlar": "Resmî Gazete 30.12.2026. 01.01.1992 ve sonrası doğumlu olmak gerekir. Toplam 68 kadro (adet ikincil kaynak isinolsa.com; resmî tabloda ilk sayfada MSB için 18+5+2+2+2+5 ve Genelkurmay için 2 kadro görüldü). Son başvuru saati ilanda belirtilmemiş (23:59 varsayıldı)."
+ },
+ {
+  "id": "ticaret-2027-245",
+  "kurum": "Ticaret Bakanlığı",
+  "kadro": "Sözleşmeli gümrük muhafaza memuru (erkek 135, kadın 15), sözleşmeli muayene memuru (erkek 24, kadın 6), sözleşmeli destek personeli (temizlik/şoför), kadrolu memur 10, kadrolu makinist ve diğer",
+  "adet": 245,
+  "il": "Ankara ve çeşitli iller",
+  "istihdam": "Sözleşmeli (225) ve kadrolu (20)",
+  "ogrenim": [
+   "lise",
+   "onlisans",
+   "lisans"
+  ],
+  "nitelik": [],
+  "bolum": "Lisans (muayene/gümrük muhafaza/memur): çalışma ekonomisi, ekonometri, iktisat, işletme, maliye, kamu yönetimi, uluslararası ilişkiler vb.; makinist için gemi makineleri/deniz ulaştırma önlisans; destek personeli için lise",
+  "puan": null,
+  "puanNot": "Lisans kadroları KPSS P3, ortaöğretim destek personeli ve şoför P94, makinist (önlisans) P93 puan türünden en az 70",
+  "kpssYillari": [
+   2026
+  ],
+  "yasMin": null,
+  "yasMax": null,
+  "cinsiyet": null,
+  "askerlik": true,
+  "sartlar": [
+   "Kadroya göre yaş sınırı: gümrük muhafaza 11.01.1998 ve sonrası doğumlu, muayene memuru ve destek personeli 1992 sonrası doğumlu (kadro tablosuna bakın)",
+   "Gümrük muhafaza memuru: erkek en az 172 cm, kadın en az 165 cm boy",
+   "Şoför: en az D veya DE sınıfı sürücü belgesi"
+  ],
+  "ikamet": null,
+  "baslangic": "2027-01-11",
+  "basSaat": "10:00",
+  "sonBasvuru": "2027-01-22",
+  "sonSaat": "17:00",
+  "basvuru": "Kariyer Kapısı",
+  "basvuruNasil": "11 Ocak 2027 saat 10.00 – 22 Ocak 2027 saat 17.00 arasında e-Devlet (Ticaret Bakanlığı/Kariyer Kapısı) veya kariyerkapisi.gov.tr üzerinden tek bir pozisyon/kadro için başvurun; posta kabul edilmez.",
+  "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261230-4-3.pdf",
+  "sinav": "Gümrük muhafaza ve muayene memurları için KPSS sırasıyla pozisyon sayısının 3 katı aday sözlü sınava çağrılır; diğerlerinde KPSS puan üstünlüğü ve tercih sırası esas alınır",
+  "notlar": "Resmî Gazete 30.12.2026: 225 sözleşmeli ve 20 kadrolu personel. Başvuru henüz başlamadı (yakında açılacak). İkincil kaynak: isinolsa.com. Tüm pozisyonlar tabloda ayrıntılı; başvurmadan önce ilan tablosunu okuyun."
+ },
+ {
+  "id": "malatya-toeu-2026-3",
+  "kurum": "Malatya Turgut Özal Üniversitesi",
+  "kadro": "4/B Sözleşmeli Koruma ve Güvenlik Görevlisi (erkek)",
+  "adet": 3,
+  "il": "Malatya",
+  "istihdam": "4/B Sözleşmeli",
+  "ogrenim": [
+   "onlisans"
+  ],
+  "nitelik": [],
+  "bolum": "Herhangi bir önlisans programı",
+  "puan": {
+   "onlisans": {
+    "tur": "P93",
+    "min": null
+   }
+  },
+  "puanNot": "Taban puan ilanda belirtilmemiş; KPSS P93 puan üstünlüğüne göre sıralanır",
+  "kpssYillari": [
+   2026
+  ],
+  "yasMin": null,
+  "yasMax": null,
+  "cinsiyet": "erkek",
+  "askerlik": true,
+  "sartlar": [
+   "Özel güvenlik görevlisi kimlik kartı (silahlı/silahsız)",
+   "Boy en az 170 cm; boy-kilo oranı şartı"
+  ],
+  "ikamet": null,
+  "baslangic": "2026-12-30",
+  "basSaat": null,
+  "sonBasvuru": "2027-01-13",
+  "sonSaat": "17:00",
+  "basvuru": "Kariyer Kapısı",
+  "basvuruNasil": "30.12.2026 – 13.01.2027 saat 17.00'ye kadar e-Devlet > Malatya Turgut Özal Üniversitesi-Kariyer Kapısı Kamu İşe Alım veya kariyerkapisi.gov.tr/isealim üzerinden başvurun; şahsen ve posta kabul edilmez.",
+  "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261230-4-41.pdf",
+  "sinav": "Ön değerlendirme sonuçları 25.01.2027, nihai sonuçlar 01.02.2027 (personel.ozal.edu.tr)",
+  "notlar": "Resmî Gazete 30.12.2026. İkincil kaynak: isinolsa.com güncel kamu ilanları (3 güvenlik görevlisi, 30 Ara–13 Oca). Taban puan ilanda yazmıyor."
  }
 ]
