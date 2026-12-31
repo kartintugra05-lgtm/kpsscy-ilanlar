@@ -1,34 +1,5 @@
 [
  {
-  "id": "ktb-2026-6",
-  "kurum": "Kültür ve Turizm Bakanlığı",
-  "kadro": "Restoratör",
-  "adet": 6,
-  "il": "Muğla ve Ankara",
-  "istihdam": "Sözleşmeli",
-  "ogrenim": [
-   "onlisans",
-   "lisans"
-  ],
-  "nitelik": [],
-  "puan": null,
-  "kpssYillari": null,
-  "yasMin": null,
-  "yasMax": null,
-  "cinsiyet": null,
-  "askerlik": true,
-  "sartlar": [],
-  "ikamet": null,
-  "bolum": "Restoratör-1 (Muğla, 3): ilgili lisans + en az 1 yıl restoratörlük veya 2 kazı sezonu deneyimi · Restoratör-2 (Ankara, 3): ön lisans / lisans + kâğıt koruma-onarım alanında belgeli deneyim",
-  "baslangic": "2026-12-16",
-  "sonBasvuru": "2026-12-30",
-  "basvuru": "Kariyer Kapısı",
-  "basvuruNasil": "e-Devlet şifresiyle Kariyer Kapısı > Kamu İşe Alım ekranından yapılır. Yalnızca bir il ve bir pozisyon seçilebilir.",
-  "link": "https://kariyerkapisi.gov.tr/isealim",
-  "sinav": "Mesleki uygulamalı sınav",
-  "notlar": ""
- },
- {
   "id": "tob-2026-24",
   "kurum": "Tarım ve Orman Bakanlığı",
   "kadro": "Uzman Yardımcısı",
@@ -282,48 +253,6 @@
   "link": "https://www.zeytinburnu.istanbul",
   "sinav": "Sözlü ve uygulamalı sınav (1 Şubat 2027)",
   "notlar": "27 erkek, 3 kadın kadrosu. Boy: erkek en az 1,67 m, kadın en az 1,60 m. Erkek adaylarda en az B sınıfı sürücü belgesi."
- },
- {
-  "nitelik": [],
-  "yasMin": 18,
-  "yasMax": null,
-  "cinsiyet": null,
-  "askerlik": true,
-  "sartlar": [
-   "3-5 yıl bilişim mesleki tecrübesi (pozisyona göre)",
-   "Pozisyona özel teknik şartlar (Java/Spring, Angular/React/Vue, Windows Server vb.)"
-  ],
-  "ikamet": null,
-  "bolum": "Bilgisayar, yazılım, elektrik, elektronik, elektrik-elektronik, endüstri mühendisliği (bazı pozisyonlarda diğer mühendislik, matematik, istatistik, fizik); 3-5 yıl bilişim tecrübesi",
-  "sinav": "Yazılı sınav 14.01.2027, sözlü sınav 29.01.2027 (Beytepe, Ankara); yazılı davet listesi 06.01.2027; geçme notu 70",
-  "notlar": "Resmî Gazete 15.12.2026. memurlar.net başlığında son tarih 29 Aralık yazıyor; ilan metni 30 Aralık. Başvuru saatleri belirtilmemiş.",
-  "id": "hacettepe-2026-3",
-  "kurum": "Hacettepe Üniversitesi (Bilgi İşlem Daire Başkanlığı)",
-  "kadro": "Sözleşmeli Bilişim Personeli: Kıdemli Yazılım Geliştirme Uzmanı (Java) 1, Frontend Yazılım Geliştirme Uzmanı 1, Sistem Uzmanı 1",
-  "adet": 3,
-  "il": "Ankara",
-  "istihdam": "4/B Sözleşmeli (bilişim)",
-  "ogrenim": [
-   "lisans"
-  ],
-  "puan": {
-   "lisans": {
-    "tur": "P3",
-    "min": null
-   }
-  },
-  "puanNot": "Sıralama: KPSS P3'ün %70'i + yabancı dil (YDS) puanının %30'u; KPSS belgesi yoksa 70 sayılır; asgari puan yok",
-  "kpssYillari": [
-   2025,
-   2026
-  ],
-  "baslangic": "2026-12-15",
-  "basSaat": "00:00",
-  "sonBasvuru": "2026-12-30",
-  "sonSaat": "23:59",
-  "basvuru": "Kariyer Kapısı",
-  "basvuruNasil": "e-Devlet > Kariyer Kapısı (kariyerkapisi.gov.tr/isealim) üzerinden özgeçmiş, e-Devlet barkodlu diploma/transkript, SGK hizmet dökümü, KPSS ve dil belgesi yüklenerek başvurulur. Şahsen/posta kabul edilmez.",
-  "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261215-4-11.pdf"
  },
  {
   "nitelik": [],
@@ -1823,5 +1752,322 @@
   "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261230-4-41.pdf",
   "sinav": "Ön değerlendirme sonuçları 25.01.2027, nihai sonuçlar 01.02.2027 (personel.ozal.edu.tr)",
   "notlar": "Resmî Gazete 30.12.2026. İkincil kaynak: isinolsa.com güncel kamu ilanları (3 güvenlik görevlisi, 30 Ara–13 Oca). Taban puan ilanda yazmıyor."
+ },
+ {
+  "nitelik": [],
+  "yasMin": null,
+  "yasMax": 35,
+  "cinsiyet": null,
+  "askerlik": true,
+  "ikamet": null,
+  "sartlar": [
+   "Daha önce Başkanlığın sözlü/mülakat sınavlarında başarısız olmamak",
+   "Denklik gereken bölümler için YÖK denklik belgesi yüklenir"
+  ],
+  "puanNot": "2025 veya 2026 KPSS'den en az 70: İdari ve Mali İşler için P32; Müzecilik ve Restorasyon için P3",
+  "id": "milli-saraylar-2027-10",
+  "kurum": "Cumhurbaşkanlığı Milli Saraylar İdaresi Başkanlığı",
+  "kadro": "Milli Saraylar Uzman Yardımcısı (İdari ve Mali İşler 4, Müzecilik 4, Restorasyon 2)",
+  "adet": 10,
+  "il": "İstanbul",
+  "istihdam": "Kadrolu",
+  "ogrenim": [
+   "lisans"
+  ],
+  "bolum": "İdari ve Mali İşler: ekonomi, iktisat, maliye, işletme, kamu yönetimi, uluslararası ilişkiler, hukuk vb. · Müzecilik: müzecilik, sanat tarihi, tarih, arkeoloji · Restorasyon: inşaat müh., mimarlık, iç mimarlık, restorasyon-konservasyon",
+  "puan": null,
+  "kpssYillari": [
+   2025,
+   2026
+  ],
+  "baslangic": "2026-12-31",
+  "basSaat": "10:00",
+  "sonBasvuru": "2027-01-31",
+  "sonSaat": "23:59",
+  "basvuru": "Kariyer Kapısı",
+  "basvuruNasil": "31.12.2026 10:00 – 31.01.2027 23:59 arasında e-Devlet ile kariyerkapisi.gov.tr/isealim (Milli Saraylar İdaresi Başkanlığı ilanı) üzerinden başvurulur; \"İşleminiz başarıyla gerçekleştirilmiştir\" ibaresi görülmelidir. Şahsen, kargo ve posta kabul edilmez.",
+  "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261229-4-1.pdf",
+  "sinav": "Yalnızca sözlü sınav; her grupta kadronun 4 katı aday KPSS sırasıyla çağrılır; başarı için en az 70",
+  "notlar": "Resmî kaynak: Resmî Gazete 29.12.2026 ilanı. İkincil kaynaklar: isinolsa.com, memurlar.net (ilan 87399). 1 Ocak 1992 ve sonrası doğumlu olmak gerekir."
+ },
+ {
+  "nitelik": [],
+  "yasMin": null,
+  "yasMax": 35,
+  "cinsiyet": null,
+  "askerlik": true,
+  "ikamet": null,
+  "sartlar": [
+   "YDS:C",
+   "Son 5 yıl içinde YDS/e-YDS İngilizce en az 70 puan (YÖKDİL kabul edilmez)",
+   "Uzman Yardımcılığı Giriş Sınavına daha önce ikiden fazla katılmamış olmak",
+   "Yalnızca bir alana başvurulabilir"
+  ],
+  "puanNot": "2025 veya 2026 KPSS'den en az 75: Genel için P17, P18, P22, P23, P27, P28, P32, P33, P47 veya P48; Hukuk P4; İktisat P14; Endüstri müh./İstatistik P1 veya P2 (alan başına tek puan türü kullanılır)",
+  "id": "hmb-uzman-yrd-2027-74",
+  "kurum": "Hazine ve Maliye Bakanlığı",
+  "kadro": "Hazine ve Maliye Uzman Yardımcısı (Genel 36, Hukuk 16, İktisat 9, Endüstri Müh./İstatistik 13)",
+  "adet": 74,
+  "il": "Ankara",
+  "istihdam": "Kadrolu",
+  "ogrenim": [
+   "lisans"
+  ],
+  "bolum": "Genel: siyasal bilgiler, iktisat, işletme, iktisadi ve idari bilimler fakülteleri · Hukuk · İktisat · Endüstri mühendisliği veya istatistik",
+  "puan": null,
+  "kpssYillari": [
+   2025,
+   2026
+  ],
+  "baslangic": "2027-01-11",
+  "basSaat": null,
+  "sonBasvuru": "2027-01-22",
+  "sonSaat": "23:59",
+  "basvuru": "Kariyer Kapısı",
+  "basvuruNasil": "11–22 Ocak 2027 arasında e-Devlet ile Hazine ve Maliye Bakanlığı Kariyer Kapısı (kariyerkapisi.gov.tr) üzerinden başvurulur; \"Adaya Ait Diğer Bilgiler Formu\" doldurulup yüklenir. Şahsen, kargo ve posta kabul edilmez.",
+  "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261229-4-3.pdf",
+  "sinav": "Yazılı sınav (klasik) 20 Mart 2027 Ankara ve sözlü sınav",
+  "notlar": "Resmî kaynak: Resmî Gazete 29.12.2026 ilanı (görsel okundu). İkincil kaynaklar: memurlar.net (ilan 87400), isinolsa.com, yenisafak.com. Başvuru henüz başlamadı (yakında açılacak). 1 Ocak 1992 ve sonrası doğumlu. Son başvuru saati ilanda belirtilmemiştir (23:59 varsayıldı)."
+ },
+ {
+  "nitelik": [],
+  "yasMin": null,
+  "yasMax": null,
+  "cinsiyet": null,
+  "askerlik": true,
+  "ikamet": null,
+  "sartlar": [
+   "EH:B"
+  ],
+  "puanNot": null,
+  "id": "candir-bel-2027-1",
+  "kurum": "Çandır Belediyesi",
+  "kadro": "Sözleşmeli Mühendis (harita/jeodezi/geomatik veya inşaat)",
+  "adet": 1,
+  "il": "Yozgat",
+  "istihdam": "Sözleşmeli",
+  "ogrenim": [
+   "lisans"
+  ],
+  "bolum": "Harita mühendisliği, jeodezi ve fotogrametri mühendisliği, jeodezi ve haritacılık, geomatik mühendisliği veya inşaat mühendisliği",
+  "puan": {
+   "lisans": {
+    "tur": "P3",
+    "min": 65
+   }
+  },
+  "kpssYillari": [
+   2026
+  ],
+  "baslangic": "2027-02-01",
+  "basSaat": "08:30",
+  "sonBasvuru": "2027-02-04",
+  "sonSaat": "17:30",
+  "basvuru": "Şahsen / E-posta",
+  "basvuruNasil": "1–4 Şubat 2027 arasında candir.bel.tr adresinden alınan başvuru formu ve belgelerle bilgi@candir.bel.tr adresine e-posta ile ya da mesai saatlerinde (08:30–17:30) Çandır Belediyesi Yazı İşleri Müdürlüğüne şahsen/iadeli taahhütlü posta ile başvurulur.",
+  "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261229-4-14.pdf",
+  "sinav": "Sözlü sınav 25 Şubat 2027 saat 14:30 (Çandır Belediyesi toplantı salonu); sınava çağrılanlar 15 Şubat 2027'de ilan edilir",
+  "notlar": "Resmî kaynak: Resmî Gazete 29.12.2026 ilanı (13461/1-1), pozisyon derecesi 8 (TH). İkincil kaynaklar: isinolsa.com, kpss.digital. Başvuru henüz başlamadı (yakında açılacak)."
+ },
+ {
+  "nitelik": [],
+  "yasMin": null,
+  "yasMax": null,
+  "cinsiyet": null,
+  "askerlik": true,
+  "ikamet": null,
+  "sartlar": [
+   "En fazla 30 pozisyon tercih edilebilir",
+   "Nitelik kodlarındaki ve gerekli sertifika/belge şartlarını karşılamak",
+   "Tercih ücreti 170 TL (son ödeme 08.01.2027)"
+  ],
+  "puanNot": "2026 KPSS (B grubu); taban puan yok, yerleştirme puan sırasına göre yapılır. Bazı pozisyonlarda puan türü kılavuza göre farklı olabilir.",
+  "id": "saglik-sozlesmeli-2027-29061",
+  "kurum": "Sağlık Bakanlığı",
+  "kadro": "4/B Sözleşmeli Personel (KPSS-2026/3 merkezî yerleştirme: hemşire, ebe, sağlık teknikeri/teknisyeni, sağlık lisansiyeri vb.)",
+  "adet": 29061,
+  "il": "Türkiye geneli (merkez ve taşra teşkilatı)",
+  "istihdam": "Sözleşmeli (4/B)",
+  "ogrenim": [
+   "lise",
+   "onlisans",
+   "lisans"
+  ],
+  "bolum": "Pozisyona göre; ortaöğretim, ön lisans ve lisans düzeyinde unvan/branş dağılımı ÖSYM KPSS-2026/3 Tercih Kılavuzu'nda",
+  "puan": {
+   "lise": {
+    "tur": "P94",
+    "min": null
+   },
+   "onlisans": {
+    "tur": "P93",
+    "min": null
+   },
+   "lisans": {
+    "tur": "P3",
+    "min": null
+   }
+  },
+  "kpssYillari": [
+   2026
+  ],
+  "baslangic": "2026-12-30",
+  "basSaat": null,
+  "sonBasvuru": "2027-01-07",
+  "sonSaat": "23:59",
+  "basvuru": "ÖSYM (ais.osym.gov.tr)",
+  "basvuruNasil": "30 Aralık 2026 – 7 Ocak 2027 (son gün 23:59) arasında ÖSYM AİS (ais.osym.gov.tr) üzerinden T.C. kimlik numarası ve şifre ile KPSS-2026/3 Tercih Kılavuzu'na göre tercih yapılır; posta/elden tercih listesi geçersizdir.",
+  "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261230-4-2.pdf",
+  "sinav": "Sınav/mülakat yok; ÖSYM merkezî yerleştirme",
+  "notlar": "Resmî kaynak: Resmî Gazete 30.12.2026 Sağlık Bakanlığı ilanı (görsel okundu). İkincil kaynaklar: isinolsa.com, memurlar.net (ilan 87424). Kadro dağılımı için ÖSYM KPSS-2026/3 Tercih Kılavuzu Tablo-1/2/3 incelenmeli."
+ },
+ {
+  "nitelik": [],
+  "yasMin": null,
+  "yasMax": 35,
+  "cinsiyet": null,
+  "askerlik": true,
+  "ikamet": null,
+  "sartlar": [
+   "YDS:D",
+   "Ulusal Elektronik Tebligat Sistemine (UETS) kayıtlı olmak"
+  ],
+  "puanNot": "2025 veya 2026 KPSS'den en az 70: Hukuk P4; siyasal bilgiler/İİBF/işletme/iktisat grubu P14, P19, P24, P29, P34 veya P39; Orman mühendisliği P3",
+  "id": "dkmp-uzman-yrd-2027-9",
+  "kurum": "Tarım ve Orman Bakanlığı (Doğa Koruma ve Milli Parklar Genel Müdürlüğü)",
+  "kadro": "Doğa Koruma ve Milli Parklar Uzman Yardımcısı (Hukuk 2, İİBF grubu 6, Orman Mühendisliği 1)",
+  "adet": 9,
+  "il": "Ankara",
+  "istihdam": "Kadrolu",
+  "ogrenim": [
+   "lisans"
+  ],
+  "bolum": "Hukuk fakültesi · siyasal bilgiler, iktisadi ve idari bilimler, işletme ve iktisat fakülteleri · orman mühendisliği",
+  "puan": null,
+  "kpssYillari": [
+   2025,
+   2026
+  ],
+  "baslangic": "2026-12-31",
+  "basSaat": "10:00",
+  "sonBasvuru": "2027-01-13",
+  "sonSaat": "23:59",
+  "basvuru": "Kariyer Kapısı",
+  "basvuruNasil": "31.12.2026 10:00 – 13.01.2027 23:59 arasında e-Devlet ile Doğa Koruma ve Milli Parklar GM Kariyer Kapısı (kariyerkapisi.gov.tr) üzerinden başvurulur; yalnızca bir bölümle başvurulabilir. Posta vb. kabul edilmez.",
+  "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-5.pdf",
+  "sinav": "Yazılı (test) ve sözlü sınav, Ankara; yazılı sınava çağrılanlar en geç 10.02.2027'de ilan edilir",
+  "notlar": "Resmî kaynak: Resmî Gazete 31.12.2026 ilanı. İkincil kaynaklar: memurlar.net (ilan 87532), isinolsa.com. YDS en az D (son 5 yıl, İngilizce). 1 Ocak 1992 ve sonrası doğumlu."
+ },
+ {
+  "nitelik": [],
+  "yasMin": null,
+  "yasMax": 35,
+  "cinsiyet": null,
+  "askerlik": true,
+  "ikamet": null,
+  "sartlar": [
+   "Kariyer Kapısı başvurusundan sonra \"Aday Başvuru Bilgileri\" belgesi en geç 24.02.2027 mesai sonuna kadar YÖK'e posta/şahsen ulaştırılmalı",
+   "Yalnızca bir alana başvurulabilir"
+  ],
+  "puanNot": "2025 veya 2026 KPSS A grubundan en az 80: Hukuk P4; Kamu yönetimi P29, P30, P31, P32 veya P33; Ekonomi/İktisat/Maliye P16, P17, P18, P21, P22 veya P23",
+  "id": "yok-uzman-yrd-2027-11",
+  "kurum": "Yükseköğretim Kurulu Başkanlığı",
+  "kadro": "Yükseköğretim Kurulu Uzman Yardımcısı (Hukuk 4, Kamu Yönetimi/Siyaset Bilimi 4, Ekonomi/İktisat/Maliye 3)",
+  "adet": 11,
+  "il": "Ankara",
+  "istihdam": "Kadrolu",
+  "ogrenim": [
+   "lisans"
+  ],
+  "bolum": "Hukuk · kamu yönetimi veya siyaset bilimi ve kamu yönetimi · ekonomi, iktisat veya maliye (4 yıllık lisans)",
+  "puan": null,
+  "kpssYillari": [
+   2025,
+   2026
+  ],
+  "baslangic": "2027-02-01",
+  "basSaat": null,
+  "sonBasvuru": "2027-02-16",
+  "sonSaat": "23:59",
+  "basvuru": "Kariyer Kapısı",
+  "basvuruNasil": "1–16 Şubat 2027 arasında e-Devlet ile YÖK Kariyer Kapısı (kariyerkapisi.gov.tr/isealim) üzerinden başvurulur; KPSS belgesi, diploma ve özgeçmiş yüklenir; ardından \"Aday Başvuru Bilgileri\" belgesi 24.02.2027'ye kadar YÖK'e iletilir.",
+  "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-2.pdf",
+  "sinav": "Yalnızca sözlü sınav (kadronun 4 katı aday); başarı için en az 70",
+  "notlar": "Resmî kaynak: Resmî Gazete 31.12.2026 ilanı. İkincil kaynaklar: memurlar.net (ilan 87471), isinolsa.com. Başvuru henüz başlamadı (yakında açılacak). Son başvuru saati ilanda belirtilmemiştir (23:59 varsayıldı). 1 Ocak 1992 ve sonrası doğumlu."
+ },
+ {
+  "nitelik": [],
+  "yasMin": null,
+  "yasMax": 35,
+  "cinsiyet": null,
+  "askerlik": true,
+  "ikamet": null,
+  "sartlar": [
+   "İngilizce, Fransızca, Arapça, İspanyolca veya Rusça YDS/e-YDS en az (B) düzeyi (YDS 5 yıl geçerli)",
+   "Başvurulan grupta mezuniyet; denk bölümler için denklik belgesi"
+  ],
+  "puanNot": "2025 veya 2026 KPSS'den en az 75: 1. grup için P12–P37 ve P39–P42 puan türlerinden biri; 2. ve 3. grup için P3",
+  "id": "tika-uzman-yrd-2027-5",
+  "kurum": "Türk İşbirliği ve Koordinasyon Ajansı Başkanlığı (TİKA)",
+  "kadro": "TİKA Uzman Yardımcısı (siyasal bilgiler/iktisat/işletme/İİBF 3, elektrik-elektronik müh. 1, makine müh. 1)",
+  "adet": 5,
+  "il": "Ankara",
+  "istihdam": "Kadrolu",
+  "ogrenim": [
+   "lisans"
+  ],
+  "bolum": "1. grup: siyasal bilgiler, iktisat, işletme, iktisadi ve idari bilimler fakülteleri · 2. grup: elektrik-elektronik/elektrik/elektronik mühendisliği · 3. grup: makine mühendisliği",
+  "puan": null,
+  "kpssYillari": [
+   2025,
+   2026
+  ],
+  "baslangic": "2027-01-04",
+  "basSaat": null,
+  "sonBasvuru": "2027-02-19",
+  "sonSaat": "23:59",
+  "basvuru": "Kariyer Kapısı",
+  "basvuruNasil": "4 Ocak – 19 Şubat 2027 (23:59) arasında e-Devlet ile TİKA Kariyer Kapısı (kariyerkapisi.gov.tr/isealim) üzerinden başvurulur; YDS belgesi, özgeçmiş, sağlık raporu ve hizmet belgesi yüklenir. Şahsen, kargo ve posta kabul edilmez.",
+  "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-3.pdf",
+  "sinav": "Sözlü giriş sınavı 18–19 Mart 2027, TİKA Başkanlığı (Çankaya/Ankara); kadronun 4 katı aday çağrılır",
+  "notlar": "Resmî kaynak: Resmî Gazete 31.12.2026 ilanı (görsel okundu). İkincil kaynaklar: memurlar.net (ilan 87470), isinolsa.com. Başvuru henüz başlamadı (yakında açılacak). 1 Ocak 1992 ve sonrası doğumlu."
+ },
+ {
+  "nitelik": [],
+  "yasMin": null,
+  "yasMax": null,
+  "cinsiyet": null,
+  "askerlik": true,
+  "ikamet": null,
+  "sartlar": [
+   "YDS:C",
+   "Son 5 yılda YDS/e-YDS İngilizce en az C (ÜDS/YÖKDİL kabul edilmez)",
+   "KPSS'siz başvuruda: ilanda sayılan alanlarda en az 5 yıl fiilen çalışmış ve 50 yaşını doldurmamış olmak"
+  ],
+  "puanNot": "KPSS ile başvuranlar 2025 veya 2026 KPSS'den pozisyona göre Tablo 2'deki puan türlerinden (P1, P2, P3 vb.) en az 80; 2 pozisyona 5 yıl iş tecrübesiyle KPSS'siz başvurulabilir",
+  "id": "geka-2027-3",
+  "kurum": "Güney Ege Kalkınma Ajansı",
+  "kadro": "Uzman Personel (şehir ve bölge planlama 1, ekonomi/işletme/finans/kamu yönetimi grubu 1, mühendislik grubu 1)",
+  "adet": 3,
+  "il": "Denizli (Aydın, Denizli, Muğla illerinde görev)",
+  "istihdam": "Sözleşmeli (Ajans)",
+  "ogrenim": [
+   "lisans"
+  ],
+  "bolum": "Şehir ve bölge planlama; ekonomi, işletme, finans, bankacılık, kamu yönetimi vb.; endüstri, gıda, bilişim, enerji, ziraat vb. mühendislikler (Tablo 2)",
+  "puan": null,
+  "kpssYillari": [
+   2025,
+   2026
+  ],
+  "baslangic": "2027-02-01",
+  "basSaat": null,
+  "sonBasvuru": "2027-02-15",
+  "sonSaat": "23:59",
+  "basvuru": "Kariyer Kapısı",
+  "basvuruNasil": "1–15 Şubat 2027 arasında e-Devlet ile kariyerkapisi.gov.tr üzerinden başvurulur. Elden, e-posta ve posta ile başvuru geçersizdir.",
+  "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261230-4-5.pdf",
+  "sinav": "Sözlü sınav (mülakat), Pamukkale Teknokent/Denizli; sınava çağrılanlar 19.02.2027'de geka.gov.tr'de ilan edilir; başarı için en az 70",
+  "notlar": "Resmî kaynak: Resmî Gazete 30.12.2026 ilanı (görsel okundu). İkincil kaynak: isinolsa.com. Başvuru henüz başlamadı (yakında açılacak). Yaş sınırı yalnızca deneyimle başvuruda (50)."
  }
 ]
