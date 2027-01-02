@@ -2044,5 +2044,129 @@
   "link": "https://www.isinolsa.com/wp-content/uploads/2026/12/23-12-2026-PAZAR-BELED-YE-BA-KANLI-INA-LK-DEFA-ATANMAK-ZERE-ZABITA-MEMURU-ALIM-LANI-20261223101315.pdf",
   "sinav": "Sınava çağrılacaklar 04.02.2027'de pazar.bel.tr'de ilan edilir; sözlü 09.02.2027 10:00, uygulamalı 09.02.2027 13:00",
   "notlar": "Kadın 1 (9. derece), erkek 3 (8. derece). Resmî ilan metni (belediye ilanı PDF'i) okundu; ikinci kaynak: isinolsa.com haberi, kpss.digital. Yaş: sınav tarihinde 30 yaşını doldurmamış olmak."
+ },
+ {
+  "id": "antalyabb-itfaiye-2027-100",
+  "kurum": "Antalya Büyükşehir Belediyesi",
+  "kadro": "İtfaiye Eri",
+  "adet": 100,
+  "il": "Antalya",
+  "istihdam": "Kadrolu",
+  "ogrenim": [
+   "onlisans"
+  ],
+  "nitelik": [],
+  "bolum": "İtfaiyecilik ve yangın güvenliği, sivil savunma ve itfaiyecilik veya itfaiyecilik ve sivil savunma ön lisans programları",
+  "puan": {
+   "onlisans": {
+    "tur": "P93",
+    "min": 55
+   }
+  },
+  "puanNot": null,
+  "kpssYillari": [
+   2026
+  ],
+  "yasMin": null,
+  "yasMax": 30,
+  "cinsiyet": null,
+  "askerlik": true,
+  "sartlar": [
+   "EH:C",
+   "Boy: erkek en az 1,67 m, kadın en az 1,60 m; boy-kilo farkı (1 m üzeri kısım ile kilo arası) ±10 kg'ı geçmemeli",
+   "Kapalı alan, dar alan ve yükseklik fobisi olmamak",
+   "Sınav tarihinde 30 yaşını doldurmamış olmak"
+  ],
+  "ikamet": null,
+  "baslangic": "2027-02-15",
+  "basSaat": "09:00",
+  "sonBasvuru": "2027-02-24",
+  "sonSaat": "17:00",
+  "basvuru": "Şahsen (belediye)",
+  "basvuruNasil": "antalya.bel.tr'den başvuru formunu alıp doldurun; belgelerle birlikte 15–24 Şubat 2027 mesai günlerinde 09:00–17:00 arasında Antalya BB Ana Hizmet Binası -1. kat eğitim salonuna (Yüksekalan Mah. Adnan Menderes Blv. No:20 Muratpaşa) şahsen başvurun; boy-kilo ölçümü orada yapılır. Posta kabul edilmez.",
+  "link": "https://www.isinolsa.com/wp-content/uploads/2026/12/31-12-2027-ANTALYA-B-Y-K-EH-R-BELED-YE-BA-KANLI-INA-LK-DEFA-ATANMAK-ZERE-TFA-YE-ER-ALIM-LANI-20261231145512.pdf",
+  "sinav": "Sınava çağrılacaklar 05.03.2027'de antalya.bel.tr'de ilan edilir; sözlü (%40) ve uygulamalı (%60) sınav 17.03–09.04.2027 arasında Kepez İtfaiye Dairesi yerleşkesinde",
+  "notlar": "Belediyenin ilan metni (31.12.2026 tarihli) esas alındı; ikincil kaynaklar: memurlar.net (ilan 87575), isinolsa.com. Kadın ve erkek adaylar başvurabilir. Başvuru henüz başlamadı (yakında açılacak)."
+ },
+ {
+  "id": "ermenek-2027-2",
+  "kurum": "Ermenek Belediyesi (Karaman)",
+  "kadro": "Mühendis (harita/jeodezi/geomatik) 1, Mimar 1",
+  "adet": 2,
+  "il": "Karaman",
+  "istihdam": "Kadrolu",
+  "ogrenim": [
+   "lisans"
+  ],
+  "nitelik": [],
+  "bolum": "Mühendis: harita mühendisliği, jeodezi ve fotogrametri mühendisliği veya geomatik mühendisliği; Mimar: mimarlık",
+  "puan": {
+   "lisans": {
+    "tur": "P3",
+    "min": 65
+   }
+  },
+  "puanNot": null,
+  "kpssYillari": [
+   2026
+  ],
+  "yasMin": null,
+  "yasMax": null,
+  "cinsiyet": null,
+  "askerlik": true,
+  "sartlar": [
+   "Mühendis kadrosu için en az B sınıfı sürücü belgesi",
+   "Yalnızca tek bir kadroya başvurulabilir"
+  ],
+  "ikamet": null,
+  "baslangic": "2027-02-15",
+  "basSaat": null,
+  "sonBasvuru": "2027-02-19",
+  "sonSaat": "17:00",
+  "basvuru": "Kurum sitesi / e-posta / Şahsen / Posta",
+  "basvuruNasil": "ermenek.bel.tr'den başvuru formunu alıp doldurun; belgelerle birlikte 15–19 Şubat 2027 arasında ermenekbelediyesi@hotmail.com adresine e-posta ile ya da mesai günlerinde 08:00–17:00 arasında Taşbaşı Mah. Atatürk Cad. No:2 Ermenek/Karaman adresine şahsen veya iadeli taahhütlü posta ile başvurun. Belge asılları sınav tarihine kadar gösterilir.",
+  "link": "https://www.isinolsa.com/wp-content/uploads/2026/12/31-12-2026-ERMENEK-BELED-YE-BA-KANLI-INA-LK-DEFA-ATANMAK-ZERE-MEMUR-ALIM-LANI-20261231131805.pdf",
+  "sinav": "Sınava çağrılanlar 05.03.2027'de ermenek.bel.tr'de ilan edilir; sözlü sınav 24.03.2027 09:30, Belediye Meclis Salonu",
+  "notlar": "Belediyenin ilan metni (31.12.2026) esas alındı; ikincil kaynaklar: memurlar.net (ilan 87577), isinolsa.com. Yaş sınırı belirtilmemiş. Başvuru henüz başlamadı (yakında açılacak)."
+ },
+ {
+  "id": "egm-kadrolu-2027-38",
+  "kurum": "İçişleri Bakanlığı (Emniyet Genel Müdürlüğü)",
+  "kadro": "Avukat 5, Elektrik Teknisyeni 20, Elektronik Haberleşme Teknisyeni 2, Elektronik Haberleşme Teknikeri 1, Mütercim 5 (İngilizce 3, Fransızca 2), Psikolog 5 (emniyet hizmetleri sınıfı dışı kadrolu memur)",
+  "adet": 38,
+  "il": "Ankara ve çeşitli iller",
+  "istihdam": "Kadrolu (657 sayılı DMK)",
+  "ogrenim": [
+   "lise",
+   "onlisans",
+   "lisans"
+  ],
+  "nitelik": [],
+  "bolum": "Avukat: hukuk fakültesi; Psikolog: psikoloji; Mütercim: İngilizce/Fransızca Mütercim-Tercümanlık veya Çeviribilim; Elektrik Teknisyeni: meslek lisesi elektrik-elektronik teknolojisi (elektrik tesisatları ve pano montörlüğü); Elektronik Haberleşme Teknisyeni (lise, elektrik-elektronik alanı); Elektronik Haberleşme Teknikeri (ön lisans elektronik haberleşme teknolojisi/elektronik ve haberleşme/haberleşme)",
+  "puan": null,
+  "puanNot": "Lise (teknisyenler) P94 en az 60; ön lisans (tekniker) P93 en az 60; lisans Avukat P3 en az 70, Psikolog P3 en az 70, Mütercim P3 en az 60",
+  "kpssYillari": [
+   2026
+  ],
+  "yasMin": null,
+  "yasMax": 36,
+  "cinsiyet": null,
+  "askerlik": true,
+  "sartlar": [
+   "Avukat: en az 3 yıl avukatlık tecrübesi ve avukatlık ruhsatı; Mütercim: YDS/e-YDS İngilizce veya Fransızca A seviyesi (son 5 yıl)",
+   "Elektrik Teknisyeni: elektrik alanında en az 2 yıl sigortalı çalışma",
+   "Yaş: Avukat, Elektrik Teknisyeni, Mütercim ve Psikolog için başvuru tarihi itibarıyla 36 yaşından gün almamış olmak",
+   "Atanılan birimde en az 3 yıl çalışma zorunluluğu"
+  ],
+  "ikamet": null,
+  "baslangic": "2027-01-09",
+  "basSaat": null,
+  "sonBasvuru": "2027-01-17",
+  "sonSaat": "23:59",
+  "basvuru": "Kariyer Kapısı",
+  "basvuruNasil": "9–17 Ocak 2027 (23:59'a kadar) e-Devlet > Emniyet Genel Müdürlüğü-Kariyer Kapısı Kamu İşe Alım ya da kariyerkapisi.gov.tr/isealim üzerinden tek bir unvan için başvurun; şahsen/posta/kargo kabul edilmez.",
+  "link": "https://www.isinolsa.com/wp-content/uploads/2026/12/EGM-38-Kadrolu-Personel-Alim-Ilanlari.pdf",
+  "sinav": "KPSS puanına göre kadro sayısının 5 katı aday sözlü ve/veya uygulamalı sınava çağrılır; yer/tarih Kariyer Kapısı'nda duyurulur",
+  "notlar": "EGM ilan metinleri (2026 4–9. dönem kadrolu ilanları) okundu; ikincil kaynaklar: isinolsa.com, memurlar.net (ilan 87559). Toplam 38 = 5+20+2+1+5+5. Başvuru henüz başlamadı (yakında açılacak)."
  }
 ]
